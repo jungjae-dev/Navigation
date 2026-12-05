@@ -30,6 +30,11 @@ enum ParkingTuning {
     static let arrivalConsecutive = 2
     static let arrivalMinInterval: TimeInterval = 1.0
 
+    /// FR-118 목표 코드가 층 표기와 겹칠 때(B3층의 "B3") — 인식 횟수 상향 + 같은 자리 확인.
+    /// 반경은 한 기둥의 위치 잡음(raycast·depth 재관측 1~2m) 수준 — 다른 표지(수~수십 m)와 가른다
+    static let arrivalConsecutiveFloorAmbiguous = 4
+    static let arrivalSamePlaceRadius = 2.5
+
     /// raycast 연속 실패 → 근접/손전등 안내 배너 (FR-015)
     static let raycastFailBannerAfter = 3
 

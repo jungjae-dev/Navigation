@@ -153,4 +153,23 @@ struct PillarCodeParserTests {
             #expect(!PillarCodeParser.supportsDirectionalGuidance(skeleton: skeleton), "\(skeleton)")
         }
     }
+
+    // MARK: - FR-118 층 표기 충돌
+
+    @Test func floorMarkingCollisionOnlyForMatchingFloor() throws {
+        let b3 = try #require(PillarCodeParser.parse("B3"))
+        #expect(PillarCodeParser.collidesWithFloorMarking(b3, floorToken: "B3"))
+        #expect(PillarCodeParser.collidesWithFloorMarking(b3, floorToken: nil), "층 모름 — 어느 층 표지와도 겹칠 수 있다")
+        #expect(!PillarCodeParser.collidesWithFloorMarking(b3, floorToken: "B2"), "B2층의 B3 기둥은 층 표지와 안 겹친다")
+    }
+
+    @Test func floorMarkingCollisionExcludesOtherShapes() throws {
+        for code in ["C3", "B-3", "B2-A-3", "A12"] {
+            let parsed = try #require(PillarCodeParser.parse(code), "\(code)")
+            #expect(!PillarCodeParser.collidesWithFloorMarking(parsed, floorToken: "B3"), "\(code)")
+        }
+        // 층 표기 범위를 넘는 번호(B123)는 층 표지가 될 수 없다
+        let b123 = try #require(PillarCodeParser.parse("B123"))
+        #expect(!PillarCodeParser.collidesWithFloorMarking(b123, floorToken: nil))
+    }
 }

@@ -165,6 +165,11 @@ final class ParkingARViewModel {
         self.mode = mode
         if case .find(let record) = mode {
             targetParsedCode = PillarCodeParser.parse(record.targetCodeRaw)
+            if let target = targetParsedCode,
+               PillarCodeParser.collidesWithFloorMarking(target, floorToken: record.floorToken) {
+                arrivalTracker = .floorAmbiguous()
+                logger.info("[ParkingFinder] target \(record.targetCodeRaw) collides with floor marking — strict arrival")
+            }
             if record.templateSkeleton == PillarCodeParser.rawSkeleton {
                 // 파싱 불가 세션: 격자 안내 불가 — 근접확인 모드 고정 (FR-016, T034)
                 guidanceState.send(.degraded(targetCode: record.targetCodeRaw, hint: nil))
@@ -440,7 +445,8 @@ final class ParkingARViewModel {
         }()
         if isTargetMatch {
             recorder?.targetSighted(raw: text, position: position, confidence: confidence, source: source)
-            if arrivalTracker.registerTargetSighting() {
+            let sightingPosition = position.map { SIMD2(Double($0.x), Double($0.z)) }
+            if arrivalTracker.registerTargetSighting(position: sightingPosition) {
                 logState(to: "arrived", trigger: "target \(ParkingTuning.arrivalConsecutive) consecutive")
                 guidanceState.send(.arrived)
                 recorder?.sessionEnd(by: "target-recognition")

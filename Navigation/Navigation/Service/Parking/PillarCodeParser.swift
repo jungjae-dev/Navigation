@@ -108,6 +108,15 @@ nonisolated enum PillarCodeParser {
         ["ZN", "Z-N"].contains(stripFloor(skeleton))
     }
 
+    /// FR-118 목표 코드가 층 표지로도 읽힐 수 있는가 — 붙여 쓴 "B3"형(ZN, 구역 B)만 해당.
+    /// 층을 모르면(nil) 어느 층 표지와도 겹칠 수 있다고 본다
+    static func collidesWithFloorMarking(_ target: ParsedCode, floorToken: String?) -> Bool {
+        guard target.floorToken == nil, target.skeleton == "ZN", target.zoneToken == "B",
+              let number = target.numberValue, matchFloor("B\(number)") != nil else { return false }
+        guard let floorToken else { return true }
+        return floorToken == "B\(number)"
+    }
+
     // MARK: - Helpers
 
     private static func normalize(_ text: String) -> String {

@@ -421,6 +421,49 @@ struct GridEstimatorTests {
         #expect(second)
     }
 
+    // MARK: - FR-118 엄격 도착 (목표 코드가 층 표기와 겹칠 때)
+
+    @Test func strictArrivalNeedsMoreSightingsAtSamePlace() {
+        var tracker = ArrivalTracker.floorAmbiguous()
+        let t0 = Date()
+        var arrived = false
+        for step in 0..<ParkingTuning.arrivalConsecutiveFloorAmbiguous {
+            arrived = tracker.registerTargetSighting(at: t0.addingTimeInterval(Double(step) * 1.1),
+                                                     position: SIMD2(0.3 * Double(step), 0))
+            if step < ParkingTuning.arrivalConsecutiveFloorAmbiguous - 1 { #expect(!arrived, "step \(step)") }
+        }
+        #expect(arrived)
+    }
+
+    @Test func strictArrivalRestartsWhenSameTextSeenElsewhere() {
+        // 층 표지 "B3"을 걸으며 여러 곳에서 스침 — 일반 모드라면 두 번째에 도착이었다
+        var tracker = ArrivalTracker.floorAmbiguous()
+        let t0 = Date()
+        let places: [SIMD2<Double>] = [SIMD2(0, 0), SIMD2(12, 0), SIMD2(25, 3), SIMD2(40, -2), SIMD2(52, 0)]
+        for (index, place) in places.enumerated() {
+            let arrived = tracker.registerTargetSighting(at: t0.addingTimeInterval(Double(index) * 1.5), position: place)
+            #expect(!arrived, "다른 자리 \(index)")
+        }
+    }
+
+    @Test func strictArrivalIgnoresSightingsWithoutPosition() {
+        var tracker = ArrivalTracker.floorAmbiguous()
+        let t0 = Date()
+        for step in 0..<6 {
+            let arrived = tracker.registerTargetSighting(at: t0.addingTimeInterval(Double(step) * 1.1), position: nil)
+            #expect(!arrived)
+        }
+    }
+
+    @Test func normalArrivalUnchangedByPosition() {
+        // 일반 목표는 기존 규칙 그대로 — 위치가 달라도 2회면 도착
+        var tracker = ArrivalTracker()
+        let t0 = Date()
+        _ = tracker.registerTargetSighting(at: t0, position: SIMD2(0, 0))
+        let arrived = tracker.registerTargetSighting(at: t0.addingTimeInterval(1.2), position: SIMD2(30, 0))
+        #expect(arrived)
+    }
+
     @Test func arrivalResetClearsProgress() {
         var tracker = ArrivalTracker()
         let t0 = Date()

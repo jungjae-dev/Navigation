@@ -75,13 +75,45 @@ struct GridEstimate: Equatable, Sendable {
 }
 
 /// 도착 확정 조건 — 일시적 오인식 1회로 확정 금지 (FR-013).
-/// 최소 간격을 둔 연속 인식이 arrivalConsecutive회 누적되면 도착.
+/// 최소 간격을 둔 연속 인식이 requiredSightings회 누적되면 도착.
+///
+/// FR-118 엄격 모드(samePlaceRadius non-nil): 목표 코드가 층 표기와 같은 모양(B3층의 "B3")일 때.
+/// 층 표지는 층 전체에 흩어져 있어 걸으며 스치는 서로 다른 표지를 같은 목표로 세면 가짜 도착이 된다.
+/// 위치가 있는 인식만 세고, 첫 인식에서 반경 밖이면 그 자리부터 다시 센다.
+/// 한계: 같은 층 표지를 한자리에서 오래 비추면 막지 못한다 — 등록 기둥 색 비교(#71)의 몫
 struct ArrivalTracker: Sendable {
 
+    let requiredSightings: Int
+    let samePlaceRadius: Double?
+
     private var lastSightingAt: Date?
+    private var anchor: SIMD2<Double>?
     private var count = 0
 
-    mutating func registerTargetSighting(at date: Date = Date()) -> Bool {
+    init(requiredSightings: Int = ParkingTuning.arrivalConsecutive, samePlaceRadius: Double? = nil) {
+        self.requiredSightings = requiredSightings
+        self.samePlaceRadius = samePlaceRadius
+    }
+
+    /// 목표 코드가 층 표기와 겹치는 세션용 (FR-118)
+    static func floorAmbiguous() -> ArrivalTracker {
+        ArrivalTracker(requiredSightings: ParkingTuning.arrivalConsecutiveFloorAmbiguous,
+                       samePlaceRadius: ParkingTuning.arrivalSamePlaceRadius)
+    }
+
+    mutating func registerTargetSighting(at date: Date = Date(), position: SIMD2<Double>? = nil) -> Bool {
+        if let radius = samePlaceRadius {
+            // 위치 없는 인식은 같은 자리인지 확인할 수 없어 세지 않는다
+            guard let position else { return false }
+            if let anchor, simd_distance(anchor, position) > radius {
+                // 다른 자리의 같은 글자 — 다른 표지일 수 있으므로 이 자리부터 다시 센다
+                self.anchor = position
+                count = 1
+                lastSightingAt = date
+                return false
+            }
+            if anchor == nil { anchor = position }
+        }
         if let last = lastSightingAt {
             if date.timeIntervalSince(last) >= ParkingTuning.arrivalMinInterval {
                 count += 1
@@ -92,11 +124,12 @@ struct ArrivalTracker: Sendable {
             count = 1
             lastSightingAt = date
         }
-        return count >= ParkingTuning.arrivalConsecutive
+        return count >= requiredSightings
     }
 
     mutating func reset() {
         lastSightingAt = nil
+        anchor = nil
         count = 0
     }
 }
