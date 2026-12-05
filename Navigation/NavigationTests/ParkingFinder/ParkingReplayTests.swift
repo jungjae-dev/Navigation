@@ -150,6 +150,24 @@ struct ParkingReplayTests {
         #expect(result.distanceShown == 0)
     }
 
+    // MARK: - 261205 현장 픽스처 (v3 머지 후 첫 세션 — B3층 ZN, 다중 표지판 C3·D3 13m)
+
+    @Test func fieldLog261205Session1ReplaysExactlyAndPinsKnownJump() throws {
+        // B4 세션(46s, 도착 성공, 표시 화살표 76%) — v3 머지 후 첫 현장 로그. 기록 빌드 = 현행 로직이라 불일치 0이어야 한다.
+        // 알려진 결함: 11.7s(채택 관측 2→3)에 D3의 먼 인스턴스가 선택되어 번호 피치 15.4m/스텝(정답 4.8m),
+        // 목표가 26.9m 튄다. 축 피치 타당성 동점 규칙으로 고치면 다른 픽스처(260801·J22)가 악화돼 보류했다
+        // (Documents/Work/261205_log/analysis.md). 이 값은 개선의 기준선 — 고치면 상한을 낮춘다
+        let result = try ParkingEventReplayer.replay(
+            fileURL: fieldLog("parking-20261205-131211-find.ndjson")
+        )
+        #expect(result.comparedCount == 101)
+        #expect(result.isConsistent, "\(result.mismatches.prefix(5))")
+        #expect(result.arrowAvailability > 0.6, "가동률 \(result.arrowAvailability)")
+        #expect(result.maxPercentWhenShown < ParkingTuning.confidencePercentTopThreshold)
+        #expect(result.maxTargetJump < 27.5, "최대 점프 \(result.maxTargetJump)m — 기준선보다 악화")
+        #expect(result.finalEstimate?.stage == .gridGuidance)
+    }
+
     @Test func fileRoundTrip() throws {
         let url = FileManager.default.temporaryDirectory
             .appendingPathComponent("replay-test-\(UUID().uuidString).ndjson")

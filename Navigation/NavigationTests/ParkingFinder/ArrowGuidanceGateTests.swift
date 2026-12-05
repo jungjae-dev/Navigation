@@ -12,7 +12,7 @@ struct ArrowGuidanceGateTests {
         "parking-20260710-180737-find", "parking-20260710-181820-find",
         "parking-20260801-111450-find", "parking-20260911-102531-find",
         "parking-20260911-121615-find", "parking-20260911-122157-find",
-        "parking-20260919-180117-find",
+        "parking-20260919-180117-find", "parking-20261003-151811-find", "parking-20261205-131211-find",
     ]
 
     private func replay(_ name: String) throws -> ParkingEventReplayer.ReplayResult {
@@ -97,15 +97,19 @@ struct ArrowGuidanceGateTests {
         for name in allFixtures {
             let r = try replay(name)
             lines.append(String(
-                format: "%@: 포즈 %d, 화살표 %d (%.1f%%), 거리표시 %d, 최대%% %d, 최대거리 %.1fm, 최소스팬 %.1fm",
+                format: "%@: 포즈 %d, 화살표 %d (%.1f%%), 거리표시 %d, 최대%% %d, 최대거리 %.1fm, 최소스팬 %.1fm, 최대점프 %.1fm@%.1fs(obs %d→%d), 누적이동 %.1fm, 불일치 %d",
                 name.replacingOccurrences(of: "parking-", with: ""),
                 r.posesSeen, r.arrowShown, r.arrowAvailability * 100,
                 r.distanceShown, r.maxPercentWhenShown, r.maxDistanceWhenShown,
-                r.minSpanWhenShown.isFinite ? r.minSpanWhenShown : 0
+                r.minSpanWhenShown.isFinite ? r.minSpanWhenShown : 0,
+                r.maxTargetJump, r.maxTargetJumpAt, r.maxTargetJumpObs.from, r.maxTargetJumpObs.to, r.targetPathLength, r.mismatches.count
             ))
         }
         let dump = lines.joined(separator: "\n")
-        try? dump.write(toFile: NSTemporaryDirectory() + "arrow_gate_metrics.txt", atomically: true, encoding: .utf8)
+        // 시뮬레이터 클론은 실행 후 사라지므로 호스트 캐시 폴더에 남긴다 (~/Library/Caches/arrow_gate_metrics.txt)
+        let dumpDirectory = ProcessInfo.processInfo.environment["SIMULATOR_HOST_HOME"].map { $0 + "/Library/Caches/" }
+            ?? NSTemporaryDirectory()
+        try? dump.write(toFile: dumpDirectory + "arrow_gate_metrics.txt", atomically: true, encoding: .utf8)
         print("=== v3 게이트 지표 ===\n" + dump)
         #expect(!lines.isEmpty)
     }

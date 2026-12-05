@@ -32,6 +32,13 @@ struct ParkingEventReplayer {
         /// 화살표 표시 순간의 (표시 거리 / 관측 스팬) 최대 비율 — **같은 프레임 안에서** 계산.
         /// 최대거리와 최소스팬을 프레임을 넘나들며 비교하면 실제 위반이 없어도 초과로 보인다
         var maxDistanceSpanRatio = 0.0
+        /// SC-104 자기불안정성 — 연속 재계산 간 목표 점추정의 최대 한-스텝 이동(m)과 누적 이동(m).
+        /// 설계 개정 v2가 도착 오차 대신 주 지표로 세운 값 — 261205 세션1의 27m 점프를 이 지표가 잡는다
+        var maxTargetJump = 0.0
+        var targetPathLength = 0.0
+        /// 최대 점프가 난 이벤트 시각(s)과 직전·직후 채택 관측 수 — 진단용
+        var maxTargetJumpAt = 0.0
+        var maxTargetJumpObs = (from: 0, to: 0)
 
         var isConsistent: Bool { mismatches.isEmpty }
         /// SC-101 화살표 가동률 — 세션 전체(포즈 이벤트) 기준
@@ -129,6 +136,8 @@ struct ParkingEventReplayer {
                         )
                     }
                 // VM 패리티: 위치 있는 관측이 0개여도 추정 실행 (→ searching 기록됨)
+                let previousTarget = lastRecomputed?.targetPosition
+                let previousCount = lastRecomputed?.observationCount ?? 0
                 lastRecomputed = estimator.estimate(
                     candidates: candidates,
                     targetZoneIndex: targetParsed?.zoneIndex,
@@ -137,6 +146,15 @@ struct ParkingEventReplayer {
                     devicePosition: devicePosition   // VM 패리티 — 동점 조합의 기기 근접 규칙
                 )
                 result.recomputedCount += 1
+                if let previousTarget, let currentTarget = lastRecomputed?.targetPosition {
+                    let jump = simd_distance(previousTarget, currentTarget)
+                    if jump > result.maxTargetJump {
+                        result.maxTargetJump = jump
+                        result.maxTargetJumpAt = eventTime
+                        result.maxTargetJumpObs = (previousCount, lastRecomputed?.observationCount ?? 0)
+                    }
+                    result.targetPathLength += jump
+                }
 
             case "gridUpdated":
                 guard let recordedStage = object["stage"] as? String else { continue }

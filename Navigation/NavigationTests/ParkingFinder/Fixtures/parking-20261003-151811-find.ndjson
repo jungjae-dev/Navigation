@@ -1,0 +1,1272 @@
+{"mode":"find","neighbors":[],"device":"iPhone","t":0.001,"target":{"raw":"G5","skeleton":"ZN","floor":"B4"},"lidar":true,"e":"sessionStart"}
+{"heading":[-0.048000000000000001,-0.999],"pos":[0,0,0],"e":"devicePose","t":0.56999999999999995}
+{"reason":"excessiveMotion","e":"trackingChanged","t":1.371,"state":"limited"}
+{"e":"devicePose","heading":[0.52100000000000002,-0.85399999999999998],"pos":[0.097000000000000003,0.10299999999999999,-0.17999999999999999],"t":1.587}
+{"reason":null,"t":1.956,"e":"trackingChanged","state":"normal"}
+{"heading":[0.16700000000000001,-0.98599999999999999],"pos":[0.078,0.02,-0.90700000000000003],"t":2.5870000000000002,"e":"devicePose"}
+{"t":3.5870000000000002,"pos":[0.39500000000000002,-0.075999999999999998,-1.7669999999999999],"heading":[0.22500000000000001,-0.97399999999999998],"e":"devicePose"}
+{"t":4.5869999999999997,"pos":[0.72899999999999998,-0.098000000000000004,-2.6859999999999999],"heading":[-0.73399999999999999,-0.67900000000000005],"e":"devicePose"}
+{"e":"devicePose","pos":[1.204,-0.156,-3.6659999999999999],"heading":[-0.98699999999999999,-0.161],"t":5.6870000000000003}
+{"t":6.6870000000000003,"e":"devicePose","heading":[-0.94799999999999995,0.31900000000000001],"pos":[1.196,-0.17399999999999999,-4.665]}
+{"t":7.7050000000000001,"pos":[0.435,-0.050000000000000003,-5.4480000000000004],"heading":[-0.99399999999999999,0.108],"e":"devicePose"}
+{"heading":[-0.95199999999999996,-0.30499999999999999],"pos":[-0.504,0.002,-6.024],"t":8.7880000000000003,"e":"devicePose"}
+{"pos":[-1.492,-0.114,-6.2119999999999997],"e":"devicePose","t":9.7880000000000003,"heading":[-0.99099999999999999,0.13200000000000001]}
+{"heading":[-0.78600000000000003,-0.61899999999999999],"e":"devicePose","t":10.788,"pos":[-2.5430000000000001,-0.13200000000000001,-6.5460000000000003]}
+{"pos":[-3.5630000000000002,-0.14299999999999999,-6.9660000000000002],"t":11.788,"e":"devicePose","heading":[-0.91400000000000003,-0.40500000000000003]}
+{"e":"devicePose","pos":[-4.5469999999999997,-0.18099999999999999,-7.3150000000000004],"heading":[-0.96199999999999997,-0.27400000000000002],"t":12.788}
+{"reason":"low-conf","raw":"상통기트","e":"candidateRejected","t":13.672000000000001}
+{"pos":[-5.6539999999999999,-0.17999999999999999,-7.6879999999999997],"t":13.788,"e":"devicePose","heading":[-0.996,-0.088999999999999996]}
+{"heading":[-0.999,-0.039],"pos":[-6.6200000000000001,-0.20599999999999999,-8.1969999999999992],"t":14.805,"e":"devicePose"}
+{"e":"candidateRejected","reason":"low-conf","t":15.022,"raw":"쇼핑카드"}
+{"e":"candidateRejected","reason":"low-conf","t":15.356,"raw":"NH"}
+{"reason":"low-conf","t":15.672000000000001,"raw":"#밀카트","e":"candidateRejected"}
+{"reason":"low-conf","t":15.673,"raw":"00 00 100","e":"candidateRejected"}
+{"heading":[-0.98999999999999999,-0.14099999999999999],"e":"devicePose","t":15.888,"pos":[-7.6849999999999996,-0.219,-8.7949999999999999]}
+{"reason":"low-conf","e":"candidateRejected","t":16.338999999999999,"raw":"$0%"}
+{"reason":"low-conf","e":"candidateRejected","t":16.34,"raw":"쇼핑카트"}
+{"pos":[-8.6549999999999994,-0.23699999999999999,-9.2579999999999991],"heading":[-1,0.001],"t":16.888999999999999,"e":"devicePose"}
+{"raw":"SOS","e":"candidateRejected","reason":"low-conf","t":17.055}
+{"raw":"TLISE, TANLE A CANT","e":"candidateRejected","reason":"low-conf","t":17.056999999999999}
+{"raw":"3얼구미밀!","e":"candidateRejected","reason":"low-conf","t":17.056999999999999}
+{"raw":"TRADE","e":"candidateRejected","reason":"low-conf","t":17.058}
+{"raw":"김위지 • ->","e":"candidateRejected","reason":"low-conf","t":17.059000000000001}
+{"reason":"low-conf","e":"candidateRejected","t":17.321999999999999,"raw":"SOS"}
+{"reason":"low-conf","e":"candidateRejected","t":17.323,"raw":"쇼핑카트"}
+{"reason":"low-conf","e":"candidateRejected","t":17.323,"raw":"여기에서 가져가세요"}
+{"reason":"low-conf","e":"candidateRejected","t":17.324000000000002,"raw":"POOSL TBE A CUU"}
+{"reason":"low-conf","e":"candidateRejected","t":17.324000000000002,"raw":"D동"}
+{"reason":"low-conf","e":"candidateRejected","t":17.324000000000002,"raw":"A동"}
+{"reason":"low-conf","e":"candidateRejected","t":17.324999999999999,"raw":"트레이더스 애장은지해조층입니다"}
+{"e":"devicePose","pos":[-9.5830000000000002,-0.22900000000000001,-9.75],"t":17.888999999999999,"heading":[-0.88700000000000001,-0.46100000000000002]}
+{"t":18.989000000000001,"heading":[-0.999,0.051999999999999998],"pos":[-10.622,-0.34000000000000002,-10.349],"e":"devicePose"}
+{"t":20.006,"heading":[-0.93600000000000005,-0.35299999999999998],"pos":[-11.566000000000001,-0.35699999999999998,-10.872999999999999],"e":"devicePose"}
+{"pos":[-12.545,-0.375,-11.239000000000001],"e":"devicePose","t":21.006,"heading":[-0.95499999999999996,0.29599999999999999]}
+{"pos":[-13.335000000000001,-0.372,-11.807],"e":"devicePose","t":22.007000000000001,"heading":[-0.96099999999999997,0.27600000000000002]}
+{"e":"devicePose","heading":[-0.98899999999999999,-0.14599999999999999],"pos":[-13.952999999999999,-0.373,-12.891],"t":23.106000000000002}
+{"pos":[-14.662000000000001,-0.182,-13.476000000000001],"e":"devicePose","t":24.106000000000002,"heading":[-0.90300000000000002,0.42999999999999999]}
+{"raw":".","e":"candidateRejected","reason":"low-conf","t":24.356000000000002}
+{"e":"candidateRejected","raw":"불구","reason":"low-conf","t":24.707000000000001}
+{"e":"candidateRejected","raw":"동","reason":"low-conf","t":24.709}
+{"e":"candidateRejected","raw":"현우치 \"","reason":"low-conf","t":24.709}
+{"e":"candidateRejected","raw":"B","reason":"skeleton-mismatch","t":24.710000000000001}
+{"e":"candidateRejected","raw":"동","reason":"skeleton-mismatch","t":24.710000000000001}
+{"e":"candidateRejected","raw":"BT-85","reason":"low-conf","t":24.710999999999999}
+{"pos":[-20.152000000000001,0.156,-11.147],"raw":"C7","t":24.710999999999999,"e":"codeObserved","parsed":{"num":7,"floor":null,"zone":"C","zoneIdx":2},"src":"depth","conf":1,"hit":1}
+{"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"obs":0,"t":24.710999999999999,"e":"gridUpdated","residualRMS":0,"confidence":0,"stage":"searching","origin":null}
+{"to":"searching","from":"-","e":"stateTransition","trigger":"obs=0","t":24.710999999999999}
+{"e":"candidateRejected","raw":"지하 4층","reason":"low-conf","t":24.710999999999999}
+{"e":"candidateRejected","raw":"C6","reason":"low-conf","t":24.712}
+{"t":24.989999999999998,"e":"candidateRejected","raw":"Bvr•85","reason":"low-conf"}
+{"t":24.991,"e":"candidateRejected","raw":"FBTE","reason":"low-conf"}
+{"consecutive":1,"e":"raycastFailed","raw":"B7","t":24.991}
+{"pos":null,"conf":1,"e":"codeObserved","parsed":{"zone":"B","zoneIdx":1,"num":7,"floor":null},"t":24.991,"raw":"B7","hit":1}
+{"origin":null,"e":"gridUpdated","lever":null,"residualRMS":0,"targetEst":null,"stage":"searching","numVec":null,"t":24.991,"zoneVec":null,"confidence":0,"obs":0}
+{"raw":"원유치 불","e":"candidateRejected","t":24.992000000000001,"reason":"low-conf"}
+{"raw":"C7","e":"candidateRejected","t":24.992000000000001,"reason":"low-conf"}
+{"raw":"지하 4층","e":"candidateRejected","t":24.992999999999999,"reason":"low-conf"}
+{"raw":"C6","e":"candidateRejected","t":24.992999999999999,"reason":"low-conf"}
+{"e":"devicePose","t":25.106000000000002,"pos":[-15.288,-0.082000000000000003,-13.984999999999999],"heading":[-0.83699999999999997,0.54700000000000004]}
+{"raw":"B7","e":"candidateRejected","reason":"low-conf","t":25.323}
+{"raw":"동","e":"candidateRejected","reason":"low-conf","t":25.324999999999999}
+{"raw":"출구","e":"candidateRejected","reason":"low-conf","t":25.324999999999999}
+{"raw":"-EXT•85-","e":"candidateRejected","reason":"low-conf","t":25.324999999999999}
+{"raw":"FET","e":"candidateRejected","reason":"low-conf","t":25.326000000000001}
+{"pos":[-20.326000000000001,0.161,-11.082000000000001],"raw":"C7","t":25.326000000000001,"e":"codeObserved","conf":1,"src":"depth","hit":2,"parsed":{"floor":null,"num":7,"zoneIdx":2,"zone":"C"}}
+{"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"obs":1,"t":25.326000000000001,"e":"gridUpdated","residualRMS":0,"confidence":0,"stage":"searching","origin":null}
+{"e":"stateTransition","to":"needMore","trigger":"obs=1","from":"searching","t":25.326000000000001}
+{"raw":"지하4층","e":"candidateRejected","reason":"low-conf","t":25.326000000000001}
+{"raw":"C6","e":"candidateRejected","reason":"low-conf","t":25.327000000000002}
+{"e":"candidateRejected","raw":"EXT•852","reason":"low-conf","t":25.672999999999998}
+{"e":"candidateRejected","raw":"CEiT","reason":"low-conf","t":25.673999999999999}
+{"e":"raycastFailed","raw":"B7","t":25.675000000000001,"consecutive":1}
+{"pos":null,"conf":1,"e":"codeObserved","parsed":{"num":7,"floor":null,"zone":"B","zoneIdx":1},"t":25.675000000000001,"raw":"B7","hit":2}
+{"origin":null,"e":"gridUpdated","lever":null,"residualRMS":0,"targetEst":null,"stage":"searching","numVec":null,"t":25.675000000000001,"zoneVec":null,"confidence":0,"obs":1}
+{"e":"candidateRejected","raw":"현웨치 ㅰ 구","reason":"low-conf","t":25.675999999999998}
+{"pos":[-20.314,0.17399999999999999,-11.081],"conf":1,"src":"depth","e":"codeObserved","parsed":{"num":7,"floor":null,"zone":"C","zoneIdx":2},"t":25.675999999999998,"raw":"C7","hit":3}
+{"origin":null,"e":"gridUpdated","lever":null,"residualRMS":0,"targetEst":null,"stage":"searching","numVec":null,"t":25.675999999999998,"zoneVec":null,"confidence":0,"obs":1}
+{"e":"candidateRejected","raw":"지하4층","reason":"low-conf","t":25.675999999999998}
+{"e":"candidateRejected","raw":"C6","reason":"low-conf","t":25.677}
+{"e":"candidateRejected","raw":"출구","reason":"low-conf","t":25.677}
+{"raw":"ENT • 852","e":"candidateRejected","t":26.007000000000001,"reason":"low-conf"}
+{"raw":"FENT","e":"candidateRejected","t":26.007999999999999,"reason":"low-conf"}
+{"consecutive":1,"e":"raycastFailed","t":26.007999999999999,"raw":"B7"}
+{"pos":null,"raw":"B7","t":26.007999999999999,"e":"codeObserved","conf":1,"parsed":{"zone":"B","zoneIdx":1,"num":7,"floor":null},"hit":3}
+{"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"obs":1,"t":26.007999999999999,"e":"gridUpdated","residualRMS":0,"confidence":0,"stage":"searching","origin":null}
+{"raw":"한위치 1","t":26.009,"e":"candidateRejected","reason":"low-conf"}
+{"pos":[-20.312999999999999,0.16800000000000001,-11.086],"raw":"C7","t":26.009,"e":"codeObserved","src":"depth","conf":1,"hit":4,"parsed":{"zone":"C","zoneIdx":2,"num":7,"floor":null}}
+{"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"obs":1,"t":26.009,"e":"gridUpdated","residualRMS":0,"confidence":0,"stage":"searching","origin":null}
+{"reason":"low-conf","t":26.010000000000002,"raw":"지하4층","e":"candidateRejected"}
+{"reason":"low-conf","t":26.010000000000002,"raw":"C6","e":"candidateRejected"}
+{"heading":[-0.77200000000000002,0.63600000000000001],"t":26.106999999999999,"pos":[-15.791,-0.081000000000000003,-14.516999999999999],"e":"devicePose"}
+{"t":26.34,"raw":"B7","e":"raycastFailed","consecutive":1}
+{"conf":1,"parsed":{"num":7,"floor":null,"zoneIdx":1,"zone":"B"},"raw":"B7","t":26.341000000000001,"e":"codeObserved","pos":null,"hit":4}
+{"confidence":0,"e":"gridUpdated","zoneVec":null,"numVec":null,"origin":null,"stage":"searching","obs":1,"residualRMS":0,"targetEst":null,"lever":null,"t":26.341000000000001}
+{"raw":"7","e":"candidateRejected","reason":"low-conf","t":26.341000000000001}
+{"raw":"C동","e":"candidateRejected","reason":"low-conf","t":26.341999999999999}
+{"raw":"awr-•552","e":"candidateRejected","reason":"low-conf","t":26.341999999999999}
+{"src":"depth","conf":1,"parsed":{"num":7,"floor":null,"zoneIdx":2,"zone":"C"},"raw":"C7","t":26.341999999999999,"e":"codeObserved","pos":[-20.347999999999999,0.17699999999999999,-11.069000000000001],"hit":5}
+{"confidence":0,"e":"gridUpdated","zoneVec":null,"numVec":null,"origin":null,"stage":"searching","obs":1,"residualRMS":0,"targetEst":null,"lever":null,"t":26.341999999999999}
+{"raw":"지하 수층","e":"candidateRejected","reason":"low-conf","t":26.343}
+{"raw":"C6","e":"candidateRejected","reason":"low-conf","t":26.343}
+{"e":"candidateRejected","raw":"10","t":26.640000000000001,"reason":"low-conf"}
+{"t":27.106999999999999,"pos":[-16.07,-0.097000000000000003,-15.343],"heading":[-0.98599999999999999,-0.16700000000000001],"e":"devicePose"}
+{"pos":[-16.122,-0.044999999999999998,-16.103000000000002],"e":"devicePose","t":28.106999999999999,"heading":[-0.71599999999999997,-0.69799999999999995]}
+{"t":28.690000000000001,"reason":"low-conf","raw":"C6","e":"candidateRejected"}
+{"t":28.690999999999999,"reason":"low-conf","raw":"C6","e":"candidateRejected"}
+{"t":28.692,"reason":"low-conf","raw":"지하 4층","e":"candidateRejected"}
+{"t":28.693000000000001,"reason":"low-conf","raw":"현위치","e":"candidateRejected"}
+{"e":"candidateRejected","raw":"C6","t":29.007999999999999,"reason":"low-conf"}
+{"e":"candidateRejected","raw":"지하4층","t":29.009,"reason":"low-conf"}
+{"e":"candidateRejected","raw":"^","t":29.009,"reason":"low-conf"}
+{"e":"candidateRejected","raw":"현위치","t":29.010000000000002,"reason":"low-conf"}
+{"e":"candidateRejected","raw":"7","t":29.010000000000002,"reason":"low-conf"}
+{"e":"candidateRejected","raw":"보뽀","t":29.010999999999999,"reason":"low-conf"}
+{"heading":[-0.749,-0.66300000000000003],"e":"devicePose","t":29.106999999999999,"pos":[-16.48,-0.024,-16.427]}
+{"reason":"low-conf","e":"candidateRejected","t":29.324000000000002,"raw":"CG"}
+{"parsed":{"num":6,"zone":"C","zoneIdx":2,"floor":null},"conf":1,"raw":"C6","pos":[-22.265000000000001,0.183,-20.084],"hit":1,"src":"depth","e":"codeObserved","t":29.324999999999999}
+{"origin":null,"targetEst":null,"e":"gridUpdated","obs":1,"numVec":null,"zoneVec":null,"residualRMS":0,"lever":null,"stage":"searching","t":29.324999999999999,"confidence":0}
+{"e":"candidateRejected","raw":"지하4층","t":29.324999999999999,"reason":"low-conf"}
+{"reason":"low-conf","e":"candidateRejected","t":29.326000000000001,"raw":"현위치"}
+{"reason":"low-conf","e":"candidateRejected","t":29.327000000000002,"raw":"보형"}
+{"reason":"low-conf","e":"candidateRejected","t":29.327000000000002,"raw":"A:"}
+{"reason":"skeleton-mismatch","e":"candidateRejected","t":29.327000000000002,"raw":"B"}
+{"reason":"low-conf","e":"candidateRejected","raw":"Cs","t":29.673999999999999}
+{"reason":"low-conf","e":"candidateRejected","raw":"C6","t":29.675000000000001}
+{"parsed":{"floor":null,"zone":"C","zoneIdx":2,"num":7},"conf":1,"raw":"C7","pos":[-18.074999999999999,0.185,-18.306999999999999],"hit":6,"src":"raycast","e":"codeObserved","t":29.675000000000001}
+{"origin":null,"targetEst":null,"e":"gridUpdated","obs":0,"numVec":null,"zoneVec":null,"residualRMS":0,"lever":null,"stage":"searching","t":29.675000000000001,"confidence":0}
+{"reason":"low-conf","e":"candidateRejected","raw":"지하 4층","t":29.675999999999998}
+{"reason":"low-conf","e":"candidateRejected","raw":"CAUTION","t":29.677}
+{"reason":"low-conf","e":"candidateRejected","t":30.007000000000001,"raw":"C6"}
+{"e":"codeObserved","hit":7,"t":30.007999999999999,"raw":"C7","pos":[-18.074999999999999,0.19400000000000001,-18.315000000000001],"parsed":{"floor":null,"zone":"C","num":7,"zoneIdx":2},"src":"raycast","conf":1}
+{"stage":"searching","e":"gridUpdated","t":30.007999999999999,"origin":null,"numVec":null,"confidence":0,"lever":null,"obs":0,"residualRMS":0,"targetEst":null,"zoneVec":null}
+{"reason":"low-conf","e":"candidateRejected","t":30.009,"raw":"지하 4층"}
+{"reason":"low-conf","e":"candidateRejected","t":30.009,"raw":"C동"}
+{"reason":"low-conf","e":"candidateRejected","t":30.010000000000002,"raw":"7"}
+{"e":"devicePose","pos":[-17.148,-0.014999999999999999,-16.716999999999999],"t":30.106999999999999,"heading":[-0.56699999999999995,-0.82399999999999995]}
+{"e":"codeObserved","hit":2,"t":30.324000000000002,"raw":"C6","pos":[-22.228999999999999,0.19700000000000001,-20.048999999999999],"parsed":{"zone":"C","zoneIdx":2,"floor":null,"num":6},"src":"depth","conf":1}
+{"stage":"searching","e":"gridUpdated","t":30.324999999999999,"origin":null,"numVec":null,"confidence":0,"lever":null,"obs":1,"residualRMS":0,"targetEst":null,"zoneVec":null}
+{"e":"codeObserved","hit":8,"t":30.324999999999999,"raw":"C7","pos":[-18.068999999999999,0.19800000000000001,-18.309999999999999],"parsed":{"zone":"C","zoneIdx":2,"floor":null,"num":7},"src":"raycast","conf":1}
+{"stage":"searching","e":"gridUpdated","t":30.324999999999999,"origin":null,"numVec":null,"confidence":0,"lever":null,"obs":1,"residualRMS":0,"targetEst":null,"zoneVec":null}
+{"e":"candidateRejected","raw":"지하 4층","t":30.326000000000001,"reason":"low-conf"}
+{"e":"candidateRejected","raw":"A","t":30.327000000000002,"reason":"low-conf"}
+{"e":"candidateRejected","raw":"B","t":30.327000000000002,"reason":"low-conf"}
+{"e":"candidateRejected","raw":"보쟁주의","t":30.327999999999999,"reason":"low-conf"}
+{"e":"candidateRejected","raw":"CATON","t":30.329000000000001,"reason":"low-conf"}
+{"pos":[-18.059000000000001,0.20000000000000001,-18.306000000000001],"raw":"C7","t":30.675000000000001,"e":"codeObserved","conf":1,"parsed":{"zone":"C","num":7,"floor":null,"zoneIdx":2},"src":"raycast","hit":9}
+{"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"obs":1,"t":30.675000000000001,"e":"gridUpdated","residualRMS":0,"confidence":0,"stage":"searching","origin":null}
+{"e":"candidateRejected","t":30.675999999999998,"reason":"low-conf","raw":"보"}
+{"e":"candidateRejected","t":30.677,"reason":"low-conf","raw":"Cumay"}
+{"e":"candidateRejected","t":30.677,"reason":"low-conf","raw":"5a8Q"}
+{"consecutive":1,"raw":"D6","t":30.991,"e":"raycastFailed"}
+{"raw":"D6","conf":1,"t":30.991,"pos":null,"e":"codeObserved","parsed":{"zoneIdx":3,"num":6,"floor":null,"zone":"D"},"hit":1}
+{"origin":null,"numVec":null,"confidence":0,"stage":"searching","obs":1,"t":30.991,"targetEst":null,"e":"gridUpdated","residualRMS":0,"zoneVec":null,"lever":null}
+{"raw":"C7","conf":1,"t":30.992000000000001,"src":"raycast","pos":[-18.068999999999999,0.20100000000000001,-18.303999999999998],"e":"codeObserved","parsed":{"zoneIdx":2,"num":7,"floor":null,"zone":"C"},"hit":10}
+{"origin":null,"numVec":null,"confidence":0,"stage":"searching","obs":1,"t":30.992000000000001,"targetEst":null,"e":"gridUpdated","residualRMS":0,"zoneVec":null,"lever":null}
+{"t":30.992999999999999,"raw":"지하 4층","reason":"low-conf","e":"candidateRejected"}
+{"t":31.106999999999999,"e":"devicePose","heading":[-0.38600000000000001,-0.92200000000000004],"pos":[-17.716000000000001,-0.02,-16.937999999999999]}
+{"raw":"C7","pos":[-18.048999999999999,0.20000000000000001,-18.300999999999998],"e":"codeObserved","conf":1,"parsed":{"zone":"C","zoneIdx":2,"floor":null,"num":7},"t":31.324999999999999,"hit":11,"src":"raycast"}
+{"targetEst":null,"numVec":null,"e":"gridUpdated","lever":null,"zoneVec":null,"residualRMS":0,"t":31.324999999999999,"obs":1,"origin":null,"stage":"searching","confidence":0}
+{"reason":"low-conf","e":"candidateRejected","t":31.690999999999999,"raw":"D6"}
+{"e":"codeObserved","hit":12,"t":31.692,"raw":"C7","pos":[-18.050999999999998,0.19800000000000001,-18.302],"parsed":{"floor":null,"zone":"C","zoneIdx":2,"num":7},"src":"raycast","conf":1}
+{"stage":"searching","e":"gridUpdated","t":31.692,"origin":null,"numVec":null,"confidence":0,"lever":null,"obs":1,"residualRMS":0,"targetEst":null,"zoneVec":null}
+{"reason":"low-conf","e":"candidateRejected","t":31.693000000000001,"raw":"지하 4층"}
+{"raw":"D:","reason":"low-conf","e":"candidateRejected","t":32.008000000000003}
+{"raw":"C7","reason":"low-conf","e":"candidateRejected","t":32.008000000000003}
+{"raw":"A","reason":"low-conf","e":"candidateRejected","t":32.009999999999998}
+{"t":32.106999999999999,"pos":[-17.879999999999999,-0.019,-17.036999999999999],"heading":[-0.246,-0.96899999999999997],"e":"devicePose"}
+{"e":"candidateRejected","t":32.323999999999998,"reason":"low-conf","raw":"C7"}
+{"consecutive":1,"raw":"D6","e":"raycastFailed","t":32.707999999999998}
+{"hit":2,"raw":"D6","t":32.707999999999998,"parsed":{"zoneIdx":3,"floor":null,"zone":"D","num":6},"pos":null,"conf":1,"e":"codeObserved"}
+{"e":"gridUpdated","targetEst":null,"t":32.707999999999998,"numVec":null,"origin":null,"stage":"searching","obs":1,"zoneVec":null,"residualRMS":0,"lever":null,"confidence":0}
+{"e":"candidateRejected","t":32.709000000000003,"reason":"low-conf","raw":"C7"}
+{"e":"codeObserved","hit":13,"t":32.991999999999997,"raw":"C7","pos":[-18.044,0.20599999999999999,-18.297999999999998],"parsed":{"zoneIdx":2,"num":7,"zone":"C","floor":null},"src":"raycast","conf":1}
+{"stage":"searching","e":"gridUpdated","t":32.991999999999997,"origin":null,"numVec":null,"confidence":0,"lever":null,"obs":1,"residualRMS":0,"targetEst":null,"zoneVec":null}
+{"pos":[-17.681000000000001,-0.02,-17.161000000000001],"t":33.107999999999997,"e":"devicePose","heading":[-0.38,-0.92500000000000004]}
+{"raw":"D6","consecutive":1,"t":33.357999999999997,"e":"raycastFailed"}
+{"t":33.357999999999997,"conf":1,"hit":3,"parsed":{"zoneIdx":3,"num":6,"zone":"D","floor":null},"raw":"D6","pos":null,"e":"codeObserved"}
+{"residualRMS":0,"origin":null,"confidence":0,"lever":null,"obs":1,"t":33.357999999999997,"stage":"searching","zoneVec":null,"e":"gridUpdated","numVec":null,"targetEst":null}
+{"t":33.359000000000002,"conf":1,"parsed":{"zone":"C","zoneIdx":2,"num":7,"floor":null},"hit":14,"raw":"C7","src":"raycast","pos":[-18.052,0.19800000000000001,-18.291],"e":"codeObserved"}
+{"residualRMS":0,"origin":null,"confidence":0,"lever":null,"obs":1,"t":33.359000000000002,"stage":"searching","zoneVec":null,"e":"gridUpdated","numVec":null,"targetEst":null}
+{"t":33.658000000000001,"raw":"C7","e":"candidateRejected","reason":"low-conf"}
+{"t":33.658999999999999,"raw":"그봉4층","e":"candidateRejected","reason":"low-conf"}
+{"t":34.040999999999997,"reason":"low-conf","raw":"T","e":"candidateRejected"}
+{"t":34.042000000000002,"reason":"skeleton-mismatch","raw":"동","e":"candidateRejected"}
+{"t":34.042999999999999,"reason":"low-conf","raw":"현위치","e":"candidateRejected"}
+{"hit":1,"raw":"D7","t":34.042999999999999,"parsed":{"zoneIdx":3,"zone":"D","floor":null,"num":7},"pos":[-15.48,0.17999999999999999,-26.440999999999999],"conf":1,"src":"depth","e":"codeObserved"}
+{"e":"gridUpdated","targetEst":null,"t":34.042999999999999,"numVec":null,"origin":null,"stage":"searching","obs":1,"zoneVec":null,"residualRMS":0,"lever":null,"confidence":0}
+{"pos":[-17.053999999999998,-0.058000000000000003,-17.741],"e":"devicePose","heading":[0.0030000000000000001,-1],"t":34.107999999999997}
+{"raw":"D6","e":"raycastFailed","t":34.341999999999999,"consecutive":1}
+{"e":"codeObserved","hit":4,"t":34.341999999999999,"raw":"D6","pos":null,"parsed":{"zone":"D","num":6,"zoneIdx":3,"floor":null},"conf":1}
+{"stage":"searching","e":"gridUpdated","t":34.341999999999999,"origin":null,"numVec":null,"confidence":0,"lever":null,"obs":1,"residualRMS":0,"targetEst":null,"zoneVec":null}
+{"e":"codeObserved","hit":2,"t":34.343000000000004,"raw":"D7","pos":[-15.491,0.17499999999999999,-26.396000000000001],"parsed":{"zone":"D","num":7,"zoneIdx":3,"floor":null},"src":"depth","conf":1}
+{"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","e":"gridUpdated","t":34.343000000000004,"origin":null,"numVec":null,"confidence":0,"lever":null,"obs":2,"residualRMS":0,"targetEst":null,"zoneVec":null}
+{"e":"raycastFailed","raw":"D6","consecutive":1,"t":34.658000000000001}
+{"hit":5,"raw":"D6","t":34.658000000000001,"parsed":{"floor":null,"zone":"D","zoneIdx":3,"num":6},"pos":null,"conf":1,"e":"codeObserved"}
+{"e":"gridUpdated","targetEst":null,"t":34.658000000000001,"numVec":null,"origin":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","obs":2,"zoneVec":null,"residualRMS":0,"lever":null,"confidence":0}
+{"hit":3,"raw":"D7","t":34.658999999999999,"src":"depth","pos":[-15.502000000000001,0.17799999999999999,-26.364000000000001],"parsed":{"floor":null,"zone":"D","zoneIdx":3,"num":7},"conf":1,"e":"codeObserved"}
+{"e":"gridUpdated","targetEst":null,"t":34.658999999999999,"numVec":null,"origin":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","obs":2,"zoneVec":null,"residualRMS":0,"lever":null,"confidence":0}
+{"raw":"D","reason":"skeleton-mismatch","t":34.659999999999997,"e":"candidateRejected"}
+{"raw":"D6","consecutive":1,"e":"raycastFailed","t":34.991999999999997}
+{"hit":6,"raw":"D6","t":34.991999999999997,"parsed":{"zoneIdx":3,"num":6,"floor":null,"zone":"D"},"pos":null,"conf":1,"e":"codeObserved"}
+{"e":"gridUpdated","targetEst":null,"t":34.991999999999997,"numVec":null,"origin":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","obs":2,"zoneVec":null,"residualRMS":0,"lever":null,"confidence":0}
+{"hit":4,"raw":"D7","t":34.991999999999997,"parsed":{"zoneIdx":3,"num":7,"floor":null,"zone":"D"},"pos":[-15.491,0.17899999999999999,-26.308],"conf":1,"src":"depth","e":"codeObserved"}
+{"e":"gridUpdated","targetEst":null,"t":34.993000000000002,"numVec":null,"origin":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","obs":2,"zoneVec":null,"residualRMS":0,"lever":null,"confidence":0}
+{"t":34.993000000000002,"raw":"D7","e":"raycastFailed","consecutive":1}
+{"hit":5,"raw":"D7","t":34.993000000000002,"parsed":{"floor":null,"zoneIdx":3,"zone":"D","num":7},"pos":null,"conf":1,"e":"codeObserved"}
+{"e":"gridUpdated","targetEst":null,"t":34.993000000000002,"numVec":null,"origin":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","obs":2,"zoneVec":null,"residualRMS":0,"lever":null,"confidence":0}
+{"e":"devicePose","heading":[0.025000000000000001,-1],"pos":[-16.640000000000001,-0.096000000000000002,-18.356000000000002],"t":35.107999999999997}
+{"t":35.325000000000003,"src":"depth","conf":1,"hit":6,"parsed":{"zoneIdx":3,"zone":"D","floor":null,"num":7},"raw":"D7","pos":[-15.486000000000001,0.159,-26.420999999999999],"e":"codeObserved"}
+{"residualRMS":0,"origin":null,"confidence":0,"lever":null,"obs":2,"t":35.325000000000003,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","zoneVec":null,"e":"gridUpdated","numVec":null,"targetEst":null}
+{"t":35.326000000000001,"raw":"D7","e":"raycastFailed","consecutive":1}
+{"t":35.326000000000001,"conf":1,"hit":7,"parsed":{"zoneIdx":3,"floor":null,"num":7,"zone":"D"},"raw":"D7","pos":null,"e":"codeObserved"}
+{"residualRMS":0,"origin":null,"confidence":0,"lever":null,"obs":2,"t":35.326000000000001,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","zoneVec":null,"e":"gridUpdated","numVec":null,"targetEst":null}
+{"reason":"low-conf","e":"candidateRejected","t":35.326999999999998,"raw":"•.576 828"}
+{"parsed":{"zoneIdx":3,"zone":"D","num":7,"floor":null},"conf":1,"raw":"D7","pos":[-15.496,0.17199999999999999,-26.355],"hit":8,"src":"depth","e":"codeObserved","t":35.658999999999999}
+{"origin":null,"targetEst":null,"e":"gridUpdated","obs":2,"numVec":null,"zoneVec":null,"residualRMS":0,"lever":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","t":35.658999999999999,"confidence":0}
+{"conf":1,"parsed":{"zoneIdx":3,"floor":null,"num":7,"zone":"D"},"e":"codeObserved","pos":[-15.503,0.182,-26.384],"hit":9,"src":"depth","t":36.042000000000002,"raw":"D7"}
+{"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","lever":null,"e":"gridUpdated","obs":2,"confidence":0,"t":36.042000000000002,"numVec":null,"zoneVec":null,"residualRMS":0,"targetEst":null,"origin":null}
+{"raw":"D","reason":"low-conf","e":"candidateRejected","t":36.042999999999999}
+{"e":"devicePose","pos":[-16.186,-0.106,-19.102],"t":36.207999999999998,"heading":[-0.014999999999999999,-1]}
+{"e":"raycastFailed","raw":"D6","t":36.375,"consecutive":1}
+{"raw":"D6","pos":null,"e":"codeObserved","conf":1,"parsed":{"floor":null,"zone":"D","zoneIdx":3,"num":6},"t":36.375,"hit":7}
+{"targetEst":null,"numVec":null,"e":"gridUpdated","lever":null,"zoneVec":null,"residualRMS":0,"t":36.375999999999998,"obs":2,"origin":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","confidence":0}
+{"conf":1,"parsed":{"floor":null,"zone":"D","zoneIdx":3,"num":7},"e":"codeObserved","pos":[-15.500999999999999,0.17399999999999999,-26.356000000000002],"hit":10,"src":"depth","t":36.375999999999998,"raw":"D7"}
+{"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","lever":null,"e":"gridUpdated","obs":2,"confidence":0,"t":36.375999999999998,"numVec":null,"zoneVec":null,"residualRMS":0,"targetEst":null,"origin":null}
+{"raw":"D7","e":"raycastFailed","consecutive":1,"t":36.377000000000002}
+{"raw":"D7","pos":null,"e":"codeObserved","conf":1,"parsed":{"zoneIdx":3,"zone":"D","floor":null,"num":7},"t":36.377000000000002,"hit":11}
+{"targetEst":null,"numVec":null,"e":"gridUpdated","lever":null,"zoneVec":null,"residualRMS":0,"t":36.377000000000002,"obs":2,"origin":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","confidence":0}
+{"raw":"D6","e":"candidateRejected","t":36.707999999999998,"reason":"low-conf"}
+{"raw":"D6","e":"raycastFailed","t":36.710000000000001,"consecutive":2}
+{"parsed":{"zone":"D","num":6,"floor":null,"zoneIdx":3},"conf":1,"t":36.710000000000001,"hit":8,"pos":null,"e":"codeObserved","raw":"D6"}
+{"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","targetEst":null,"origin":null,"obs":2,"zoneVec":null,"confidence":0,"numVec":null,"t":36.710000000000001,"residualRMS":0,"lever":null,"e":"gridUpdated"}
+{"src":"depth","parsed":{"zone":"D","num":7,"floor":null,"zoneIdx":3},"conf":1,"t":36.710999999999999,"hit":12,"pos":[-15.507999999999999,0.16600000000000001,-26.359000000000002],"e":"codeObserved","raw":"D7"}
+{"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","targetEst":null,"origin":null,"obs":2,"zoneVec":null,"confidence":0,"numVec":null,"t":36.710999999999999,"residualRMS":0,"lever":null,"e":"gridUpdated"}
+{"e":"raycastFailed","consecutive":1,"raw":"D7","t":36.710999999999999}
+{"parsed":{"zone":"D","zoneIdx":3,"floor":null,"num":7},"t":36.710999999999999,"conf":1,"hit":13,"pos":null,"e":"codeObserved","raw":"D7"}
+{"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","targetEst":null,"origin":null,"obs":2,"zoneVec":null,"confidence":0,"numVec":null,"t":36.712000000000003,"residualRMS":0,"lever":null,"e":"gridUpdated"}
+{"raw":"D6","consecutive":2,"e":"raycastFailed","t":37.009}
+{"conf":1,"e":"codeObserved","raw":"D6","parsed":{"floor":null,"zoneIdx":3,"num":6,"zone":"D"},"pos":null,"t":37.009,"hit":9}
+{"targetEst":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","origin":null,"e":"gridUpdated","zoneVec":null,"numVec":null,"residualRMS":0,"obs":2,"lever":null,"confidence":0,"t":37.009}
+{"reason":"low-conf","t":37.009999999999998,"raw":"D6","e":"candidateRejected"}
+{"conf":1,"e":"codeObserved","raw":"D7","parsed":{"floor":null,"zoneIdx":3,"num":7,"zone":"D"},"src":"depth","pos":[-15.492000000000001,0.185,-26.318999999999999],"t":37.011000000000003,"hit":14}
+{"targetEst":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","origin":null,"e":"gridUpdated","zoneVec":null,"numVec":null,"residualRMS":0,"obs":2,"lever":null,"confidence":0,"t":37.011000000000003}
+{"t":37.011000000000003,"raw":"D7","e":"raycastFailed","consecutive":1}
+{"conf":1,"e":"codeObserved","raw":"D7","parsed":{"zoneIdx":3,"floor":null,"num":7,"zone":"D"},"pos":null,"t":37.011000000000003,"hit":15}
+{"targetEst":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","origin":null,"e":"gridUpdated","zoneVec":null,"numVec":null,"residualRMS":0,"obs":2,"lever":null,"confidence":0,"t":37.011000000000003}
+{"e":"devicePose","pos":[-15.76,-0.098000000000000004,-19.957000000000001],"heading":[-0.222,-0.97499999999999998],"t":37.207999999999998}
+{"conf":1,"e":"codeObserved","raw":"D6","src":"depth","parsed":{"floor":null,"zoneIdx":3,"num":6,"zone":"D"},"pos":[-19.757999999999999,0.193,-28.239999999999998],"t":37.375,"hit":10}
+{"targetEst":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","origin":null,"e":"gridUpdated","zoneVec":null,"numVec":null,"residualRMS":0,"obs":3,"lever":5.9160000000000004,"confidence":1,"t":37.375999999999998}
+{"e":"raycastFailed","consecutive":1,"t":37.375999999999998,"raw":"D6"}
+{"conf":1,"e":"codeObserved","raw":"D6","parsed":{"zoneIdx":3,"num":6,"zone":"D","floor":null},"pos":null,"t":37.375999999999998,"hit":11}
+{"targetEst":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","origin":null,"e":"gridUpdated","zoneVec":null,"numVec":null,"residualRMS":0,"obs":3,"lever":5.9160000000000004,"confidence":1,"t":37.377000000000002}
+{"hit":16,"raw":"D7","pos":[-15.484999999999999,0.17199999999999999,-26.332000000000001],"src":"depth","e":"codeObserved","t":37.377000000000002,"conf":1,"parsed":{"zoneIdx":3,"num":7,"zone":"D","floor":null}}
+{"targetEst":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","origin":null,"e":"gridUpdated","zoneVec":null,"numVec":null,"residualRMS":0,"obs":3,"lever":5.9160000000000004,"confidence":1,"t":37.377000000000002}
+{"raw":"D7","consecutive":1,"e":"raycastFailed","t":37.378}
+{"hit":17,"raw":"D7","pos":null,"e":"codeObserved","t":37.378,"conf":1,"parsed":{"floor":null,"zoneIdx":3,"num":7,"zone":"D"}}
+{"targetEst":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","origin":null,"e":"gridUpdated","zoneVec":null,"numVec":null,"residualRMS":0,"obs":3,"lever":5.9160000000000004,"confidence":1,"t":37.378}
+{"e":"candidateRejected","t":37.378,"reason":"low-conf","raw":"2209g 8.67"}
+{"hit":18,"e":"codeObserved","t":37.643000000000001,"parsed":{"zoneIdx":3,"zone":"D","num":7,"floor":null},"src":"depth","pos":[-15.472,0.17699999999999999,-26.326000000000001],"conf":1,"raw":"D7"}
+{"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","zoneVec":null,"confidence":1,"residualRMS":0,"numVec":null,"targetEst":null,"lever":5.9160000000000004,"t":37.643000000000001,"origin":null,"obs":3}
+{"e":"raycastFailed","consecutive":1,"t":38.042000000000002,"raw":"D6"}
+{"raw":"D6","pos":null,"conf":1,"e":"codeObserved","hit":12,"t":38.042999999999999,"parsed":{"zoneIdx":3,"num":6,"zone":"D","floor":null}}
+{"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","zoneVec":null,"e":"gridUpdated","residualRMS":0,"origin":null,"numVec":null,"obs":3,"targetEst":null,"confidence":1,"lever":5.9160000000000004,"t":38.042999999999999}
+{"raw":"D6","consecutive":2,"e":"raycastFailed","t":38.042999999999999}
+{"raw":"D6","conf":1,"pos":null,"e":"codeObserved","hit":13,"t":38.042999999999999,"parsed":{"floor":null,"zone":"D","zoneIdx":3,"num":6}}
+{"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","zoneVec":null,"e":"gridUpdated","residualRMS":0,"origin":null,"numVec":null,"obs":3,"targetEst":null,"confidence":1,"lever":5.9160000000000004,"t":38.043999999999997}
+{"e":"candidateRejected","t":38.043999999999997,"reason":"low-conf","raw":"BEET골"}
+{"src":"depth","raw":"D7","conf":1,"pos":[-15.494,0.159,-26.337],"e":"codeObserved","hit":19,"t":38.045000000000002,"parsed":{"floor":null,"zone":"D","zoneIdx":3,"num":7}}
+{"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","zoneVec":null,"e":"gridUpdated","residualRMS":0,"origin":null,"numVec":null,"obs":3,"targetEst":null,"confidence":1,"lever":5.9160000000000004,"t":38.045000000000002}
+{"e":"raycastFailed","consecutive":1,"t":38.045000000000002,"raw":"D7"}
+{"raw":"D7","pos":null,"conf":1,"e":"codeObserved","hit":20,"t":38.045000000000002,"parsed":{"zoneIdx":3,"num":7,"zone":"D","floor":null}}
+{"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","zoneVec":null,"e":"gridUpdated","residualRMS":0,"origin":null,"numVec":null,"obs":3,"targetEst":null,"confidence":1,"lever":5.9160000000000004,"t":38.045000000000002}
+{"raw":"229호885","e":"candidateRejected","t":38.045999999999999,"reason":"low-conf"}
+{"e":"devicePose","pos":[-15.371,-0.072999999999999995,-20.908000000000001],"t":38.308,"heading":[-0.125,-0.99199999999999999]}
+{"raw":"D6","t":38.359000000000002,"consecutive":2,"e":"raycastFailed"}
+{"hit":14,"e":"codeObserved","conf":1,"t":38.359000000000002,"parsed":{"num":6,"floor":null,"zone":"D","zoneIdx":3},"raw":"D6","pos":null}
+{"numVec":null,"residualRMS":0,"targetEst":null,"origin":null,"zoneVec":null,"obs":3,"t":38.359000000000002,"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","confidence":1,"lever":5.9160000000000004}
+{"reason":"low-conf","e":"candidateRejected","t":38.359000000000002,"raw":"D6"}
+{"hit":21,"src":"depth","e":"codeObserved","conf":1,"parsed":{"num":7,"floor":null,"zone":"D","zoneIdx":3},"raw":"D7","t":38.359999999999999,"pos":[-15.496,0.17999999999999999,-26.352]}
+{"numVec":null,"residualRMS":0,"targetEst":null,"origin":null,"zoneVec":null,"obs":3,"t":38.359999999999999,"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","confidence":1,"lever":5.9160000000000004}
+{"reason":"low-conf","e":"candidateRejected","t":38.360999999999997,"raw":"229g 8283"}
+{"t":38.658999999999999,"raw":"D6","e":"raycastFailed","consecutive":1}
+{"t":38.658999999999999,"parsed":{"zone":"D","num":6,"floor":null,"zoneIdx":3},"hit":15,"conf":1,"e":"codeObserved","raw":"D6","pos":null}
+{"confidence":1,"targetEst":null,"t":38.658999999999999,"origin":null,"residualRMS":0,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","numVec":null,"e":"gridUpdated","zoneVec":null,"lever":5.9160000000000004,"obs":3}
+{"src":"depth","parsed":{"zone":"D","num":7,"floor":null,"zoneIdx":3},"t":38.659999999999997,"hit":22,"conf":1,"e":"codeObserved","raw":"D7","pos":[-15.491,0.17799999999999999,-26.355]}
+{"confidence":1,"targetEst":null,"t":38.659999999999997,"origin":null,"residualRMS":0,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","numVec":null,"e":"gridUpdated","zoneVec":null,"lever":5.9160000000000004,"obs":3}
+{"t":38.659999999999997,"consecutive":1,"raw":"D7","e":"raycastFailed"}
+{"t":38.659999999999997,"parsed":{"floor":null,"zoneIdx":3,"num":7,"zone":"D"},"hit":23,"conf":1,"e":"codeObserved","raw":"D7","pos":null}
+{"confidence":1,"targetEst":null,"t":38.659999999999997,"origin":null,"residualRMS":0,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","numVec":null,"e":"gridUpdated","zoneVec":null,"lever":5.9160000000000004,"obs":3}
+{"t":38.661000000000001,"raw":"229호 8283","reason":"low-conf","e":"candidateRejected"}
+{"raw":"6","reason":"low-conf","e":"candidateRejected","t":38.991999999999997}
+{"consecutive":2,"raw":"D6","e":"raycastFailed","t":38.993000000000002}
+{"pos":null,"e":"codeObserved","conf":1,"raw":"D6","t":38.993000000000002,"parsed":{"zone":"D","num":6,"floor":null,"zoneIdx":3},"hit":16}
+{"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","confidence":1,"obs":3,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"t":38.993000000000002,"targetEst":null,"lever":5.9160000000000004}
+{"e":"raycastFailed","t":38.993000000000002,"raw":"D6","consecutive":3}
+{"pos":null,"e":"codeObserved","conf":1,"raw":"D6","t":38.993000000000002,"parsed":{"floor":null,"zoneIdx":3,"zone":"D","num":6},"hit":17}
+{"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","confidence":1,"obs":3,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"t":38.994,"targetEst":null,"lever":5.9160000000000004}
+{"pos":[-15.483000000000001,0.17399999999999999,-26.356000000000002],"e":"codeObserved","conf":1,"src":"raycast","raw":"D7","t":38.994,"parsed":{"floor":null,"zoneIdx":3,"zone":"D","num":7},"hit":24}
+{"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","confidence":1,"obs":3,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"t":38.994,"targetEst":null,"lever":5.9160000000000004}
+{"consecutive":1,"raw":"D7","e":"raycastFailed","t":38.994}
+{"pos":null,"e":"codeObserved","conf":1,"raw":"D7","t":38.994,"parsed":{"zone":"D","num":7,"floor":null,"zoneIdx":3},"hit":25}
+{"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","confidence":1,"obs":3,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"t":38.994,"targetEst":null,"lever":5.9160000000000004}
+{"raw":"D6","e":"raycastFailed","consecutive":2,"t":39.326000000000001}
+{"raw":"D6","pos":null,"hit":18,"e":"codeObserved","conf":1,"parsed":{"floor":null,"zone":"D","zoneIdx":3,"num":6},"t":39.326000000000001}
+{"residualRMS":0,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","origin":null,"zoneVec":null,"lever":5.9160000000000004,"obs":3,"targetEst":null,"numVec":null,"e":"gridUpdated","confidence":1,"t":39.326000000000001}
+{"t":39.326000000000001,"consecutive":3,"raw":"D6","e":"raycastFailed"}
+{"raw":"D6","pos":null,"hit":19,"e":"codeObserved","conf":1,"parsed":{"zone":"D","zoneIdx":3,"num":6,"floor":null},"t":39.326000000000001}
+{"residualRMS":0,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","origin":null,"zoneVec":null,"lever":5.9160000000000004,"obs":3,"targetEst":null,"numVec":null,"e":"gridUpdated","confidence":1,"t":39.326999999999998}
+{"raw":"D7","pos":[-15.493,0.16400000000000001,-26.341999999999999],"hit":26,"src":"depth","e":"codeObserved","conf":1,"parsed":{"floor":null,"zone":"D","num":7,"zoneIdx":3},"t":39.326999999999998}
+{"residualRMS":0,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","origin":null,"zoneVec":null,"lever":5.9160000000000004,"obs":3,"targetEst":null,"numVec":null,"e":"gridUpdated","confidence":1,"t":39.326999999999998}
+{"e":"raycastFailed","consecutive":1,"t":39.326999999999998,"raw":"D7"}
+{"raw":"D7","pos":null,"hit":27,"e":"codeObserved","conf":1,"parsed":{"floor":null,"zone":"D","num":7,"zoneIdx":3},"t":39.326999999999998}
+{"residualRMS":0,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","origin":null,"zoneVec":null,"lever":5.9160000000000004,"obs":3,"targetEst":null,"numVec":null,"e":"gridUpdated","confidence":1,"t":39.328000000000003}
+{"raw":"149","e":"candidateRejected","reason":"low-conf","t":39.328000000000003}
+{"raw":"E7","e":"candidateRejected","reason":"low-conf","t":39.328000000000003}
+{"heading":[-0.069000000000000006,-0.998],"e":"devicePose","pos":[-15.199,-0.068000000000000005,-21.795000000000002],"t":39.408000000000001}
+{"raw":"D6","e":"raycastFailed","t":39.658999999999999,"consecutive":2}
+{"raw":"D6","pos":null,"hit":20,"e":"codeObserved","conf":1,"parsed":{"zoneIdx":3,"zone":"D","num":6,"floor":null},"t":39.658999999999999}
+{"residualRMS":0,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","origin":null,"zoneVec":null,"lever":5.9160000000000004,"obs":3,"targetEst":null,"numVec":null,"e":"gridUpdated","confidence":1,"t":39.658999999999999}
+{"consecutive":3,"e":"raycastFailed","raw":"D6","t":39.659999999999997}
+{"raw":"D6","pos":null,"hit":21,"e":"codeObserved","conf":1,"parsed":{"floor":null,"zoneIdx":3,"zone":"D","num":6},"t":39.659999999999997}
+{"residualRMS":0,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","origin":null,"zoneVec":null,"lever":5.9160000000000004,"obs":3,"targetEst":null,"numVec":null,"e":"gridUpdated","confidence":1,"t":39.659999999999997}
+{"raw":"D7","src":"raycast","pos":[-15.497,0.17199999999999999,-26.332999999999998],"hit":28,"e":"codeObserved","conf":1,"parsed":{"floor":null,"zoneIdx":3,"zone":"D","num":7},"t":39.661000000000001}
+{"residualRMS":0,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","origin":null,"zoneVec":null,"lever":5.9160000000000004,"obs":3,"targetEst":null,"numVec":null,"e":"gridUpdated","confidence":1,"t":39.661000000000001}
+{"raw":"07","e":"candidateRejected","t":39.661000000000001,"reason":"low-conf"}
+{"raw":"D7","e":"raycastFailed","t":39.661999999999999,"consecutive":1}
+{"raw":"D7","pos":null,"hit":29,"e":"codeObserved","conf":1,"parsed":{"zoneIdx":3,"zone":"D","num":7,"floor":null},"t":39.661999999999999}
+{"residualRMS":0,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","origin":null,"zoneVec":null,"lever":5.9160000000000004,"obs":3,"targetEst":null,"numVec":null,"e":"gridUpdated","confidence":1,"t":39.661999999999999}
+{"hit":30,"pos":[-15.500999999999999,0.17299999999999999,-26.326000000000001],"raw":"D7","src":"raycast","conf":1,"t":40.026000000000003,"parsed":{"floor":null,"num":7,"zone":"D","zoneIdx":3},"e":"codeObserved"}
+{"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","confidence":1,"zoneVec":null,"obs":3,"lever":5.9160000000000004,"origin":null,"numVec":null,"targetEst":null,"residualRMS":0,"t":40.026000000000003,"e":"gridUpdated"}
+{"reason":"low-conf","raw":"D7","e":"candidateRejected","t":40.027000000000001}
+{"e":"raycastFailed","raw":"D7","t":40.027999999999999,"consecutive":1}
+{"hit":31,"pos":null,"t":40.027999999999999,"raw":"D7","conf":1,"parsed":{"num":7,"floor":null,"zone":"D","zoneIdx":3},"e":"codeObserved"}
+{"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","confidence":1,"zoneVec":null,"obs":3,"lever":5.9160000000000004,"origin":null,"numVec":null,"targetEst":null,"residualRMS":0,"t":40.027999999999999,"e":"gridUpdated"}
+{"e":"codeObserved","raw":"D7","src":"raycast","conf":1,"t":40.375999999999998,"parsed":{"floor":null,"zone":"D","zoneIdx":3,"num":7},"pos":[-15.519,0.16800000000000001,-26.326000000000001],"hit":32}
+{"e":"gridUpdated","confidence":1,"numVec":null,"lever":5.9160000000000004,"origin":null,"obs":3,"t":40.375999999999998,"zoneVec":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","residualRMS":0,"targetEst":null}
+{"consecutive":1,"raw":"D7","t":40.377000000000002,"e":"raycastFailed"}
+{"e":"codeObserved","raw":"D7","conf":1,"t":40.377000000000002,"parsed":{"zoneIdx":3,"num":7,"zone":"D","floor":null},"pos":null,"hit":33}
+{"e":"gridUpdated","confidence":1,"numVec":null,"lever":5.9160000000000004,"origin":null,"obs":3,"t":40.377000000000002,"zoneVec":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","residualRMS":0,"targetEst":null}
+{"e":"devicePose","t":40.408999999999999,"pos":[-15.066000000000001,-0.058999999999999997,-22.547000000000001],"heading":[-0.106,-0.99399999999999999]}
+{"e":"codeObserved","parsed":{"zoneIdx":3,"num":7,"zone":"D","floor":null},"t":40.692999999999998,"conf":1,"pos":[-15.532999999999999,0.17299999999999999,-26.315000000000001],"raw":"D7","src":"raycast","hit":34}
+{"obs":3,"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","residualRMS":0,"numVec":null,"t":40.692999999999998,"origin":null,"targetEst":null,"zoneVec":null,"lever":5.9160000000000004,"confidence":1}
+{"raw":"D7","e":"raycastFailed","t":40.694000000000003,"consecutive":1}
+{"e":"codeObserved","parsed":{"zone":"D","zoneIdx":3,"floor":null,"num":7},"t":40.694000000000003,"conf":1,"pos":null,"raw":"D7","hit":35}
+{"obs":3,"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","residualRMS":0,"numVec":null,"t":40.694000000000003,"origin":null,"targetEst":null,"zoneVec":null,"lever":5.9160000000000004,"confidence":1}
+{"raw":"D6","e":"raycastFailed","t":41.042999999999999,"consecutive":2}
+{"e":"codeObserved","t":41.042999999999999,"raw":"D6","conf":1,"hit":22,"parsed":{"zoneIdx":3,"zone":"D","num":6,"floor":null},"pos":null}
+{"confidence":1,"e":"gridUpdated","numVec":null,"targetEst":null,"t":41.042999999999999,"lever":5.9160000000000004,"residualRMS":0,"obs":3,"origin":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","zoneVec":null}
+{"e":"codeObserved","raw":"D7","t":41.043999999999997,"conf":1,"hit":36,"parsed":{"zoneIdx":3,"zone":"D","num":7,"floor":null},"pos":[-15.505000000000001,0.17599999999999999,-26.294],"src":"raycast"}
+{"confidence":1,"e":"gridUpdated","numVec":null,"targetEst":null,"t":41.043999999999997,"lever":5.9160000000000004,"residualRMS":0,"obs":3,"origin":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","zoneVec":null}
+{"e":"candidateRejected","t":41.043999999999997,"reason":"low-conf","raw":"D7"}
+{"e":"candidateRejected","t":41.043999999999997,"reason":"low-conf","raw":"지하 수층"}
+{"e":"raycastFailed","t":41.045000000000002,"consecutive":1,"raw":"D7"}
+{"e":"codeObserved","raw":"D7","t":41.045000000000002,"conf":1,"hit":37,"parsed":{"floor":null,"zoneIdx":3,"zone":"D","num":7},"pos":null}
+{"confidence":1,"e":"gridUpdated","numVec":null,"targetEst":null,"t":41.045000000000002,"lever":5.9160000000000004,"residualRMS":0,"obs":3,"origin":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","zoneVec":null}
+{"raw":"D6","t":41.326000000000001,"e":"raycastFailed","consecutive":2}
+{"hit":23,"raw":"D6","pos":null,"e":"codeObserved","t":41.326000000000001,"conf":1,"parsed":{"num":6,"zone":"D","zoneIdx":3,"floor":null}}
+{"origin":null,"obs":3,"zoneVec":null,"confidence":1,"numVec":null,"lever":5.9160000000000004,"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","targetEst":null,"t":41.326000000000001,"residualRMS":0}
+{"hit":38,"raw":"D7","pos":[-15.544,0.17599999999999999,-26.298999999999999],"src":"raycast","e":"codeObserved","t":41.326999999999998,"conf":1,"parsed":{"num":7,"zone":"D","zoneIdx":3,"floor":null}}
+{"origin":null,"obs":3,"zoneVec":null,"confidence":1,"numVec":null,"lever":5.9160000000000004,"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","targetEst":null,"t":41.328000000000003,"residualRMS":0}
+{"e":"candidateRejected","t":41.328000000000003,"reason":"low-conf","raw":"D7"}
+{"pos":[-14.856999999999999,-0.083000000000000004,-23.285],"e":"devicePose","heading":[-0.29499999999999998,-0.95499999999999996],"t":41.408999999999999}
+{"raw":"6","t":41.676000000000002,"reason":"skeleton-mismatch","e":"candidateRejected"}
+{"e":"codeObserved","parsed":{"num":7,"zone":"D","zoneIdx":3,"floor":null},"t":41.677,"conf":1,"pos":[-15.51,0.17699999999999999,-26.274999999999999],"raw":"D7","src":"raycast","hit":39}
+{"obs":3,"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","residualRMS":0,"numVec":null,"t":41.677,"origin":null,"targetEst":null,"zoneVec":null,"lever":5.9160000000000004,"confidence":1}
+{"e":"codeObserved","parsed":{"num":6,"zone":"D","zoneIdx":3,"floor":null},"t":42.042999999999999,"conf":1,"pos":[-19.704999999999998,0.193,-28.007000000000001],"raw":"D6","src":"depth","hit":24}
+{"obs":3,"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","residualRMS":0,"numVec":null,"t":42.042999999999999,"origin":null,"targetEst":null,"zoneVec":null,"lever":5.9160000000000004,"confidence":1}
+{"e":"codeObserved","parsed":{"num":7,"zone":"D","zoneIdx":3,"floor":null},"t":42.043999999999997,"conf":1,"pos":[-15.500999999999999,0.183,-26.262],"raw":"D7","src":"raycast","hit":40}
+{"obs":3,"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","residualRMS":0,"numVec":null,"t":42.043999999999997,"origin":null,"targetEst":null,"zoneVec":null,"lever":5.9160000000000004,"confidence":1}
+{"reason":"low-conf","t":42.326000000000001,"raw":"D\/","e":"candidateRejected"}
+{"heading":[-0.78500000000000003,-0.61899999999999999],"t":42.408999999999999,"e":"devicePose","pos":[-14.651999999999999,-0.078,-23.991]}
+{"raw":"D6","e":"raycastFailed","t":42.676000000000002,"consecutive":1}
+{"pos":null,"e":"codeObserved","conf":1,"raw":"D6","t":42.676000000000002,"hit":25,"parsed":{"zoneIdx":3,"zone":"D","num":6,"floor":null}}
+{"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","confidence":1,"obs":3,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"t":42.676000000000002,"targetEst":null,"lever":5.9160000000000004}
+{"raw":"D6","t":42.677,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"D6","t":42.677999999999997,"e":"raycastFailed","consecutive":2}
+{"pos":null,"e":"codeObserved","conf":1,"raw":"D6","t":42.677999999999997,"hit":26,"parsed":{"num":6,"zone":"D","zoneIdx":3,"floor":null}}
+{"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","confidence":1,"obs":3,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"t":42.677999999999997,"targetEst":null,"lever":5.9160000000000004}
+{"t":43.042999999999999,"e":"raycastFailed","consecutive":3,"raw":"D6"}
+{"e":"codeObserved","parsed":{"zoneIdx":3,"floor":null,"zone":"D","num":6},"t":43.042999999999999,"conf":1,"pos":null,"raw":"D6","hit":27}
+{"obs":3,"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","residualRMS":0,"numVec":null,"t":43.042999999999999,"origin":null,"targetEst":null,"zoneVec":null,"lever":5.9160000000000004,"confidence":1}
+{"e":"codeObserved","parsed":{"zone":"D","zoneIdx":3,"num":6,"floor":null},"t":43.043999999999997,"conf":1,"pos":[-19.718,0.17499999999999999,-28.027999999999999],"raw":"D6","src":"depth","hit":28}
+{"obs":3,"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","residualRMS":0,"numVec":null,"t":43.043999999999997,"origin":null,"targetEst":null,"zoneVec":null,"lever":5.9160000000000004,"confidence":1}
+{"e":"candidateRejected","t":43.045000000000002,"raw":"D6","reason":"low-conf"}
+{"t":43.359000000000002,"reason":"low-conf","raw":"CS","e":"candidateRejected"}
+{"t":43.360999999999997,"e":"raycastFailed","consecutive":1,"raw":"D6"}
+{"pos":null,"e":"codeObserved","conf":1,"raw":"D6","t":43.360999999999997,"parsed":{"zoneIdx":3,"floor":null,"zone":"D","num":6},"hit":29}
+{"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","confidence":1,"obs":3,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"t":43.360999999999997,"targetEst":null,"lever":5.9160000000000004}
+{"pos":[-19.722999999999999,0.193,-28.053999999999998],"e":"codeObserved","conf":1,"src":"depth","raw":"D6","t":43.360999999999997,"hit":30,"parsed":{"floor":null,"zoneIdx":3,"zone":"D","num":6}}
+{"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","confidence":1,"obs":3,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"t":43.360999999999997,"targetEst":null,"lever":5.9160000000000004}
+{"e":"raycastFailed","t":43.362000000000002,"raw":"D6","consecutive":1}
+{"pos":null,"e":"codeObserved","conf":1,"raw":"D6","t":43.362000000000002,"hit":31,"parsed":{"floor":null,"zoneIdx":3,"zone":"D","num":6}}
+{"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","confidence":1,"obs":3,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"t":43.362000000000002,"targetEst":null,"lever":5.9160000000000004}
+{"e":"devicePose","pos":[-14.552,-0.063,-24.667000000000002],"t":43.408999999999999,"heading":[-0.86899999999999999,-0.49399999999999999]}
+{"consecutive":2,"raw":"D6","t":43.676000000000002,"e":"raycastFailed"}
+{"raw":"D6","e":"codeObserved","pos":null,"parsed":{"zoneIdx":3,"num":6,"zone":"D","floor":null},"hit":32,"conf":1,"t":43.676000000000002}
+{"t":43.677,"confidence":1,"e":"gridUpdated","obs":3,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","targetEst":null,"zoneVec":null,"origin":null,"numVec":null,"residualRMS":0,"lever":5.9160000000000004}
+{"raw":"D6","t":43.677,"e":"codeObserved","pos":[-19.712,0.189,-28.030000000000001],"parsed":{"zoneIdx":3,"num":6,"zone":"D","floor":null},"hit":33,"conf":1,"src":"depth"}
+{"t":43.677999999999997,"confidence":1,"e":"gridUpdated","obs":3,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","targetEst":null,"zoneVec":null,"origin":null,"numVec":null,"residualRMS":0,"lever":5.9160000000000004}
+{"t":44.026000000000003,"reason":"low-conf","raw":"D5","e":"candidateRejected"}
+{"raw":"D6","consecutive":1,"t":44.027999999999999,"e":"raycastFailed"}
+{"raw":"D6","e":"codeObserved","pos":null,"conf":1,"hit":34,"parsed":{"floor":null,"zone":"D","num":6,"zoneIdx":3},"t":44.027999999999999}
+{"t":44.027999999999999,"confidence":1,"e":"gridUpdated","obs":3,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","targetEst":null,"zoneVec":null,"origin":null,"numVec":null,"residualRMS":0,"lever":5.9160000000000004}
+{"t":44.027999999999999,"reason":"low-conf","raw":"(","e":"candidateRejected"}
+{"raw":"D6","t":44.029000000000003,"e":"codeObserved","pos":[-19.716999999999999,0.185,-27.986999999999998],"parsed":{"zone":"D","num":6,"zoneIdx":3,"floor":null},"hit":35,"conf":1,"src":"depth"}
+{"t":44.029000000000003,"confidence":1,"e":"gridUpdated","obs":3,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","targetEst":null,"zoneVec":null,"origin":null,"numVec":null,"residualRMS":0,"lever":5.9160000000000004}
+{"pos":[-19.727,0.186,-28.042999999999999],"src":"depth","parsed":{"zoneIdx":3,"num":6,"zone":"D","floor":null},"t":44.343000000000004,"e":"codeObserved","hit":36,"raw":"D6","conf":1}
+{"e":"gridUpdated","origin":null,"numVec":null,"confidence":1,"t":44.343000000000004,"obs":3,"lever":5.9160000000000004,"residualRMS":0,"targetEst":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","zoneVec":null}
+{"e":"devicePose","pos":[-14.454000000000001,-0.064000000000000001,-25.379000000000001],"heading":[-0.79000000000000004,-0.61299999999999999],"t":44.408999999999999}
+{"pos":[-14.936,0.20100000000000001,-26.545999999999999],"parsed":{"num":7,"floor":null,"zoneIdx":3,"zone":"D"},"raw":"D7","e":"codeObserved","t":44.692999999999998,"hit":41,"src":"raycast","conf":1}
+{"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","lever":5.9160000000000004,"obs":3,"e":"gridUpdated","numVec":null,"confidence":1,"t":44.694000000000003,"zoneVec":null,"origin":null,"residualRMS":0,"targetEst":null}
+{"t":44.694000000000003,"reason":"low-conf","e":"candidateRejected","raw":"지해4통"}
+{"reason":"low-conf","raw":"D>","t":45.042999999999999,"e":"candidateRejected"}
+{"reason":"low-conf","raw":"지하 4층","t":45.043999999999997,"e":"candidateRejected"}
+{"raw":"D6","consecutive":1,"t":45.359999999999999,"e":"raycastFailed"}
+{"pos":null,"e":"codeObserved","parsed":{"zone":"D","zoneIdx":3,"floor":null,"num":6},"t":45.359999999999999,"hit":37,"raw":"D6","conf":1}
+{"e":"gridUpdated","origin":null,"numVec":null,"confidence":1,"t":45.359999999999999,"obs":3,"lever":5.9160000000000004,"residualRMS":0,"targetEst":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","zoneVec":null}
+{"t":45.360999999999997,"consecutive":2,"e":"raycastFailed","raw":"D6"}
+{"pos":null,"e":"codeObserved","parsed":{"zone":"D","zoneIdx":3,"floor":null,"num":6},"t":45.360999999999997,"hit":38,"raw":"D6","conf":1}
+{"e":"gridUpdated","origin":null,"numVec":null,"confidence":1,"t":45.360999999999997,"obs":3,"lever":5.9160000000000004,"residualRMS":0,"targetEst":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","zoneVec":null}
+{"pos":[-14.164999999999999,-0.11600000000000001,-26.222999999999999],"t":45.408999999999999,"e":"devicePose","heading":[-0.41199999999999998,-0.91100000000000003]}
+{"consecutive":3,"raw":"D6","t":45.677,"e":"raycastFailed"}
+{"hit":39,"conf":1,"pos":null,"raw":"D6","t":45.677,"e":"codeObserved","parsed":{"zone":"D","floor":null,"zoneIdx":3,"num":6}}
+{"origin":null,"targetEst":null,"residualRMS":0,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.zone)","numVec":null,"confidence":1,"lever":5.9160000000000004,"obs":3,"t":45.677,"e":"gridUpdated","zoneVec":null}
+{"hit":40,"conf":1,"pos":[-17.571999999999999,0.17100000000000001,-35.606000000000002],"raw":"D6","t":45.677999999999997,"e":"codeObserved","parsed":{"zone":"D","floor":null,"zoneIdx":3,"num":6},"src":"depth"}
+{"origin":null,"targetEst":null,"residualRMS":0,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","numVec":null,"confidence":0,"lever":null,"obs":2,"t":45.677999999999997,"e":"gridUpdated","zoneVec":null}
+{"hit":41,"conf":1,"pos":[-16.989999999999998,0.16600000000000001,-35.872999999999998],"raw":"D6","t":45.679000000000002,"e":"codeObserved","parsed":{"zone":"D","floor":null,"zoneIdx":3,"num":6},"src":"depth"}
+{"origin":null,"targetEst":null,"residualRMS":0,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","numVec":null,"confidence":0,"lever":null,"obs":2,"t":45.679000000000002,"e":"gridUpdated","zoneVec":null}
+{"pos":[-14.180999999999999,-0.082000000000000003,-26.969000000000001],"t":46.409999999999997,"e":"devicePose","heading":[-0.97699999999999998,-0.21199999999999999]}
+{"e":"candidateRejected","raw":"7","reason":"skeleton-mismatch","t":47.043999999999997}
+{"e":"candidateRejected","raw":"지하4층","reason":"low-conf","t":47.045000000000002}
+{"pos":[-14.351000000000001,-0.032000000000000001,-27.631],"heading":[-0.82799999999999996,0.56100000000000005],"t":47.511000000000003,"e":"devicePose"}
+{"pos":[-15.211,0.187,-27.094000000000001],"e":"codeObserved","conf":1,"src":"raycast","raw":"D7","t":47.710999999999999,"parsed":{"zone":"D","zoneIdx":3,"floor":null,"num":7},"hit":42}
+{"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","confidence":0,"obs":2,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"t":47.710999999999999,"targetEst":null,"lever":null}
+{"hit":43,"src":"raycast","e":"codeObserved","parsed":{"zone":"D","zoneIdx":3,"num":7,"floor":null},"raw":"D7","conf":1,"t":48.009999999999998,"pos":[-15.209,0.187,-27.094000000000001]}
+{"numVec":null,"residualRMS":0,"targetEst":null,"origin":null,"zoneVec":null,"obs":2,"t":48.011000000000003,"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","confidence":0,"lever":null}
+{"pos":[-15.209,0.191,-27.093],"src":"raycast","t":48.326999999999998,"conf":1,"raw":"D7","e":"codeObserved","parsed":{"num":7,"zoneIdx":3,"floor":null,"zone":"D"},"hit":44}
+{"t":48.326999999999998,"obs":2,"zoneVec":null,"lever":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","residualRMS":0,"targetEst":null,"confidence":0,"origin":null,"e":"gridUpdated","numVec":null}
+{"e":"devicePose","pos":[-14.478,-0.025999999999999999,-27.971],"heading":[-0.66700000000000004,0.745],"t":48.511000000000003}
+{"pos":[-15.208,0.191,-27.087],"e":"codeObserved","conf":1,"src":"raycast","raw":"D7","t":48.694000000000003,"hit":45,"parsed":{"zone":"D","num":7,"zoneIdx":3,"floor":null}}
+{"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","confidence":0,"obs":2,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"t":48.694000000000003,"targetEst":null,"lever":null}
+{"e":"candidateRejected","raw":"지하 4층","t":48.695,"reason":"low-conf"}
+{"hit":46,"src":"raycast","e":"codeObserved","parsed":{"zoneIdx":3,"zone":"D","num":7,"floor":null},"raw":"D7","conf":1,"t":48.994,"pos":[-15.204000000000001,0.17599999999999999,-27.097000000000001]}
+{"numVec":null,"residualRMS":0,"targetEst":null,"origin":null,"zoneVec":null,"obs":2,"t":48.994,"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","confidence":0,"lever":null}
+{"raw":"_","t":48.994999999999997,"reason":"low-conf","e":"candidateRejected"}
+{"pos":[-14.49,-0.025999999999999999,-28.539999999999999],"t":49.610999999999997,"heading":[-0.97799999999999998,0.20799999999999999],"e":"devicePose"}
+{"hit":42,"conf":1,"pos":[-19.686,0.192,-28.039999999999999],"raw":"D6","t":49.694000000000003,"e":"codeObserved","parsed":{"num":6,"floor":null,"zoneIdx":3,"zone":"D"},"src":"depth"}
+{"origin":null,"targetEst":null,"residualRMS":0,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","numVec":null,"confidence":0,"lever":null,"obs":2,"t":49.694000000000003,"e":"gridUpdated","zoneVec":null}
+{"hit":43,"raw":"D6","pos":[-19.719999999999999,0.20599999999999999,-28.045000000000002],"src":"depth","e":"codeObserved","t":50.043999999999997,"conf":1,"parsed":{"floor":null,"zone":"D","num":6,"zoneIdx":3}}
+{"origin":null,"obs":2,"zoneVec":null,"confidence":0,"numVec":null,"lever":null,"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","targetEst":null,"t":50.043999999999997,"residualRMS":0}
+{"raw":"D6","t":50.045000000000002,"consecutive":1,"e":"raycastFailed"}
+{"hit":44,"raw":"D6","pos":null,"e":"codeObserved","t":50.045999999999999,"conf":1,"parsed":{"floor":null,"zone":"D","num":6,"zoneIdx":3}}
+{"origin":null,"obs":2,"zoneVec":null,"confidence":0,"numVec":null,"lever":null,"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","targetEst":null,"t":50.045999999999999,"residualRMS":0}
+{"reason":"low-conf","e":"candidateRejected","t":50.344000000000001,"raw":"C6"}
+{"pos":[-19.725000000000001,0.20200000000000001,-28.052],"e":"codeObserved","conf":1,"src":"depth","raw":"D6","t":50.344999999999999,"hit":45,"parsed":{"num":6,"zoneIdx":3,"floor":null,"zone":"D"}}
+{"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","confidence":0,"obs":2,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"t":50.344999999999999,"targetEst":null,"lever":null}
+{"consecutive":1,"e":"raycastFailed","t":50.345999999999997,"raw":"D6"}
+{"pos":null,"e":"codeObserved","conf":1,"raw":"D6","t":50.345999999999997,"hit":46,"parsed":{"floor":null,"zone":"D","zoneIdx":3,"num":6}}
+{"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","confidence":0,"obs":2,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"t":50.345999999999997,"targetEst":null,"lever":null}
+{"t":50.345999999999997,"raw":"D5","e":"raycastFailed","consecutive":2}
+{"pos":null,"e":"codeObserved","conf":1,"raw":"D5","t":50.345999999999997,"parsed":{"num":5,"zoneIdx":3,"floor":null,"zone":"D"},"hit":1}
+{"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","confidence":0,"obs":2,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"t":50.345999999999997,"targetEst":null,"lever":null}
+{"pos":[-14.535,-0.035999999999999997,-28.620999999999999],"t":50.612000000000002,"heading":[-0.998,0.068000000000000005],"e":"devicePose"}
+{"raw":"C6","reason":"low-conf","t":50.694000000000003,"e":"candidateRejected"}
+{"hit":47,"conf":1,"pos":[-19.716000000000001,0.20399999999999999,-28.053999999999998],"raw":"D6","t":50.695,"e":"codeObserved","parsed":{"num":6,"zoneIdx":3,"floor":null,"zone":"D"},"src":"depth"}
+{"origin":null,"targetEst":null,"residualRMS":0,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","numVec":null,"confidence":0,"lever":null,"obs":2,"t":50.695,"e":"gridUpdated","zoneVec":null}
+{"raw":"제산","reason":"low-conf","t":50.695,"e":"candidateRejected"}
+{"raw":"D6","t":50.695999999999998,"consecutive":1,"e":"raycastFailed"}
+{"hit":48,"conf":1,"pos":null,"raw":"D6","t":50.695999999999998,"e":"codeObserved","parsed":{"floor":null,"zone":"D","num":6,"zoneIdx":3}}
+{"origin":null,"targetEst":null,"residualRMS":0,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","numVec":null,"confidence":0,"lever":null,"obs":2,"t":50.695999999999998,"e":"gridUpdated","zoneVec":null}
+{"raw":"D5","t":50.695999999999998,"e":"raycastFailed","consecutive":2}
+{"hit":2,"conf":1,"pos":null,"raw":"D5","t":50.695999999999998,"e":"codeObserved","parsed":{"num":5,"zoneIdx":3,"floor":null,"zone":"D"}}
+{"origin":null,"targetEst":null,"residualRMS":0,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","numVec":null,"confidence":0,"lever":null,"obs":2,"t":50.695999999999998,"e":"gridUpdated","zoneVec":null}
+{"e":"candidateRejected","reason":"low-conf","raw":"C6","t":51.043999999999997}
+{"src":"depth","e":"codeObserved","t":51.045000000000002,"pos":[-19.707000000000001,0.20399999999999999,-28.053999999999998],"hit":49,"parsed":{"num":6,"floor":null,"zone":"D","zoneIdx":3},"raw":"D6","conf":1}
+{"zoneVec":null,"e":"gridUpdated","obs":2,"numVec":null,"targetEst":null,"residualRMS":0,"confidence":0,"t":51.045000000000002,"origin":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","lever":null}
+{"e":"raycastFailed","raw":"D6","consecutive":1,"t":51.045000000000002}
+{"e":"codeObserved","t":51.045000000000002,"pos":null,"hit":50,"parsed":{"zone":"D","num":6,"zoneIdx":3,"floor":null},"raw":"D6","conf":1}
+{"zoneVec":null,"e":"gridUpdated","obs":2,"numVec":null,"targetEst":null,"residualRMS":0,"confidence":0,"t":51.045999999999999,"origin":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","lever":null}
+{"e":"raycastFailed","raw":"D5","t":51.045999999999999,"consecutive":2}
+{"e":"codeObserved","t":51.045999999999999,"pos":null,"hit":3,"parsed":{"zone":"D","num":5,"zoneIdx":3,"floor":null},"conf":1,"raw":"D5"}
+{"zoneVec":null,"e":"gridUpdated","obs":2,"numVec":null,"targetEst":null,"residualRMS":0,"confidence":0,"t":51.045999999999999,"origin":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","lever":null}
+{"e":"candidateRejected","raw":"¢5","reason":"low-conf","t":51.326999999999998}
+{"pos":[-19.678000000000001,0.19900000000000001,-28.071999999999999],"src":"depth","parsed":{"floor":null,"zone":"D","zoneIdx":3,"num":6},"t":51.328000000000003,"e":"codeObserved","hit":51,"raw":"D6","conf":1}
+{"e":"gridUpdated","origin":null,"numVec":null,"confidence":0,"t":51.329000000000001,"obs":2,"lever":null,"residualRMS":0,"targetEst":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","zoneVec":null}
+{"e":"candidateRejected","reason":"low-conf","raw":"D6","t":51.329000000000001}
+{"e":"raycastFailed","raw":"D6","consecutive":1,"t":51.329000000000001}
+{"pos":null,"e":"codeObserved","parsed":{"zone":"D","num":6,"zoneIdx":3,"floor":null},"t":51.329000000000001,"hit":52,"raw":"D6","conf":1}
+{"e":"gridUpdated","origin":null,"numVec":null,"confidence":0,"t":51.329999999999998,"obs":2,"lever":null,"residualRMS":0,"targetEst":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","zoneVec":null}
+{"e":"devicePose","t":51.712000000000003,"heading":[-0.89000000000000001,-0.45600000000000002],"pos":[-14.488,-0.042999999999999997,-28.815000000000001]}
+{"hit":53,"conf":1,"pos":[-17.66,0.20599999999999999,-35.905000000000001],"raw":"D6","t":52.694000000000003,"e":"codeObserved","parsed":{"floor":null,"zone":"D","zoneIdx":3,"num":6},"src":"depth"}
+{"origin":null,"targetEst":null,"residualRMS":0,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","numVec":null,"confidence":0,"lever":null,"obs":2,"t":52.695,"e":"gridUpdated","zoneVec":null}
+{"hit":54,"conf":1,"pos":[-17.004999999999999,0.20100000000000001,-36.110999999999997],"raw":"D6","t":52.695,"e":"codeObserved","parsed":{"floor":null,"zone":"D","zoneIdx":3,"num":6},"src":"depth"}
+{"origin":null,"targetEst":null,"residualRMS":0,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","numVec":null,"confidence":0,"lever":null,"obs":2,"t":52.695,"e":"gridUpdated","zoneVec":null}
+{"hit":47,"conf":1,"pos":[-12.848000000000001,0.22600000000000001,-34.314999999999998],"raw":"D7","t":52.695999999999998,"e":"codeObserved","parsed":{"floor":null,"zone":"D","zoneIdx":3,"num":7},"src":"depth"}
+{"origin":null,"targetEst":null,"residualRMS":0,"stage":"searching","numVec":null,"confidence":0,"lever":null,"obs":1,"t":52.695999999999998,"e":"gridUpdated","zoneVec":null}
+{"reason":"low-conf","e":"candidateRejected","t":52.697000000000003,"raw":"지하수등"}
+{"heading":[-0.040000000000000001,-0.999],"pos":[-13.933,-0.052999999999999999,-29.262],"e":"devicePose","t":52.811}
+{"raw":"D6","t":53.045000000000002,"e":"codeObserved","pos":[-16.981000000000002,0.19600000000000001,-35.978999999999999],"hit":55,"conf":1,"parsed":{"num":6,"floor":null,"zoneIdx":3,"zone":"D"},"src":"depth"}
+{"t":53.045000000000002,"confidence":0,"e":"gridUpdated","obs":1,"stage":"searching","targetEst":null,"zoneVec":null,"origin":null,"numVec":null,"residualRMS":0,"lever":null}
+{"raw":"D7","t":53.045999999999999,"e":"codeObserved","pos":[-12.867000000000001,0.221,-34.323],"hit":48,"conf":1,"parsed":{"num":7,"floor":null,"zoneIdx":3,"zone":"D"},"src":"depth"}
+{"t":53.045999999999999,"confidence":0,"e":"gridUpdated","obs":1,"stage":"searching","targetEst":null,"zoneVec":null,"origin":null,"numVec":null,"residualRMS":0,"lever":null}
+{"e":"candidateRejected","raw":"지하 4층","t":53.046999999999997,"reason":"low-conf"}
+{"hit":49,"conf":1,"pos":[-12.891999999999999,0.22500000000000001,-34.325000000000003],"raw":"D7","t":53.360999999999997,"e":"codeObserved","parsed":{"num":7,"floor":null,"zoneIdx":3,"zone":"D"},"src":"depth"}
+{"origin":null,"targetEst":null,"residualRMS":0,"stage":"searching","numVec":null,"confidence":0,"lever":null,"obs":1,"t":53.360999999999997,"e":"gridUpdated","zoneVec":null}
+{"t":53.362000000000002,"e":"candidateRejected","raw":"피하 수중","reason":"low-conf"}
+{"pos":[-12.9,0.215,-34.317],"src":"raycast","parsed":{"num":7,"zoneIdx":3,"floor":null,"zone":"D"},"t":53.695,"e":"codeObserved","hit":50,"raw":"D7","conf":1}
+{"e":"gridUpdated","origin":null,"numVec":null,"confidence":0,"t":53.695,"obs":1,"lever":null,"residualRMS":0,"targetEst":null,"stage":"searching","zoneVec":null}
+{"raw":"지하 4층","reason":"low-conf","t":53.695999999999998,"e":"candidateRejected"}
+{"pos":[-13.550000000000001,-0.051999999999999998,-29.809999999999999],"t":53.813000000000002,"heading":[0.125,-0.99199999999999999],"e":"devicePose"}
+{"e":"candidateRejected","raw":"Drceovery","t":54.043999999999997,"reason":"low-conf"}
+{"e":"candidateRejected","raw":"SHSAN","t":54.045000000000002,"reason":"low-conf"}
+{"raw":"D7","t":54.045999999999999,"e":"codeObserved","pos":[-12.904,0.217,-34.310000000000002],"hit":51,"conf":1,"parsed":{"floor":null,"zone":"D","num":7,"zoneIdx":3},"src":"raycast"}
+{"t":54.045999999999999,"confidence":0,"e":"gridUpdated","obs":1,"stage":"searching","targetEst":null,"zoneVec":null,"origin":null,"numVec":null,"residualRMS":0,"lever":null}
+{"e":"candidateRejected","raw":"지하4층","t":54.045999999999999,"reason":"low-conf"}
+{"hit":52,"conf":1,"pos":[-12.91,0.20200000000000001,-34.295000000000002],"raw":"D7","t":54.362000000000002,"e":"codeObserved","parsed":{"floor":null,"zone":"D","num":7,"zoneIdx":3},"src":"raycast"}
+{"origin":null,"targetEst":null,"residualRMS":0,"stage":"searching","numVec":null,"confidence":0,"lever":null,"obs":1,"t":54.362000000000002,"e":"gridUpdated","zoneVec":null}
+{"t":54.362000000000002,"raw":"지하 4층","reason":"low-conf","e":"candidateRejected"}
+{"t":54.363,"raw":"E7","reason":"low-conf","e":"candidateRejected"}
+{"hit":53,"raw":"D7","pos":[-12.911,0.22,-34.284999999999997],"src":"raycast","e":"codeObserved","t":54.695,"conf":1,"parsed":{"zone":"D","num":7,"zoneIdx":3,"floor":null}}
+{"origin":null,"obs":1,"zoneVec":null,"confidence":0,"numVec":null,"lever":null,"e":"gridUpdated","stage":"searching","targetEst":null,"t":54.695,"residualRMS":0}
+{"e":"raycastFailed","t":54.697000000000003,"raw":"E7","consecutive":1}
+{"hit":1,"raw":"E7","pos":null,"e":"codeObserved","t":54.697000000000003,"conf":1,"parsed":{"floor":null,"zone":"E","zoneIdx":4,"num":7}}
+{"origin":null,"obs":1,"zoneVec":null,"confidence":0,"numVec":null,"lever":null,"e":"gridUpdated","stage":"searching","targetEst":null,"t":54.697000000000003,"residualRMS":0}
+{"e":"devicePose","t":54.911999999999999,"pos":[-13.141999999999999,-0.012,-30.510999999999999],"heading":[0.035999999999999997,-0.999]}
+{"hit":54,"conf":1,"pos":[-12.914,0.21099999999999999,-34.271999999999998],"raw":"D7","t":55.045000000000002,"e":"codeObserved","parsed":{"zone":"D","num":7,"zoneIdx":3,"floor":null},"src":"raycast"}
+{"origin":null,"targetEst":null,"residualRMS":0,"stage":"searching","numVec":null,"confidence":0,"lever":null,"obs":1,"t":55.045000000000002,"e":"gridUpdated","zoneVec":null}
+{"e":"candidateRejected","raw":"지하 4층","t":55.045000000000002,"reason":"low-conf"}
+{"e":"raycastFailed","raw":"E7","t":55.045999999999999,"consecutive":1}
+{"hit":2,"conf":1,"pos":null,"raw":"E7","t":55.045999999999999,"e":"codeObserved","parsed":{"zone":"E","num":7,"zoneIdx":4,"floor":null}}
+{"origin":null,"targetEst":null,"residualRMS":0,"stage":"searching","numVec":null,"confidence":0,"lever":null,"obs":1,"t":55.045999999999999,"e":"gridUpdated","zoneVec":null}
+{"reason":"low-conf","e":"candidateRejected","t":55.344000000000001,"raw":"Drceuery"}
+{"pos":[-12.917999999999999,0.216,-34.267000000000003],"src":"raycast","parsed":{"num":7,"floor":null,"zone":"D","zoneIdx":3},"t":55.344999999999999,"e":"codeObserved","hit":55,"raw":"D7","conf":1}
+{"e":"gridUpdated","origin":null,"numVec":null,"confidence":0,"t":55.344999999999999,"obs":1,"lever":null,"residualRMS":0,"targetEst":null,"stage":"searching","zoneVec":null}
+{"reason":"low-conf","e":"candidateRejected","t":55.345999999999997,"raw":"지하 4층"}
+{"consecutive":1,"e":"raycastFailed","t":55.345999999999997,"raw":"E7"}
+{"pos":null,"e":"codeObserved","parsed":{"floor":null,"zone":"E","zoneIdx":4,"num":7},"t":55.345999999999997,"hit":3,"raw":"E7","conf":1}
+{"e":"gridUpdated","origin":null,"numVec":null,"confidence":0,"t":55.345999999999997,"obs":1,"lever":null,"residualRMS":0,"targetEst":null,"stage":"searching","zoneVec":null}
+{"hit":56,"conf":1,"pos":[-12.928000000000001,0.21099999999999999,-34.255000000000003],"raw":"D7","t":55.677999999999997,"e":"codeObserved","parsed":{"zoneIdx":3,"zone":"D","floor":null,"num":7},"src":"raycast"}
+{"origin":null,"targetEst":null,"residualRMS":0,"stage":"searching","numVec":null,"confidence":0,"lever":null,"obs":1,"t":55.677999999999997,"e":"gridUpdated","zoneVec":null}
+{"raw":"E7","consecutive":1,"t":55.679000000000002,"e":"raycastFailed"}
+{"hit":4,"conf":1,"pos":null,"raw":"E7","t":55.679000000000002,"e":"codeObserved","parsed":{"num":7,"floor":null,"zone":"E","zoneIdx":4}}
+{"origin":null,"targetEst":null,"residualRMS":0,"stage":"searching","numVec":null,"confidence":0,"lever":null,"obs":1,"t":55.679000000000002,"e":"gridUpdated","zoneVec":null}
+{"pos":[-12.763999999999999,-0.031,-31.228000000000002],"e":"devicePose","t":56.011000000000003,"heading":[-0.083000000000000004,-0.997]}
+{"e":"candidateRejected","raw":"DrCOUerY","t":56.011000000000003,"reason":"low-conf"}
+{"hit":57,"raw":"D7","pos":[-12.936,0.21299999999999999,-34.262999999999998],"src":"raycast","e":"codeObserved","t":56.012,"conf":1,"parsed":{"num":7,"zoneIdx":3,"floor":null,"zone":"D"}}
+{"origin":null,"obs":1,"zoneVec":null,"confidence":0,"numVec":null,"lever":null,"e":"gridUpdated","stage":"searching","targetEst":null,"t":56.012,"residualRMS":0}
+{"e":"candidateRejected","raw":"^","t":56.012999999999998,"reason":"low-conf"}
+{"e":"candidateRejected","raw":"D동","t":56.012999999999998,"reason":"low-conf"}
+{"e":"candidateRejected","raw":"번g","t":56.012999999999998,"reason":"low-conf"}
+{"e":"raycastFailed","raw":"E7","t":56.014000000000003,"consecutive":1}
+{"hit":5,"raw":"E7","pos":null,"e":"codeObserved","t":56.014000000000003,"conf":1,"parsed":{"num":7,"zone":"E","zoneIdx":4,"floor":null}}
+{"origin":null,"obs":1,"zoneVec":null,"confidence":0,"numVec":null,"lever":null,"e":"gridUpdated","stage":"searching","targetEst":null,"t":56.014000000000003,"residualRMS":0}
+{"raw":"D7","t":56.328000000000003,"e":"codeObserved","pos":[-12.936,0.223,-34.256999999999998],"hit":58,"parsed":{"zone":"D","zoneIdx":3,"num":7,"floor":null},"conf":1,"src":"raycast"}
+{"t":56.328000000000003,"confidence":0,"e":"gridUpdated","obs":1,"stage":"searching","targetEst":null,"zoneVec":null,"origin":null,"numVec":null,"residualRMS":0,"lever":null}
+{"t":56.329000000000001,"reason":"low-conf","e":"candidateRejected","raw":"지하 4층"}
+{"t":56.329000000000001,"reason":"low-conf","e":"candidateRejected","raw":"^"}
+{"raw":"E7","reason":"low-conf","e":"candidateRejected","t":56.329999999999998}
+{"raw":"E6","t":56.728000000000002,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"Diouery","t":56.728000000000002,"e":"candidateRejected","reason":"low-conf"}
+{"hit":59,"raw":"D7","pos":[-12.946999999999999,0.216,-34.240000000000002],"src":"raycast","e":"codeObserved","t":56.728999999999999,"conf":1,"parsed":{"floor":null,"num":7,"zone":"D","zoneIdx":3}}
+{"origin":null,"obs":1,"zoneVec":null,"confidence":0,"numVec":null,"lever":null,"e":"gridUpdated","stage":"searching","targetEst":null,"t":56.728999999999999,"residualRMS":0}
+{"raw":"^","t":56.729999999999997,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"D동","t":56.729999999999997,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"번9~","t":56.731000000000002,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"사동","t":56.731000000000002,"e":"candidateRejected","reason":"low-conf"}
+{"t":56.731000000000002,"raw":"E7","consecutive":1,"e":"raycastFailed"}
+{"hit":6,"raw":"E7","pos":null,"e":"codeObserved","t":56.731000000000002,"conf":1,"parsed":{"zone":"E","zoneIdx":4,"floor":null,"num":7}}
+{"origin":null,"obs":1,"zoneVec":null,"confidence":0,"numVec":null,"lever":null,"e":"gridUpdated","stage":"searching","targetEst":null,"t":56.731000000000002,"residualRMS":0}
+{"raw":"D7","t":56.994999999999997,"e":"codeObserved","pos":[-12.936,0.214,-34.222999999999999],"parsed":{"floor":null,"zone":"D","zoneIdx":3,"num":7},"hit":60,"conf":1,"src":"raycast"}
+{"t":56.994999999999997,"confidence":0,"e":"gridUpdated","obs":1,"stage":"searching","targetEst":null,"zoneVec":null,"origin":null,"numVec":null,"residualRMS":0,"lever":null}
+{"reason":"low-conf","e":"candidateRejected","t":56.994999999999997,"raw":"지하 4층"}
+{"reason":"low-conf","e":"candidateRejected","t":56.996000000000002,"raw":"1g~"}
+{"reason":"low-conf","e":"candidateRejected","t":56.996000000000002,"raw":"7"}
+{"reason":"low-conf","e":"candidateRejected","t":56.997,"raw":"사동"}
+{"e":"raycastFailed","consecutive":1,"t":56.997,"raw":"E7"}
+{"raw":"E7","e":"codeObserved","pos":null,"parsed":{"num":7,"floor":null,"zone":"E","zoneIdx":4},"hit":7,"conf":1,"t":56.997}
+{"t":56.997,"confidence":0,"e":"gridUpdated","obs":1,"stage":"searching","targetEst":null,"zoneVec":null,"origin":null,"numVec":null,"residualRMS":0,"lever":null}
+{"t":57.012,"pos":[-12.449,-0.014,-31.867999999999999],"heading":[-0.248,-0.96899999999999997],"e":"devicePose"}
+{"hit":61,"raw":"D7","src":"raycast","pos":[-12.943,0.222,-34.207999999999998],"e":"codeObserved","t":57.311,"conf":1,"parsed":{"num":7,"zoneIdx":3,"floor":null,"zone":"D"}}
+{"origin":null,"obs":1,"zoneVec":null,"confidence":0,"numVec":null,"lever":null,"e":"gridUpdated","stage":"searching","targetEst":null,"t":57.311999999999998,"residualRMS":0}
+{"pos":[-12.957000000000001,0.222,-34.203000000000003],"e":"codeObserved","conf":1,"src":"raycast","raw":"D7","t":57.677999999999997,"parsed":{"zone":"D","floor":null,"zoneIdx":3,"num":7},"hit":62}
+{"e":"gridUpdated","stage":"searching","confidence":0,"obs":1,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"t":57.679000000000002,"targetEst":null,"lever":null}
+{"raw":"7","t":57.68,"e":"candidateRejected","reason":"low-conf"}
+{"hit":63,"raw":"D7","src":"raycast","pos":[-12.952,0.224,-34.182000000000002],"e":"codeObserved","t":58.045000000000002,"conf":1,"parsed":{"floor":null,"zone":"D","zoneIdx":3,"num":7}}
+{"origin":null,"obs":1,"zoneVec":null,"confidence":0,"numVec":null,"lever":null,"e":"gridUpdated","stage":"searching","targetEst":null,"t":58.045000000000002,"residualRMS":0}
+{"raw":"지하 4층","e":"candidateRejected","t":58.045999999999999,"reason":"low-conf"}
+{"raw":"1","e":"candidateRejected","t":58.045999999999999,"reason":"low-conf"}
+{"raw":"7","e":"candidateRejected","t":58.046999999999997,"reason":"low-conf"}
+{"raw":"A동","e":"candidateRejected","t":58.048000000000002,"reason":"low-conf"}
+{"raw":"번g~","e":"candidateRejected","t":58.048000000000002,"reason":"low-conf"}
+{"pos":[-12.185,-0.02,-32.578000000000003],"t":58.110999999999997,"heading":[-0.45000000000000001,-0.89300000000000002],"e":"devicePose"}
+{"pos":[-12.955,0.224,-34.174999999999997],"e":"codeObserved","conf":1,"src":"raycast","raw":"D7","t":58.344999999999999,"hit":64,"parsed":{"num":7,"zoneIdx":3,"zone":"D","floor":null}}
+{"e":"gridUpdated","stage":"searching","confidence":0,"obs":1,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"t":58.344999999999999,"targetEst":null,"lever":null}
+{"e":"candidateRejected","raw":"7","reason":"low-conf","t":58.345999999999997}
+{"e":"candidateRejected","raw":"cumar","reason":"low-conf","t":58.347000000000001}
+{"raw":"D7","t":58.661999999999999,"e":"codeObserved","pos":[-12.945,0.22600000000000001,-34.151000000000003],"parsed":{"floor":null,"zone":"D","zoneIdx":3,"num":7},"hit":65,"conf":1,"src":"raycast"}
+{"t":58.661999999999999,"confidence":0,"e":"gridUpdated","obs":1,"stage":"searching","targetEst":null,"zoneVec":null,"origin":null,"numVec":null,"residualRMS":0,"lever":null}
+{"reason":"low-conf","raw":"D","t":59.045000000000002,"e":"candidateRejected"}
+{"raw":"D6","consecutive":1,"t":59.045999999999999,"e":"raycastFailed"}
+{"t":59.045999999999999,"raw":"D6","conf":1,"parsed":{"zone":"D","num":6,"floor":null,"zoneIdx":3},"e":"codeObserved","pos":null,"hit":56}
+{"t":59.045999999999999,"targetEst":null,"obs":1,"confidence":0,"residualRMS":0,"numVec":null,"stage":"searching","e":"gridUpdated","origin":null,"zoneVec":null,"lever":null}
+{"src":"depth","parsed":{"zone":"D","num":6,"floor":null,"zoneIdx":3},"conf":1,"t":59.045999999999999,"hit":57,"pos":[-17.108000000000001,0.20000000000000001,-35.959000000000003],"e":"codeObserved","raw":"D6"}
+{"stage":"searching","targetEst":null,"origin":null,"obs":1,"zoneVec":null,"confidence":0,"numVec":null,"t":59.046999999999997,"residualRMS":0,"lever":null,"e":"gridUpdated"}
+{"raw":"D","e":"candidateRejected","t":59.046999999999997,"reason":"low-conf"}
+{"raw":"지하","e":"candidateRejected","t":59.048000000000002,"reason":"low-conf"}
+{"t":59.110999999999997,"heading":[-0.90400000000000003,-0.42799999999999999],"pos":[-12.195,-0.024,-33.234000000000002],"e":"devicePose"}
+{"consecutive":1,"t":59.344999999999999,"raw":"D6","e":"raycastFailed"}
+{"conf":1,"parsed":{"zoneIdx":3,"zone":"D","num":6,"floor":null},"e":"codeObserved","pos":null,"hit":58,"t":59.344999999999999,"raw":"D6"}
+{"stage":"searching","lever":null,"e":"gridUpdated","obs":1,"confidence":0,"t":59.344999999999999,"numVec":null,"zoneVec":null,"residualRMS":0,"targetEst":null,"origin":null}
+{"t":59.345999999999997,"raw":"D6","conf":1,"parsed":{"zoneIdx":3,"zone":"D","num":6,"floor":null},"src":"depth","pos":[-17.116,0.20100000000000001,-35.957000000000001],"e":"codeObserved","hit":59}
+{"t":59.345999999999997,"targetEst":null,"obs":1,"confidence":0,"residualRMS":0,"numVec":null,"stage":"searching","e":"gridUpdated","origin":null,"zoneVec":null,"lever":null}
+{"t":59.345999999999997,"raw":"지하 4층","reason":"low-conf","e":"candidateRejected"}
+{"pos":[-17.114000000000001,0.20300000000000001,-35.935000000000002],"e":"codeObserved","conf":1,"src":"depth","raw":"D6","t":59.679000000000002,"parsed":{"floor":null,"zone":"D","zoneIdx":3,"num":6},"hit":60}
+{"e":"gridUpdated","stage":"searching","confidence":0,"obs":1,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"t":59.679000000000002,"targetEst":null,"lever":null}
+{"e":"candidateRejected","reason":"low-conf","t":59.68,"raw":"11"}
+{"e":"candidateRejected","reason":"low-conf","t":59.680999999999997,"raw":"지 4층"}
+{"raw":"D동","reason":"low-conf","e":"candidateRejected","t":60.045000000000002}
+{"e":"devicePose","heading":[-0.80500000000000005,-0.59399999999999997],"t":60.110999999999997,"pos":[-11.968,-0.040000000000000001,-34.048000000000002]}
+{"reason":"low-conf","raw":"B동","t":60.362000000000002,"e":"candidateRejected"}
+{"e":"devicePose","heading":[-0.42399999999999999,-0.90600000000000003],"t":61.110999999999997,"pos":[-11.598000000000001,-0.025999999999999999,-34.895000000000003]}
+{"reason":"low-conf","raw":"≤","e":"candidateRejected","t":61.712000000000003}
+{"reason":"low-conf","raw":"KTTC","e":"candidateRejected","t":61.713000000000001}
+{"e":"candidateRejected","reason":"low-conf","t":61.713000000000001,"raw":"CRAPHIC"}
+{"e":"candidateRejected","reason":"low-conf","t":61.713999999999999,"raw":"E7"}
+{"parsed":{"zoneIdx":4,"zone":"E","num":7,"floor":null},"conf":1,"raw":"E7","pos":[-10.318,0.20599999999999999,-42.180999999999997],"hit":8,"src":"depth","e":"codeObserved","t":62.012}
+{"origin":null,"targetEst":null,"e":"gridUpdated","obs":1,"numVec":null,"zoneVec":null,"residualRMS":0,"lever":null,"stage":"searching","t":62.012,"confidence":0}
+{"e":"candidateRejected","t":62.012999999999998,"reason":"low-conf","raw":"COCRAPE"}
+{"e":"candidateRejected","t":62.012999999999998,"reason":"low-conf","raw":"Jior"}
+{"heading":[-0.125,-0.99199999999999999],"pos":[-11.397,-0.014999999999999999,-35.725999999999999],"t":62.112000000000002,"e":"devicePose"}
+{"e":"codeObserved","hit":9,"t":62.329000000000001,"raw":"E7","pos":[-10.323,0.20499999999999999,-42.159999999999997],"parsed":{"zone":"E","zoneIdx":4,"floor":null,"num":7},"src":"depth","conf":1}
+{"stage":"searching","e":"gridUpdated","t":62.329000000000001,"origin":null,"numVec":null,"confidence":0,"lever":null,"obs":1,"residualRMS":0,"targetEst":null,"zoneVec":null}
+{"e":"candidateRejected","reason":"low-conf","raw":"E7","t":62.679000000000002}
+{"e":"codeObserved","hit":10,"t":63.012999999999998,"raw":"E7","pos":[-10.315,0.19700000000000001,-42.216999999999999],"parsed":{"zone":"E","zoneIdx":4,"num":7,"floor":null},"src":"depth","conf":1}
+{"stage":"searching","e":"gridUpdated","t":63.012999999999998,"origin":null,"numVec":null,"confidence":0,"lever":null,"obs":1,"residualRMS":0,"targetEst":null,"zoneVec":null}
+{"t":63.112000000000002,"e":"devicePose","pos":[-11.109,-0.0080000000000000002,-36.524999999999999],"heading":[0.16800000000000001,-0.98599999999999999]}
+{"reason":"low-conf","t":63.362000000000002,"e":"candidateRejected","raw":"E"}
+{"reason":"low-conf","t":63.363,"e":"candidateRejected","raw":"0"}
+{"raw":"E7","pos":[-10.321,0.21099999999999999,-42.210999999999999],"e":"codeObserved","conf":1,"parsed":{"zone":"E","zoneIdx":4,"floor":null,"num":7},"t":63.363999999999997,"hit":11,"src":"depth"}
+{"targetEst":null,"numVec":null,"e":"gridUpdated","lever":null,"zoneVec":null,"residualRMS":0,"t":63.363999999999997,"obs":1,"origin":null,"stage":"searching","confidence":0}
+{"t":63.712000000000003,"raw":"E6","consecutive":1,"e":"raycastFailed"}
+{"pos":null,"raw":"E6","t":63.713000000000001,"e":"codeObserved","parsed":{"zoneIdx":4,"floor":null,"num":6,"zone":"E"},"conf":1,"hit":1}
+{"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"obs":1,"t":63.713000000000001,"e":"gridUpdated","residualRMS":0,"confidence":0,"stage":"searching","origin":null}
+{"pos":[-10.324,0.20399999999999999,-42.206000000000003],"raw":"E7","t":63.713000000000001,"e":"codeObserved","parsed":{"zone":"E","num":7,"floor":null,"zoneIdx":4},"src":"depth","hit":12,"conf":1}
+{"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"obs":1,"t":63.713999999999999,"e":"gridUpdated","residualRMS":0,"confidence":0,"stage":"searching","origin":null}
+{"t":63.713999999999999,"raw":"E7","consecutive":1,"e":"raycastFailed"}
+{"pos":null,"raw":"E7","t":63.713999999999999,"e":"codeObserved","parsed":{"zoneIdx":4,"floor":null,"num":7,"zone":"E"},"conf":1,"hit":13}
+{"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"obs":1,"t":63.713999999999999,"e":"gridUpdated","residualRMS":0,"confidence":0,"stage":"searching","origin":null}
+{"t":63.996000000000002,"reason":"skeleton-mismatch","raw":"6","e":"candidateRejected"}
+{"pos":[-10.311,0.20100000000000001,-42.210000000000001],"raw":"E7","t":63.997,"e":"codeObserved","parsed":{"zoneIdx":4,"zone":"E","num":7,"floor":null},"src":"depth","hit":14,"conf":1}
+{"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"obs":1,"t":63.997,"e":"gridUpdated","residualRMS":0,"confidence":0,"stage":"searching","origin":null}
+{"t":64.111999999999995,"e":"devicePose","pos":[-10.805,-0.01,-37.350000000000001],"heading":[0.105,-0.99399999999999999]}
+{"e":"candidateRejected","t":64.344999999999999,"reason":"low-conf","raw":"E6"}
+{"src":"depth","parsed":{"zone":"E","num":7,"zoneIdx":4,"floor":null},"conf":1,"t":64.346999999999994,"hit":15,"pos":[-10.32,0.20499999999999999,-42.206000000000003],"e":"codeObserved","raw":"E7"}
+{"stage":"searching","targetEst":null,"origin":null,"obs":1,"zoneVec":null,"confidence":0,"numVec":null,"t":64.346999999999994,"residualRMS":0,"lever":null,"e":"gridUpdated"}
+{"consecutive":1,"e":"raycastFailed","t":64.346999999999994,"raw":"E7"}
+{"e":"codeObserved","hit":16,"t":64.346999999999994,"raw":"E7","pos":null,"parsed":{"zone":"E","zoneIdx":4,"floor":null,"num":7},"conf":1}
+{"stage":"searching","e":"gridUpdated","t":64.346999999999994,"origin":null,"numVec":null,"confidence":0,"lever":null,"obs":1,"residualRMS":0,"targetEst":null,"zoneVec":null}
+{"reason":"low-conf","e":"candidateRejected","t":64.694999999999993,"raw":"E6"}
+{"parsed":{"zoneIdx":4,"zone":"E","num":7,"floor":null},"src":"raycast","conf":1,"t":64.697000000000003,"hit":17,"pos":[-10.319000000000001,0.20100000000000001,-42.203000000000003],"e":"codeObserved","raw":"E7"}
+{"stage":"searching","targetEst":null,"origin":null,"obs":1,"zoneVec":null,"confidence":0,"numVec":null,"t":64.697000000000003,"residualRMS":0,"lever":null,"e":"gridUpdated"}
+{"consecutive":1,"e":"raycastFailed","t":64.697000000000003,"raw":"E7"}
+{"e":"codeObserved","hit":18,"t":64.697000000000003,"raw":"E7","pos":null,"parsed":{"floor":null,"zone":"E","zoneIdx":4,"num":7},"conf":1}
+{"stage":"searching","e":"gridUpdated","t":64.697000000000003,"origin":null,"numVec":null,"confidence":0,"lever":null,"obs":1,"residualRMS":0,"targetEst":null,"zoneVec":null}
+{"consecutive":2,"raw":"E6","t":65.013000000000005,"e":"raycastFailed"}
+{"parsed":{"zone":"E","floor":null,"zoneIdx":4,"num":6},"conf":1,"pos":null,"hit":2,"t":65.013000000000005,"e":"codeObserved","raw":"E6"}
+{"stage":"searching","numVec":null,"confidence":0,"targetEst":null,"t":65.013000000000005,"residualRMS":0,"lever":null,"obs":1,"e":"gridUpdated","origin":null,"zoneVec":null}
+{"hit":19,"conf":1,"pos":[-10.324999999999999,0.20300000000000001,-42.204999999999998],"raw":"E7","t":65.013999999999996,"e":"codeObserved","parsed":{"zone":"E","floor":null,"zoneIdx":4,"num":7},"src":"raycast"}
+{"origin":null,"targetEst":null,"residualRMS":0,"stage":"searching","numVec":null,"confidence":0,"lever":null,"obs":1,"t":65.013999999999996,"e":"gridUpdated","zoneVec":null}
+{"t":65.015000000000001,"consecutive":1,"raw":"E7","e":"raycastFailed"}
+{"t":65.015000000000001,"raw":"E7","conf":1,"parsed":{"num":7,"zoneIdx":4,"floor":null,"zone":"E"},"e":"codeObserved","pos":null,"hit":20}
+{"t":65.015000000000001,"targetEst":null,"obs":1,"confidence":0,"residualRMS":0,"numVec":null,"stage":"searching","e":"gridUpdated","origin":null,"zoneVec":null,"lever":null}
+{"t":65.129000000000005,"heading":[-0.034000000000000002,-0.999],"pos":[-10.506,-0.040000000000000001,-38.146999999999998],"e":"devicePose"}
+{"raw":"EE","e":"candidateRejected","t":65.379000000000005,"reason":"low-conf"}
+{"t":65.379999999999995,"raw":"E7","conf":1,"parsed":{"zone":"E","zoneIdx":4,"num":7,"floor":null},"src":"raycast","pos":[-10.339,0.20100000000000001,-42.167999999999999],"e":"codeObserved","hit":21}
+{"t":65.379999999999995,"targetEst":null,"obs":1,"confidence":0,"residualRMS":0,"numVec":null,"stage":"searching","e":"gridUpdated","origin":null,"zoneVec":null,"lever":null}
+{"reason":"low-conf","raw":"E6","t":66.061999999999998,"e":"candidateRejected"}
+{"pos":[-10.250999999999999,-0.035999999999999997,-39.063000000000002],"heading":[-0.625,-0.78100000000000003],"e":"devicePose","t":66.228999999999999}
+{"t":66.712999999999994,"e":"candidateRejected","raw":"11","reason":"low-conf"}
+{"e":"codeObserved","hit":22,"t":67.046000000000006,"raw":"E7","pos":[-10.323,0.192,-42.159999999999997],"parsed":{"zone":"E","floor":null,"zoneIdx":4,"num":7},"src":"raycast","conf":1}
+{"stage":"searching","e":"gridUpdated","t":67.046000000000006,"origin":null,"numVec":null,"confidence":0,"lever":null,"obs":1,"residualRMS":0,"targetEst":null,"zoneVec":null}
+{"t":67.046999999999997,"e":"candidateRejected","raw":"E6","reason":"low-conf"}
+{"t":67.048000000000002,"e":"candidateRejected","raw":"•.054 6595","reason":"low-conf"}
+{"t":67.048000000000002,"consecutive":1,"raw":"E7","e":"raycastFailed"}
+{"e":"codeObserved","hit":23,"t":67.048000000000002,"raw":"E7","pos":null,"parsed":{"zone":"E","zoneIdx":4,"num":7,"floor":null},"conf":1}
+{"stage":"searching","e":"gridUpdated","t":67.048000000000002,"origin":null,"numVec":null,"confidence":0,"lever":null,"obs":1,"residualRMS":0,"targetEst":null,"zoneVec":null}
+{"heading":[-0.127,-0.99199999999999999],"pos":[-9.8460000000000001,-0.13100000000000001,-39.802],"t":67.228999999999999,"e":"devicePose"}
+{"t":67.363,"e":"candidateRejected","raw":"06l 63%","reason":"low-conf"}
+{"pos":[-10.321999999999999,0.19900000000000001,-42.156999999999996],"raw":"E7","t":67.364000000000004,"e":"codeObserved","parsed":{"zone":"E","floor":null,"zoneIdx":4,"num":7},"src":"raycast","conf":1,"hit":24}
+{"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"obs":1,"t":67.364000000000004,"e":"gridUpdated","residualRMS":0,"confidence":0,"stage":"searching","origin":null}
+{"conf":1,"parsed":{"zone":"E","zoneIdx":4,"num":7,"floor":null},"e":"codeObserved","pos":[-10.327999999999999,0.20899999999999999,-42.139000000000003],"hit":25,"src":"raycast","t":67.680000000000007,"raw":"E7"}
+{"stage":"searching","lever":null,"e":"gridUpdated","obs":1,"confidence":0,"t":67.680000000000007,"numVec":null,"zoneVec":null,"residualRMS":0,"targetEst":null,"origin":null}
+{"t":68.228999999999999,"heading":[0.097000000000000003,-0.995],"pos":[-9.5990000000000002,-0.14299999999999999,-40.691000000000003],"e":"devicePose"}
+{"t":68.730000000000004,"e":"candidateRejected","raw":"지하 4층","reason":"low-conf"}
+{"t":68.730999999999995,"raw":"E7","conf":1,"parsed":{"zone":"E","zoneIdx":4,"floor":null,"num":7},"src":"depth","pos":[-7.6900000000000004,0.186,-50.210000000000001],"e":"codeObserved","hit":26}
+{"t":68.730999999999995,"targetEst":null,"obs":0,"confidence":0,"residualRMS":0,"numVec":null,"stage":"searching","e":"gridUpdated","origin":null,"zoneVec":null,"lever":null}
+{"heading":[0.20999999999999999,-0.97799999999999998],"e":"devicePose","pos":[-9.4000000000000004,-0.13,-41.500999999999998],"t":69.228999999999999}
+{"pos":[-7.6710000000000003,0.17999999999999999,-50.213999999999999],"raw":"E7","t":69.379999999999995,"e":"codeObserved","src":"depth","parsed":{"zone":"E","zoneIdx":4,"num":7,"floor":null},"conf":1,"hit":27}
+{"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"obs":0,"t":69.379999999999995,"e":"gridUpdated","residualRMS":0,"confidence":0,"stage":"searching","origin":null}
+{"raw":"E7","pos":[-7.6740000000000004,0.20699999999999999,-50.203000000000003],"e":"codeObserved","conf":1,"parsed":{"zoneIdx":4,"num":7,"floor":null,"zone":"E"},"t":69.730999999999995,"src":"depth","hit":28}
+{"targetEst":null,"numVec":null,"e":"gridUpdated","lever":null,"zoneVec":null,"residualRMS":0,"t":69.730999999999995,"obs":0,"origin":null,"stage":"searching","confidence":0}
+{"hit":29,"t":70.079999999999998,"parsed":{"zoneIdx":4,"num":7,"floor":null,"zone":"E"},"raw":"E7","pos":[-7.6669999999999998,0.191,-50.222999999999999],"conf":1,"src":"depth","e":"codeObserved"}
+{"e":"gridUpdated","t":70.081000000000003,"targetEst":null,"obs":0,"zoneVec":null,"lever":null,"origin":null,"numVec":null,"stage":"searching","residualRMS":0,"confidence":0}
+{"t":70.228999999999999,"e":"devicePose","pos":[-9.2989999999999995,-0.14499999999999999,-42.222999999999999],"heading":[0.34200000000000003,-0.93999999999999995]}
+{"t":70.397000000000006,"consecutive":1,"e":"raycastFailed","raw":"F6"}
+{"t":70.397000000000006,"conf":1,"hit":1,"parsed":{"zone":"F","floor":null,"zoneIdx":5,"num":6},"raw":"F6","pos":null,"e":"codeObserved"}
+{"residualRMS":0,"origin":null,"confidence":0,"lever":null,"obs":0,"t":70.397000000000006,"stage":"searching","zoneVec":null,"e":"gridUpdated","numVec":null,"targetEst":null}
+{"t":70.397000000000006,"src":"depth","hit":30,"parsed":{"zone":"E","floor":null,"zoneIdx":4,"num":7},"raw":"E7","conf":1,"pos":[-7.6840000000000002,0.19700000000000001,-50.198],"e":"codeObserved"}
+{"residualRMS":0,"origin":null,"confidence":0,"lever":null,"obs":0,"t":70.397999999999996,"stage":"searching","zoneVec":null,"e":"gridUpdated","numVec":null,"targetEst":null}
+{"raw":"302C8019","e":"candidateRejected","t":70.397999999999996,"reason":"low-conf"}
+{"raw":"F6","t":70.697000000000003,"consecutive":1,"e":"raycastFailed"}
+{"raw":"F6","pos":null,"e":"codeObserved","conf":1,"parsed":{"zone":"F","zoneIdx":5,"floor":null,"num":6},"t":70.697000000000003,"hit":2}
+{"targetEst":null,"numVec":null,"e":"gridUpdated","lever":null,"zoneVec":null,"residualRMS":0,"t":70.697000000000003,"obs":0,"origin":null,"stage":"searching","confidence":0}
+{"raw":"E7","pos":[-7.7050000000000001,0.21099999999999999,-50.146999999999998],"e":"codeObserved","conf":1,"parsed":{"zone":"E","floor":null,"zoneIdx":4,"num":7},"t":70.697999999999993,"hit":31,"src":"depth"}
+{"targetEst":null,"numVec":null,"e":"gridUpdated","lever":null,"zoneVec":null,"residualRMS":0,"t":70.697999999999993,"obs":0,"origin":null,"stage":"searching","confidence":0}
+{"raw":"지하 4층","e":"candidateRejected","t":70.697999999999993,"reason":"low-conf"}
+{"raw":"F7","e":"raycastFailed","consecutive":1,"t":70.698999999999998}
+{"raw":"F7","pos":null,"e":"codeObserved","conf":1,"parsed":{"floor":null,"zoneIdx":5,"num":7,"zone":"F"},"t":70.698999999999998,"hit":1}
+{"targetEst":null,"numVec":null,"e":"gridUpdated","lever":null,"zoneVec":null,"residualRMS":0,"t":70.698999999999998,"obs":0,"origin":null,"stage":"searching","confidence":0}
+{"heading":[-0.66000000000000003,-0.752],"t":71.230000000000004,"e":"devicePose","pos":[-9.2530000000000001,-0.11700000000000001,-42.905000000000001]}
+{"t":71.697000000000003,"e":"candidateRejected","reason":"low-conf","raw":"하 4층"}
+{"t":71.697999999999993,"e":"candidateRejected","reason":"low-conf","raw":"E6"}
+{"parsed":{"num":6,"floor":null,"zone":"E","zoneIdx":4},"conf":1,"raw":"E6","pos":[-14.471,0.214,-43.866999999999997],"hit":3,"src":"depth","e":"codeObserved","t":72.030000000000001}
+{"origin":null,"targetEst":null,"e":"gridUpdated","obs":1,"numVec":null,"zoneVec":null,"residualRMS":0,"lever":null,"stage":"searching","t":72.031000000000006,"confidence":0}
+{"pos":[-9.4139999999999997,-0.091999999999999998,-43.555],"t":72.230000000000004,"heading":[-1,0.017999999999999999],"e":"devicePose"}
+{"raw":"E6","pos":[-14.468999999999999,0.187,-43.860999999999997],"e":"codeObserved","conf":1,"parsed":{"floor":null,"num":6,"zone":"E","zoneIdx":4},"t":72.347999999999999,"hit":4,"src":"depth"}
+{"targetEst":null,"numVec":null,"e":"gridUpdated","lever":null,"zoneVec":null,"residualRMS":0,"t":72.347999999999999,"obs":1,"origin":null,"stage":"searching","confidence":0}
+{"raw":"E6","t":72.349000000000004,"reason":"low-conf","e":"candidateRejected"}
+{"pos":[-14.470000000000001,0.20399999999999999,-43.859999999999999],"raw":"E6","t":72.697000000000003,"e":"codeObserved","parsed":{"floor":null,"zone":"E","zoneIdx":4,"num":6},"src":"depth","conf":1,"hit":5}
+{"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"obs":1,"t":72.697999999999993,"e":"gridUpdated","residualRMS":0,"confidence":0,"stage":"searching","origin":null}
+{"e":"candidateRejected","t":72.698999999999998,"reason":"low-conf","raw":"E6"}
+{"heading":[-0.29999999999999999,-0.95399999999999996],"e":"devicePose","pos":[-9.0749999999999993,-0.115,-44.521000000000001],"t":73.331999999999994}
+{"t":73.697000000000003,"reason":"low-conf","e":"candidateRejected","raw":"E7"}
+{"consecutive":1,"e":"raycastFailed","raw":"F6","t":74.031000000000006}
+{"raw":"F6","pos":null,"e":"codeObserved","conf":1,"parsed":{"num":6,"zone":"F","zoneIdx":5,"floor":null},"t":74.031000000000006,"hit":3}
+{"targetEst":null,"numVec":null,"e":"gridUpdated","lever":null,"zoneVec":null,"residualRMS":0,"t":74.031000000000006,"obs":1,"origin":null,"stage":"searching","confidence":0}
+{"raw":"E7","pos":[-7.6779999999999999,0.19600000000000001,-50.093000000000004],"e":"codeObserved","conf":1,"parsed":{"num":7,"zone":"E","zoneIdx":4,"floor":null},"t":74.031999999999996,"hit":32,"src":"raycast"}
+{"targetEst":null,"numVec":null,"e":"gridUpdated","lever":null,"zoneVec":null,"residualRMS":0,"t":74.031999999999996,"obs":1,"origin":null,"stage":"searching","confidence":0}
+{"e":"candidateRejected","reason":"low-conf","raw":"지하 4층","t":74.031999999999996}
+{"pos":[-8.6340000000000003,-0.10100000000000001,-45.414999999999999],"t":74.430999999999997,"heading":[0.19600000000000001,-0.98099999999999998],"e":"devicePose"}
+{"consecutive":1,"e":"raycastFailed","raw":"F6","t":74.697000000000003}
+{"t":74.697000000000003,"pos":null,"conf":1,"parsed":{"num":6,"zone":"F","zoneIdx":5,"floor":null},"hit":4,"e":"codeObserved","raw":"F6"}
+{"targetEst":null,"zoneVec":null,"confidence":0,"lever":null,"t":74.697000000000003,"residualRMS":0,"origin":null,"stage":"searching","numVec":null,"e":"gridUpdated","obs":1}
+{"t":74.697999999999993,"pos":[-7.6630000000000003,0.19900000000000001,-50.060000000000002],"conf":1,"parsed":{"num":7,"zone":"E","zoneIdx":4,"floor":null},"hit":33,"src":"raycast","e":"codeObserved","raw":"E7"}
+{"targetEst":null,"zoneVec":null,"confidence":0,"lever":null,"t":74.697999999999993,"residualRMS":0,"origin":null,"stage":"searching","numVec":null,"e":"gridUpdated","obs":1}
+{"t":75.031000000000006,"pos":[-7.6769999999999996,0.193,-50.055999999999997],"conf":1,"parsed":{"floor":null,"num":7,"zoneIdx":4,"zone":"E"},"hit":34,"src":"raycast","e":"codeObserved","raw":"E7"}
+{"targetEst":null,"zoneVec":null,"confidence":0,"lever":null,"t":75.031000000000006,"residualRMS":0,"origin":null,"stage":"searching","numVec":null,"e":"gridUpdated","obs":1}
+{"raw":"E7","t":75.364000000000004,"e":"codeObserved","pos":[-7.6760000000000002,0.19800000000000001,-50.043999999999997],"parsed":{"zoneIdx":4,"zone":"E","num":7,"floor":null},"hit":35,"conf":1,"src":"raycast"}
+{"t":75.364000000000004,"confidence":0,"e":"gridUpdated","obs":1,"stage":"searching","targetEst":null,"zoneVec":null,"origin":null,"numVec":null,"residualRMS":0,"lever":null}
+{"reason":"low-conf","t":75.364999999999995,"raw":"지하 4층","e":"candidateRejected"}
+{"pos":[-8.1880000000000006,-0.090999999999999998,-46.307000000000002],"e":"devicePose","t":75.530000000000001,"heading":[0.159,-0.98699999999999999]}
+{"pos":[-7.694,0.19,-50.045999999999999],"raw":"E7","t":75.697999999999993,"e":"codeObserved","parsed":{"num":7,"zone":"E","floor":null,"zoneIdx":4},"conf":1,"hit":36,"src":"raycast"}
+{"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"obs":1,"t":75.697999999999993,"e":"gridUpdated","residualRMS":0,"confidence":0,"stage":"searching","origin":null}
+{"e":"candidateRejected","raw":"지하 사층","t":75.697999999999993,"reason":"low-conf"}
+{"hit":37,"conf":1,"pos":[-7.6820000000000004,0.20499999999999999,-50.040999999999997],"raw":"E7","t":76.048000000000002,"e":"codeObserved","parsed":{"num":7,"zone":"E","zoneIdx":4,"floor":null},"src":"raycast"}
+{"origin":null,"targetEst":null,"residualRMS":0,"stage":"searching","numVec":null,"confidence":0,"lever":null,"obs":1,"t":76.048000000000002,"e":"gridUpdated","zoneVec":null}
+{"parsed":{"num":7,"zone":"E","floor":null,"zoneIdx":4},"conf":1,"raw":"E7","pos":[-7.6929999999999996,0.20200000000000001,-50.043999999999997],"hit":38,"src":"raycast","e":"codeObserved","t":76.347999999999999}
+{"origin":null,"targetEst":null,"e":"gridUpdated","obs":1,"numVec":null,"zoneVec":null,"residualRMS":0,"lever":null,"stage":"searching","t":76.347999999999999,"confidence":0}
+{"e":"candidateRejected","raw":"지하4층","t":76.347999999999999,"reason":"low-conf"}
+{"e":"candidateRejected","raw":"F7","t":76.349000000000004,"reason":"low-conf"}
+{"heading":[0.067000000000000004,-0.998],"t":76.530000000000001,"pos":[-7.8289999999999997,-0.087999999999999995,-47.152000000000001],"e":"devicePose"}
+{"reason":"low-conf","t":76.697000000000003,"raw":"E7","e":"candidateRejected"}
+{"consecutive":1,"t":76.698999999999998,"raw":"F7","e":"raycastFailed"}
+{"t":76.698999999999998,"conf":1,"pos":null,"parsed":{"zone":"F","num":7,"zoneIdx":5,"floor":null},"hit":2,"e":"codeObserved","raw":"F7"}
+{"targetEst":null,"zoneVec":null,"confidence":0,"lever":null,"t":76.698999999999998,"residualRMS":0,"origin":null,"stage":"searching","numVec":null,"e":"gridUpdated","obs":1}
+{"pos":[-7.681,0.20200000000000001,-50.024999999999999],"raw":"E7","t":77.048000000000002,"e":"codeObserved","parsed":{"num":7,"zone":"E","floor":null,"zoneIdx":4},"src":"raycast","hit":39,"conf":1}
+{"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"obs":1,"t":77.048000000000002,"e":"gridUpdated","residualRMS":0,"confidence":0,"stage":"searching","origin":null}
+{"t":77.049000000000007,"reason":"low-conf","e":"candidateRejected","raw":"지하 4층"}
+{"consecutive":1,"t":77.049000000000007,"e":"raycastFailed","raw":"F7"}
+{"pos":null,"raw":"F7","t":77.049000000000007,"e":"codeObserved","parsed":{"floor":null,"zoneIdx":5,"zone":"F","num":7},"conf":1,"hit":3}
+{"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"obs":1,"t":77.049000000000007,"e":"gridUpdated","residualRMS":0,"confidence":0,"stage":"searching","origin":null}
+{"t":77.531000000000006,"heading":[-0.64500000000000002,-0.76400000000000001],"pos":[-7.6319999999999997,-0.067000000000000004,-48.003999999999998],"e":"devicePose"}
+{"t":77.680999999999997,"raw":"E6","reason":"low-conf","e":"candidateRejected"}
+{"raw":"E6","t":77.682000000000002,"e":"codeObserved","pos":[-11.846,0.19900000000000001,-51.814],"parsed":{"zone":"E","num":6,"zoneIdx":4,"floor":null},"hit":6,"conf":1,"src":"depth"}
+{"t":77.682000000000002,"confidence":0,"e":"gridUpdated","obs":0,"stage":"searching","targetEst":null,"zoneVec":null,"origin":null,"numVec":null,"residualRMS":0,"lever":null}
+{"e":"raycastFailed","raw":"E6","t":78.048000000000002,"consecutive":1}
+{"hit":7,"conf":1,"pos":null,"raw":"E6","t":78.048000000000002,"e":"codeObserved","parsed":{"floor":null,"zone":"E","zoneIdx":4,"num":6}}
+{"origin":null,"targetEst":null,"residualRMS":0,"stage":"searching","numVec":null,"confidence":0,"lever":null,"obs":0,"t":78.048000000000002,"e":"gridUpdated","zoneVec":null}
+{"raw":"F6","t":78.048000000000002,"reason":"low-conf","e":"candidateRejected"}
+{"pos":[-11.856999999999999,0.20999999999999999,-51.816000000000003],"raw":"E6","t":78.049000000000007,"e":"codeObserved","conf":1,"parsed":{"floor":null,"zone":"E","zoneIdx":4,"num":6},"hit":8,"src":"depth"}
+{"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"obs":0,"t":78.049000000000007,"e":"gridUpdated","residualRMS":0,"confidence":0,"stage":"searching","origin":null}
+{"t":78.313999999999993,"e":"raycastFailed","consecutive":1,"raw":"E6"}
+{"t":78.314999999999998,"pos":null,"conf":1,"parsed":{"num":6,"zone":"E","floor":null,"zoneIdx":4},"hit":9,"e":"codeObserved","raw":"E6"}
+{"targetEst":null,"zoneVec":null,"confidence":0,"lever":null,"t":78.314999999999998,"residualRMS":0,"origin":null,"stage":"searching","numVec":null,"e":"gridUpdated","obs":0}
+{"t":78.314999999999998,"pos":[-11.861000000000001,0.20000000000000001,-51.825000000000003],"conf":1,"parsed":{"num":6,"zone":"E","floor":null,"zoneIdx":4},"hit":10,"src":"depth","e":"codeObserved","raw":"E6"}
+{"targetEst":null,"zoneVec":null,"confidence":0,"lever":null,"t":78.314999999999998,"residualRMS":0,"origin":null,"stage":"searching","numVec":null,"e":"gridUpdated","obs":0}
+{"heading":[-0.83499999999999996,-0.55000000000000004],"t":78.614000000000004,"pos":[-7.4100000000000001,-0.084000000000000005,-48.850999999999999],"e":"devicePose"}
+{"e":"raycastFailed","t":78.664000000000001,"raw":"E6","consecutive":1}
+{"conf":1,"parsed":{"num":6,"floor":null,"zoneIdx":4,"zone":"E"},"pos":null,"hit":11,"t":78.665000000000006,"e":"codeObserved","raw":"E6"}
+{"stage":"searching","numVec":null,"confidence":0,"targetEst":null,"t":78.665000000000006,"residualRMS":0,"lever":null,"obs":0,"e":"gridUpdated","origin":null,"zoneVec":null}
+{"pos":[-11.865,0.20399999999999999,-51.777999999999999],"raw":"E6","t":78.665000000000006,"e":"codeObserved","conf":1,"parsed":{"num":6,"floor":null,"zoneIdx":4,"zone":"E"},"hit":12,"src":"depth"}
+{"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"obs":0,"t":78.665000000000006,"e":"gridUpdated","residualRMS":0,"confidence":0,"stage":"searching","origin":null}
+{"reason":"low-conf","t":78.665999999999997,"raw":"F6","e":"candidateRejected"}
+{"e":"raycastFailed","t":79.031000000000006,"raw":"E6","consecutive":1}
+{"pos":null,"raw":"E6","t":79.031000000000006,"e":"codeObserved","parsed":{"num":6,"floor":null,"zoneIdx":4,"zone":"E"},"conf":1,"hit":13}
+{"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"obs":0,"t":79.031999999999996,"e":"gridUpdated","residualRMS":0,"confidence":0,"stage":"searching","origin":null}
+{"parsed":{"num":6,"floor":null,"zoneIdx":4,"zone":"E"},"src":"depth","conf":1,"t":79.031999999999996,"hit":14,"pos":[-11.879,0.19900000000000001,-51.792000000000002],"e":"codeObserved","raw":"E6"}
+{"stage":"searching","targetEst":null,"origin":null,"obs":0,"zoneVec":null,"confidence":0,"numVec":null,"t":79.031999999999996,"residualRMS":0,"lever":null,"e":"gridUpdated"}
+{"heading":[-0.153,-0.98799999999999999],"t":79.631,"e":"devicePose","pos":[-6.8380000000000001,-0.12,-49.628]}
+{"raw":"1울","t":79.713999999999999,"reason":"low-conf","e":"candidateRejected"}
+{"pos":[-5.0099999999999998,0.20300000000000001,-58.006],"raw":"F7","t":80.347999999999999,"e":"codeObserved","parsed":{"floor":null,"zone":"F","zoneIdx":5,"num":7},"conf":1,"src":"depth","hit":4}
+{"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"obs":1,"t":80.347999999999999,"e":"gridUpdated","residualRMS":0,"confidence":0,"stage":"searching","origin":null}
+{"heading":[0.186,-0.98299999999999998],"t":80.631,"pos":[-6.4240000000000004,-0.122,-50.487000000000002],"e":"devicePose"}
+{"parsed":{"floor":null,"zone":"F","zoneIdx":5,"num":7},"conf":1,"raw":"F7","pos":[-4.9939999999999998,0.20000000000000001,-58.021999999999998],"hit":5,"src":"depth","e":"codeObserved","t":81.048000000000002}
+{"origin":null,"targetEst":null,"e":"gridUpdated","obs":1,"numVec":null,"zoneVec":null,"residualRMS":0,"lever":null,"stage":"searching","t":81.048000000000002,"confidence":0}
+{"raw":"=7","t":81.049000000000007,"reason":"low-conf","e":"candidateRejected"}
+{"raw":"20L","t":81.049999999999997,"reason":"low-conf","e":"candidateRejected"}
+{"pos":[-4.9950000000000001,0.23100000000000001,-57.978999999999999],"raw":"F7","t":81.314999999999998,"e":"codeObserved","conf":1,"parsed":{"zone":"F","num":7,"zoneIdx":5,"floor":null},"hit":6,"src":"depth"}
+{"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"obs":1,"t":81.314999999999998,"e":"gridUpdated","residualRMS":0,"confidence":0,"stage":"searching","origin":null}
+{"t":81.314999999999998,"raw":"1F7","e":"candidateRejected","reason":"low-conf"}
+{"t":81.697999999999993,"reason":"low-conf","e":"candidateRejected","raw":"F7"}
+{"e":"devicePose","pos":[-6.1130000000000004,-0.129,-51.402000000000001],"t":81.730999999999995,"heading":[0.187,-0.98199999999999998]}
+{"hit":7,"src":"depth","conf":1,"parsed":{"floor":null,"num":7,"zoneIdx":5,"zone":"F"},"raw":"F7","pos":[-5.0049999999999999,0.22600000000000001,-57.939999999999998],"t":82.031999999999996,"e":"codeObserved"}
+{"numVec":null,"lever":null,"obs":1,"stage":"searching","confidence":0,"targetEst":null,"origin":null,"residualRMS":0,"t":82.031999999999996,"e":"gridUpdated","zoneVec":null}
+{"reason":"low-conf","e":"candidateRejected","raw":"F6","t":82.347999999999999}
+{"hit":8,"src":"depth","conf":1,"parsed":{"zone":"F","zoneIdx":5,"num":7,"floor":null},"raw":"F7","pos":[-5.0209999999999999,0.23200000000000001,-57.929000000000002],"t":82.349000000000004,"e":"codeObserved"}
+{"numVec":null,"lever":null,"obs":1,"stage":"searching","confidence":0,"targetEst":null,"origin":null,"residualRMS":0,"t":82.349999999999994,"e":"gridUpdated","zoneVec":null}
+{"hit":9,"src":"depth","conf":1,"raw":"F7","parsed":{"zoneIdx":5,"floor":null,"num":7,"zone":"F"},"pos":[-4.9969999999999999,0.23000000000000001,-57.93],"t":82.698999999999998,"e":"codeObserved"}
+{"numVec":null,"lever":null,"obs":1,"stage":"searching","confidence":0,"targetEst":null,"origin":null,"residualRMS":0,"t":82.698999999999998,"e":"gridUpdated","zoneVec":null}
+{"raw":"F\/","t":82.698999999999998,"reason":"low-conf","e":"candidateRejected"}
+{"t":82.730999999999995,"pos":[-5.7729999999999997,-0.064000000000000001,-52.435000000000002],"e":"devicePose","heading":[0.088999999999999996,-0.996]}
+{"reason":"low-conf","t":83.015000000000001,"raw":"F7","e":"candidateRejected"}
+{"pos":[-5.0099999999999998,0.22800000000000001,-57.899999999999999],"src":"raycast","t":83.349000000000004,"raw":"F7","conf":1,"e":"codeObserved","parsed":{"zone":"F","num":7,"zoneIdx":5,"floor":null},"hit":10}
+{"residualRMS":0,"numVec":null,"confidence":0,"lever":null,"t":83.349000000000004,"origin":null,"zoneVec":null,"stage":"searching","targetEst":null,"e":"gridUpdated","obs":1}
+{"e":"raycastFailed","raw":"F7","t":83.349999999999994,"consecutive":1}
+{"pos":null,"t":83.349999999999994,"raw":"F7","conf":1,"e":"codeObserved","parsed":{"floor":null,"zone":"F","zoneIdx":5,"num":7},"hit":11}
+{"residualRMS":0,"numVec":null,"confidence":0,"lever":null,"t":83.349999999999994,"origin":null,"zoneVec":null,"stage":"searching","targetEst":null,"e":"gridUpdated","obs":1}
+{"parsed":{"zoneIdx":5,"floor":null,"num":7,"zone":"F"},"hit":12,"src":"raycast","t":83.698999999999998,"e":"codeObserved","pos":[-5.0110000000000001,0.23000000000000001,-57.893999999999998],"conf":1,"raw":"F7"}
+{"residualRMS":0,"confidence":0,"t":83.698999999999998,"e":"gridUpdated","stage":"searching","obs":1,"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"origin":null}
+{"t":83.700000000000003,"consecutive":1,"e":"raycastFailed","raw":"F7"}
+{"parsed":{"zone":"F","zoneIdx":5,"num":7,"floor":null},"hit":13,"t":83.700000000000003,"e":"codeObserved","conf":1,"pos":null,"raw":"F7"}
+{"residualRMS":0,"confidence":0,"t":83.700000000000003,"e":"gridUpdated","stage":"searching","obs":1,"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"origin":null}
+{"heading":[0.025000000000000001,-1],"t":83.730999999999995,"pos":[-5.4500000000000002,-0.036999999999999998,-53.372],"e":"devicePose"}
+{"pos":[-5.0039999999999996,0.219,-57.917999999999999],"conf":1,"src":"raycast","t":84.016000000000005,"hit":14,"parsed":{"floor":null,"zone":"F","zoneIdx":5,"num":7},"e":"codeObserved","raw":"F7"}
+{"targetEst":null,"stage":"searching","residualRMS":0,"zoneVec":null,"lever":null,"e":"gridUpdated","confidence":0,"t":84.016000000000005,"origin":null,"numVec":null,"obs":1}
+{"src":"raycast","pos":[-5.0439999999999996,0.22800000000000001,-57.932000000000002],"parsed":{"floor":null,"num":7,"zoneIdx":5,"zone":"F"},"raw":"F7","conf":1,"t":84.364999999999995,"e":"codeObserved","hit":15}
+{"origin":null,"numVec":null,"confidence":0,"lever":null,"zoneVec":null,"obs":1,"targetEst":null,"t":84.366,"e":"gridUpdated","stage":"searching","residualRMS":0}
+{"t":84.366,"consecutive":1,"raw":"F7","e":"raycastFailed"}
+{"pos":null,"parsed":{"zoneIdx":5,"floor":null,"num":7,"zone":"F"},"raw":"F7","conf":1,"t":84.366,"e":"codeObserved","hit":16}
+{"origin":null,"numVec":null,"confidence":0,"lever":null,"zoneVec":null,"obs":1,"targetEst":null,"t":84.366,"e":"gridUpdated","stage":"searching","residualRMS":0}
+{"raw":"[피착 6층","t":84.367000000000004,"e":"candidateRejected","reason":"low-conf"}
+{"src":"raycast","pos":[-5.0490000000000004,0.22800000000000001,-57.939999999999998],"parsed":{"zoneIdx":5,"floor":null,"num":7,"zone":"F"},"raw":"F7","conf":1,"t":84.665999999999997,"e":"codeObserved","hit":17}
+{"origin":null,"numVec":null,"confidence":0,"lever":null,"zoneVec":null,"obs":1,"targetEst":null,"t":84.665999999999997,"e":"gridUpdated","stage":"searching","residualRMS":0}
+{"heading":[0.017999999999999999,-1],"t":84.730999999999995,"e":"devicePose","pos":[-5.0730000000000004,-0.035999999999999997,-54.280999999999999]}
+{"t":85.031999999999996,"e":"codeObserved","conf":1,"pos":[-5.0039999999999996,0.23499999999999999,-57.927],"src":"raycast","hit":18,"raw":"F7","parsed":{"zone":"F","zoneIdx":5,"num":7,"floor":null}}
+{"targetEst":null,"origin":null,"lever":null,"t":85.031999999999996,"confidence":0,"e":"gridUpdated","residualRMS":0,"obs":1,"stage":"searching","zoneVec":null,"numVec":null}
+{"consecutive":1,"raw":"F7","t":85.033000000000001,"e":"raycastFailed"}
+{"t":85.033000000000001,"e":"codeObserved","conf":1,"pos":null,"hit":19,"raw":"F7","parsed":{"zone":"F","zoneIdx":5,"num":7,"floor":null}}
+{"targetEst":null,"origin":null,"lever":null,"t":85.033000000000001,"confidence":0,"e":"gridUpdated","residualRMS":0,"obs":1,"stage":"searching","zoneVec":null,"numVec":null}
+{"pos":[-5.016,0.22500000000000001,-57.935000000000002],"src":"raycast","parsed":{"floor":null,"num":7,"zoneIdx":5,"zone":"F"},"conf":1,"raw":"F7","t":85.366,"hit":20,"e":"codeObserved"}
+{"t":85.366,"e":"gridUpdated","obs":1,"lever":null,"zoneVec":null,"origin":null,"numVec":null,"residualRMS":0,"stage":"searching","targetEst":null,"confidence":0}
+{"consecutive":1,"raw":"F7","t":85.367000000000004,"e":"raycastFailed"}
+{"pos":null,"parsed":{"floor":null,"num":7,"zone":"F","zoneIdx":5},"raw":"F7","conf":1,"t":85.367000000000004,"hit":21,"e":"codeObserved"}
+{"t":85.367000000000004,"e":"gridUpdated","obs":1,"lever":null,"zoneVec":null,"origin":null,"numVec":null,"residualRMS":0,"stage":"searching","targetEst":null,"confidence":0}
+{"hit":22,"pos":[-5.0359999999999996,0.23699999999999999,-57.944000000000003],"parsed":{"floor":null,"num":7,"zoneIdx":5,"zone":"F"},"raw":"F7","conf":1,"t":85.715999999999994,"e":"codeObserved","src":"raycast"}
+{"origin":null,"numVec":null,"confidence":0,"lever":null,"zoneVec":null,"obs":1,"targetEst":null,"t":85.716999999999999,"e":"gridUpdated","stage":"searching","residualRMS":0}
+{"e":"raycastFailed","raw":"F7","t":85.718000000000004,"consecutive":1}
+{"pos":null,"parsed":{"floor":null,"zone":"F","zoneIdx":5,"num":7},"raw":"F7","conf":1,"t":85.718000000000004,"e":"codeObserved","hit":23}
+{"origin":null,"numVec":null,"confidence":0,"lever":null,"zoneVec":null,"obs":1,"targetEst":null,"t":85.718000000000004,"e":"gridUpdated","stage":"searching","residualRMS":0}
+{"e":"devicePose","pos":[-4.6539999999999999,-0.025000000000000001,-55.125999999999998],"heading":[-0.20499999999999999,-0.97899999999999998],"t":85.731999999999999}
+{"src":"raycast","pos":[-5.0039999999999996,0.221,-57.924999999999997],"parsed":{"zone":"F","num":7,"floor":null,"zoneIdx":5},"raw":"F7","conf":1,"t":85.998999999999995,"e":"codeObserved","hit":24}
+{"origin":null,"numVec":null,"confidence":0,"lever":null,"zoneVec":null,"obs":1,"targetEst":null,"t":85.998999999999995,"e":"gridUpdated","stage":"searching","residualRMS":0}
+{"raw":"F7","e":"candidateRejected","reason":"low-conf","t":86.364999999999995}
+{"raw":"지하4층","e":"candidateRejected","reason":"low-conf","t":86.366}
+{"e":"codeObserved","t":86.367000000000004,"raw":"F7","hit":25,"parsed":{"floor":null,"num":7,"zone":"F","zoneIdx":5},"conf":1,"src":"depth","pos":[-2.2909999999999999,0.20499999999999999,-65.959999999999994]}
+{"e":"gridUpdated","t":86.367000000000004,"residualRMS":0,"zoneVec":null,"lever":null,"obs":0,"confidence":0,"targetEst":null,"origin":null,"numVec":null,"stage":"searching"}
+{"e":"codeObserved","t":86.700000000000003,"raw":"F7","hit":26,"parsed":{"zone":"F","zoneIdx":5,"num":7,"floor":null},"conf":1,"src":"raycast","pos":[-4.9939999999999998,0.24399999999999999,-57.917999999999999]}
+{"e":"gridUpdated","t":86.700000000000003,"residualRMS":0,"zoneVec":null,"lever":null,"obs":0,"confidence":0,"targetEst":null,"origin":null,"numVec":null,"stage":"searching"}
+{"reason":"low-conf","raw":"지하4층","t":86.700999999999993,"e":"candidateRejected"}
+{"heading":[-0.44600000000000001,-0.89500000000000002],"e":"devicePose","pos":[-4.2930000000000001,-0.039,-56.030999999999999],"t":86.832999999999998}
+{"raw":"F6","e":"raycastFailed","consecutive":1,"t":87.033000000000001}
+{"hit":5,"conf":1,"raw":"F6","parsed":{"zone":"F","floor":null,"zoneIdx":5,"num":6},"pos":null,"t":87.033000000000001,"e":"codeObserved"}
+{"numVec":null,"lever":null,"obs":0,"stage":"searching","confidence":0,"targetEst":null,"origin":null,"residualRMS":0,"t":87.033000000000001,"e":"gridUpdated","zoneVec":null}
+{"hit":27,"src":"raycast","conf":1,"raw":"F7","parsed":{"zone":"F","floor":null,"zoneIdx":5,"num":7},"pos":[-5.0060000000000002,0.23400000000000001,-57.912999999999997],"t":87.034000000000006,"e":"codeObserved"}
+{"numVec":null,"lever":null,"obs":0,"stage":"searching","confidence":0,"targetEst":null,"origin":null,"residualRMS":0,"t":87.034000000000006,"e":"gridUpdated","zoneVec":null}
+{"raw":"지하4층","e":"candidateRejected","reason":"low-conf","t":87.034000000000006}
+{"pos":[-3.8969999999999998,0.080000000000000002,-57.003999999999998],"e":"devicePose","t":87.933999999999997,"heading":[-0.64900000000000002,-0.76000000000000001]}
+{"pos":[-9.1579999999999995,0.19,-59.710999999999999],"src":"depth","conf":1,"t":88.033000000000001,"hit":6,"parsed":{"floor":null,"zone":"F","zoneIdx":5,"num":6},"e":"codeObserved","raw":"F6"}
+{"targetEst":null,"stage":"searching","residualRMS":0,"zoneVec":null,"lever":null,"e":"gridUpdated","confidence":0,"t":88.033000000000001,"origin":null,"numVec":null,"obs":1}
+{"pos":[-4.4269999999999996,0.23100000000000001,-58.173000000000002],"src":"raycast","conf":1,"t":88.034000000000006,"hit":28,"parsed":{"floor":null,"zone":"F","zoneIdx":5,"num":7},"e":"codeObserved","raw":"F7"}
+{"targetEst":null,"stage":"searching","residualRMS":0,"zoneVec":null,"lever":null,"e":"gridUpdated","confidence":0,"t":88.034000000000006,"origin":null,"numVec":null,"obs":1}
+{"pos":[-4.4279999999999999,0.22800000000000001,-58.179000000000002],"src":"raycast","parsed":{"floor":null,"zone":"F","zoneIdx":5,"num":7},"conf":1,"raw":"F7","t":88.316000000000003,"hit":29,"e":"codeObserved"}
+{"t":88.316000000000003,"e":"gridUpdated","obs":1,"lever":null,"zoneVec":null,"origin":null,"numVec":null,"residualRMS":0,"stage":"searching","targetEst":null,"confidence":0}
+{"pos":[-4.4299999999999997,0.23100000000000001,-58.161999999999999],"src":"raycast","parsed":{"zone":"F","floor":null,"zoneIdx":5,"num":7},"raw":"F7","conf":1,"t":88.716999999999999,"hit":30,"e":"codeObserved"}
+{"t":88.716999999999999,"e":"gridUpdated","obs":1,"lever":null,"zoneVec":null,"origin":null,"numVec":null,"residualRMS":0,"stage":"searching","targetEst":null,"confidence":0}
+{"src":"raycast","parsed":{"zone":"F","num":7,"zoneIdx":5,"floor":null},"e":"codeObserved","raw":"F7","conf":1,"t":89.016000000000005,"pos":[-4.4320000000000004,0.245,-58.174999999999997],"hit":31}
+{"e":"gridUpdated","stage":"searching","targetEst":null,"obs":1,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"confidence":0,"t":89.016000000000005,"lever":null}
+{"e":"devicePose","pos":[-3.714,0.091999999999999998,-57.719000000000001],"t":89.016999999999996,"heading":[-0.84899999999999998,-0.52900000000000003]}
+{"pos":[-4.4359999999999999,0.23300000000000001,-58.176000000000002],"src":"raycast","parsed":{"zone":"F","floor":null,"zoneIdx":5,"num":7},"raw":"F7","conf":1,"t":89.366,"hit":32,"e":"codeObserved"}
+{"t":89.366,"e":"gridUpdated","obs":1,"lever":null,"zoneVec":null,"origin":null,"numVec":null,"residualRMS":0,"stage":"searching","targetEst":null,"confidence":0}
+{"pos":[-4.4379999999999997,0.23200000000000001,-58.182000000000002],"src":"raycast","parsed":{"num":7,"zone":"F","zoneIdx":5,"floor":null},"conf":1,"raw":"F7","t":89.716999999999999,"hit":33,"e":"codeObserved"}
+{"t":89.716999999999999,"e":"gridUpdated","obs":1,"lever":null,"zoneVec":null,"origin":null,"numVec":null,"residualRMS":0,"stage":"searching","targetEst":null,"confidence":0}
+{"parsed":{"zone":"F","floor":null,"zoneIdx":5,"num":7},"hit":34,"e":"codeObserved","raw":"F7","conf":1,"t":90.016999999999996,"pos":[-4.4370000000000003,0.22700000000000001,-58.180999999999997],"src":"raycast"}
+{"e":"gridUpdated","stage":"searching","targetEst":null,"obs":1,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"confidence":0,"t":90.016999999999996,"lever":null}
+{"e":"devicePose","t":90.018000000000001,"pos":[-3.605,0.021000000000000001,-58.408000000000001],"heading":[-0.996,0.084000000000000005]}
+{"parsed":{"zone":"F","floor":null,"zoneIdx":5,"num":7},"hit":35,"e":"codeObserved","raw":"F7","conf":1,"t":90.332999999999998,"pos":[-4.4329999999999998,0.24299999999999999,-58.191000000000003],"src":"raycast"}
+{"e":"gridUpdated","stage":"searching","targetEst":null,"obs":1,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"confidence":0,"t":90.332999999999998,"lever":null}
+{"e":"candidateRejected","reason":"low-conf","t":90.334000000000003,"raw":"지하 4층"}
+{"reason":"low-conf","t":90.683000000000007,"e":"candidateRejected","raw":"지하 4층"}
+{"reason":"low-conf","t":90.683999999999997,"e":"candidateRejected","raw":"지하4층"}
+{"t":91.033000000000001,"pos":[-3.3839999999999999,-0.0050000000000000001,-59.289999999999999],"heading":[-0.97199999999999998,-0.23699999999999999],"e":"devicePose"}
+{"e":"candidateRejected","t":92.033000000000001,"reason":"low-conf","raw":"66"}
+{"pos":[-2.351,0.223,-65.947999999999993],"src":"depth","conf":1,"t":92.034000000000006,"hit":36,"parsed":{"zoneIdx":5,"floor":null,"num":7,"zone":"F"},"e":"codeObserved","raw":"F7"}
+{"targetEst":null,"stage":"searching","residualRMS":0,"zoneVec":null,"lever":null,"e":"gridUpdated","confidence":0,"t":92.034000000000006,"origin":null,"numVec":null,"obs":1}
+{"e":"candidateRejected","t":92.034000000000006,"reason":"low-conf","raw":"지하 4층"}
+{"e":"raycastFailed","t":92.034999999999997,"raw":"G7","consecutive":1}
+{"pos":null,"conf":1,"e":"codeObserved","t":92.034999999999997,"hit":1,"parsed":{"floor":null,"zone":"G","zoneIdx":6,"num":7},"raw":"G7"}
+{"targetEst":null,"stage":"searching","residualRMS":0,"zoneVec":null,"lever":null,"e":"gridUpdated","confidence":0,"t":92.034999999999997,"origin":null,"numVec":null,"obs":1}
+{"t":92.116,"pos":[-2.8130000000000002,-0.025999999999999999,-60.363],"e":"devicePose","heading":[0.045999999999999999,-0.999]}
+{"t":92.366,"e":"raycastFailed","raw":"G6","consecutive":2}
+{"hit":1,"parsed":{"zone":"G","num":6,"zoneIdx":6,"floor":null},"t":92.366,"e":"codeObserved","conf":1,"pos":null,"raw":"G6"}
+{"residualRMS":0,"confidence":0,"t":92.366,"e":"gridUpdated","stage":"searching","obs":1,"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"origin":null}
+{"hit":37,"parsed":{"zone":"F","num":7,"zoneIdx":5,"floor":null},"src":"depth","t":92.367000000000004,"e":"codeObserved","conf":1,"pos":[-2.3420000000000001,0.24299999999999999,-65.933000000000007],"raw":"F7"}
+{"residualRMS":0,"confidence":0,"t":92.367000000000004,"e":"gridUpdated","stage":"searching","obs":1,"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"origin":null}
+{"raw":"지하 4층","t":92.367000000000004,"reason":"low-conf","e":"candidateRejected"}
+{"raw":"G7","t":92.367999999999995,"reason":"low-conf","e":"candidateRejected"}
+{"raw":"F7","pos":[-2.3340000000000001,0.23999999999999999,-65.884],"conf":1,"src":"depth","hit":38,"t":92.683000000000007,"parsed":{"floor":null,"zone":"F","zoneIdx":5,"num":7},"e":"codeObserved"}
+{"stage":"searching","origin":null,"numVec":null,"targetEst":null,"lever":null,"residualRMS":0,"t":92.683000000000007,"obs":1,"confidence":0,"zoneVec":null,"e":"gridUpdated"}
+{"parsed":{"zone":"F","floor":null,"zoneIdx":5,"num":7},"hit":39,"src":"raycast","t":93.033000000000001,"e":"codeObserved","pos":[-2.3479999999999999,0.24199999999999999,-65.870000000000005],"conf":1,"raw":"F7"}
+{"residualRMS":0,"confidence":0,"t":93.034000000000006,"e":"gridUpdated","stage":"searching","obs":1,"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"origin":null}
+{"reason":"low-conf","t":93.034000000000006,"e":"candidateRejected","raw":"지하 4층"}
+{"reason":"low-conf","t":93.034999999999997,"e":"candidateRejected","raw":"G7"}
+{"heading":[0.0089999999999999993,-1],"t":93.116,"pos":[-2.4910000000000001,-0.025999999999999999,-61.207000000000001],"e":"devicePose"}
+{"raw":"G6","t":93.382999999999996,"consecutive":1,"e":"raycastFailed"}
+{"hit":2,"e":"codeObserved","raw":"G6","conf":1,"t":93.382999999999996,"pos":null,"parsed":{"floor":null,"num":6,"zone":"G","zoneIdx":6}}
+{"e":"gridUpdated","stage":"searching","targetEst":null,"obs":1,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"confidence":0,"t":93.382999999999996,"lever":null}
+{"t":93.384,"e":"candidateRejected","raw":"¢6","reason":"low-conf"}
+{"parsed":{"floor":null,"num":7,"zone":"F","zoneIdx":5},"hit":40,"e":"codeObserved","raw":"F7","conf":1,"t":93.385000000000005,"pos":[-2.355,0.223,-65.852000000000004],"src":"raycast"}
+{"e":"gridUpdated","stage":"searching","targetEst":null,"obs":1,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"confidence":0,"t":93.385000000000005,"lever":null}
+{"t":93.385000000000005,"e":"candidateRejected","raw":"지하 4층","reason":"low-conf"}
+{"consecutive":1,"t":93.385999999999996,"e":"raycastFailed","raw":"G7"}
+{"parsed":{"zoneIdx":6,"floor":null,"num":7,"zone":"G"},"e":"codeObserved","raw":"G7","conf":1,"t":93.385999999999996,"pos":null,"hit":2}
+{"e":"gridUpdated","stage":"searching","targetEst":null,"obs":1,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"confidence":0,"t":93.385999999999996,"lever":null}
+{"t":93.385999999999996,"raw":"OUT","reason":"low-conf","e":"candidateRejected"}
+{"e":"raycastFailed","t":93.665999999999997,"consecutive":2,"raw":"G6"}
+{"e":"codeObserved","t":93.667000000000002,"raw":"G6","hit":3,"parsed":{"zone":"G","floor":null,"zoneIdx":6,"num":6},"conf":1,"pos":null}
+{"e":"gridUpdated","t":93.667000000000002,"residualRMS":0,"zoneVec":null,"lever":null,"obs":1,"confidence":0,"targetEst":null,"origin":null,"numVec":null,"stage":"searching"}
+{"e":"codeObserved","t":93.667000000000002,"raw":"F7","hit":41,"parsed":{"zone":"F","floor":null,"zoneIdx":5,"num":7},"conf":1,"src":"raycast","pos":[-2.3450000000000002,0.22,-65.896000000000001]}
+{"e":"gridUpdated","t":93.668000000000006,"residualRMS":0,"zoneVec":null,"lever":null,"obs":1,"confidence":0,"targetEst":null,"origin":null,"numVec":null,"stage":"searching"}
+{"raw":"G7","reason":"low-conf","t":93.668000000000006,"e":"candidateRejected"}
+{"raw":"¢6","t":94,"reason":"low-conf","e":"candidateRejected"}
+{"hit":42,"parsed":{"zone":"F","zoneIdx":5,"floor":null,"num":7},"src":"raycast","t":94.001000000000005,"e":"codeObserved","conf":1,"pos":[-2.3490000000000002,0.22,-65.912000000000006],"raw":"F7"}
+{"residualRMS":0,"confidence":0,"t":94.001000000000005,"e":"gridUpdated","stage":"searching","obs":1,"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"origin":null}
+{"raw":"-","t":94.001000000000005,"reason":"low-conf","e":"candidateRejected"}
+{"raw":"G7","t":94.001999999999995,"e":"raycastFailed","consecutive":1}
+{"hit":3,"parsed":{"zoneIdx":6,"num":7,"floor":null,"zone":"G"},"t":94.001999999999995,"e":"codeObserved","conf":1,"pos":null,"raw":"G7"}
+{"residualRMS":0,"confidence":0,"t":94.001999999999995,"e":"gridUpdated","stage":"searching","obs":1,"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"origin":null}
+{"t":94.132999999999996,"e":"devicePose","pos":[-2.137,-0.029999999999999999,-62.203000000000003],"heading":[-0.031,-1]}
+{"parsed":{"zone":"F","num":7,"zoneIdx":5,"floor":null},"hit":43,"src":"raycast","t":94.332999999999998,"e":"codeObserved","conf":1,"pos":[-2.335,0.219,-65.902000000000001],"raw":"F7"}
+{"residualRMS":0,"confidence":0,"t":94.334000000000003,"e":"gridUpdated","stage":"searching","obs":1,"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"origin":null}
+{"t":94.334000000000003,"raw":"지하4층","reason":"low-conf","e":"candidateRejected"}
+{"t":94.334999999999994,"raw":"쓰은","reason":"low-conf","e":"candidateRejected"}
+{"t":94.334999999999994,"raw":"G7","e":"raycastFailed","consecutive":1}
+{"hit":4,"parsed":{"zone":"G","zoneIdx":6,"num":7,"floor":null},"t":94.334999999999994,"e":"codeObserved","pos":null,"conf":1,"raw":"G7"}
+{"residualRMS":0,"confidence":0,"t":94.334999999999994,"e":"gridUpdated","stage":"searching","obs":1,"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"origin":null}
+{"t":94.334999999999994,"reason":"low-conf","e":"candidateRejected","raw":"OUT-"}
+{"t":94.683000000000007,"e":"codeObserved","src":"raycast","pos":[-2.3399999999999999,0.224,-65.902000000000001],"conf":1,"raw":"F7","hit":44,"parsed":{"zone":"F","floor":null,"zoneIdx":5,"num":7}}
+{"targetEst":null,"origin":null,"lever":null,"t":94.683000000000007,"confidence":0,"e":"gridUpdated","residualRMS":0,"obs":1,"stage":"searching","zoneVec":null,"numVec":null}
+{"t":94.683999999999997,"reason":"low-conf","e":"candidateRejected","raw":"D동"}
+{"t":94.685000000000002,"reason":"low-conf","e":"candidateRejected","raw":"번g~"}
+{"t":94.685000000000002,"reason":"low-conf","e":"candidateRejected","raw":"사동"}
+{"t":94.685000000000002,"consecutive":1,"e":"raycastFailed","raw":"G7"}
+{"t":94.685000000000002,"e":"codeObserved","conf":1,"pos":null,"hit":5,"raw":"G7","parsed":{"zone":"G","num":7,"zoneIdx":6,"floor":null}}
+{"targetEst":null,"origin":null,"lever":null,"t":94.686000000000007,"confidence":0,"e":"gridUpdated","residualRMS":0,"obs":1,"stage":"searching","zoneVec":null,"numVec":null}
+{"reason":"low-conf","e":"candidateRejected","t":94.686000000000007,"raw":"S7"}
+{"reason":"low-conf","e":"candidateRejected","t":94.686000000000007,"raw":"OUT"}
+{"t":95,"reason":"low-conf","e":"candidateRejected","raw":"6"}
+{"hit":45,"src":"raycast","e":"codeObserved","raw":"F7","conf":1,"t":95.001000000000005,"pos":[-2.3340000000000001,0.22600000000000001,-65.915000000000006],"parsed":{"zoneIdx":5,"zone":"F","floor":null,"num":7}}
+{"e":"gridUpdated","stage":"searching","targetEst":null,"obs":1,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"confidence":0,"t":95.001000000000005,"lever":null}
+{"t":95.001999999999995,"reason":"low-conf","e":"candidateRejected","raw":"내g~"}
+{"t":95.001999999999995,"reason":"low-conf","e":"candidateRejected","raw":"1"}
+{"t":95.001999999999995,"reason":"low-conf","e":"candidateRejected","raw":"사동"}
+{"t":95.003,"e":"raycastFailed","consecutive":1,"raw":"G7"}
+{"hit":6,"e":"codeObserved","raw":"G7","conf":1,"t":95.003,"pos":null,"parsed":{"zone":"G","floor":null,"zoneIdx":6,"num":7}}
+{"e":"gridUpdated","stage":"searching","targetEst":null,"obs":1,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"confidence":0,"t":95.003,"lever":null}
+{"raw":"OUT-","t":95.003,"reason":"low-conf","e":"candidateRejected"}
+{"t":95.132999999999996,"e":"devicePose","pos":[-1.897,-0.032000000000000001,-63.18],"heading":[-0.10199999999999999,-0.995]}
+{"t":95.349999999999994,"raw":"G6","consecutive":2,"e":"raycastFailed"}
+{"t":95.349999999999994,"e":"codeObserved","conf":1,"pos":null,"raw":"G6","hit":4,"parsed":{"floor":null,"zoneIdx":6,"zone":"G","num":6}}
+{"targetEst":null,"origin":null,"lever":null,"t":95.349999999999994,"confidence":0,"e":"gridUpdated","residualRMS":0,"obs":1,"stage":"searching","zoneVec":null,"numVec":null}
+{"t":95.350999999999999,"e":"codeObserved","src":"raycast","conf":1,"pos":[-2.339,0.20899999999999999,-65.926000000000002],"raw":"F7","hit":46,"parsed":{"floor":null,"zoneIdx":5,"zone":"F","num":7}}
+{"targetEst":null,"origin":null,"lever":null,"t":95.350999999999999,"confidence":0,"e":"gridUpdated","residualRMS":0,"obs":1,"stage":"searching","zoneVec":null,"numVec":null}
+{"raw":"G7","t":95.352000000000004,"reason":"low-conf","e":"candidateRejected"}
+{"pos":[-2.3319999999999999,0.215,-65.930999999999997],"src":"raycast","conf":1,"t":95.667000000000002,"hit":47,"parsed":{"zone":"F","num":7,"zoneIdx":5,"floor":null},"e":"codeObserved","raw":"F7"}
+{"targetEst":null,"stage":"searching","residualRMS":0,"zoneVec":null,"lever":null,"e":"gridUpdated","confidence":0,"t":95.667000000000002,"origin":null,"numVec":null,"obs":1}
+{"t":95.668000000000006,"reason":"low-conf","e":"candidateRejected","raw":"지하 4층"}
+{"pos":[0.38400000000000001,0.22,-73.798000000000002],"src":"depth","conf":1,"t":95.668000000000006,"hit":7,"parsed":{"zone":"G","num":7,"zoneIdx":6,"floor":null},"e":"codeObserved","raw":"G7"}
+{"targetEst":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","residualRMS":0,"zoneVec":null,"lever":null,"e":"gridUpdated","confidence":0,"t":95.668000000000006,"origin":null,"numVec":null,"obs":2}
+{"t":96,"e":"codeObserved","conf":1,"src":"raycast","pos":[-2.327,0.22900000000000001,-65.930999999999997],"raw":"F7","hit":48,"parsed":{"zone":"F","zoneIdx":5,"floor":null,"num":7}}
+{"targetEst":null,"origin":null,"lever":null,"t":96,"confidence":0,"e":"gridUpdated","residualRMS":0,"obs":2,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","zoneVec":null,"numVec":null}
+{"raw":"지하 4층","reason":"low-conf","t":96.001000000000005,"e":"candidateRejected"}
+{"raw":"A동","reason":"low-conf","t":96.001999999999995,"e":"candidateRejected"}
+{"pos":[-1.6679999999999999,-0.021000000000000001,-64.206999999999994],"t":96.233000000000004,"e":"devicePose","heading":[-0.23799999999999999,-0.97099999999999997]}
+{"t":96.349999999999994,"e":"candidateRejected","reason":"low-conf","raw":"¢6"}
+{"parsed":{"floor":null,"zone":"F","zoneIdx":5,"num":7},"hit":49,"e":"codeObserved","raw":"F7","conf":1,"t":96.350999999999999,"pos":[-2.2959999999999998,0.224,-65.924999999999997],"src":"raycast"}
+{"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","targetEst":null,"obs":2,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"confidence":0,"t":96.350999999999999,"lever":null}
+{"consecutive":1,"t":96.352000000000004,"e":"raycastFailed","raw":"G7"}
+{"hit":8,"e":"codeObserved","raw":"G7","conf":1,"t":96.352000000000004,"pos":null,"parsed":{"zoneIdx":6,"floor":null,"num":7,"zone":"G"}}
+{"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","targetEst":null,"obs":2,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"confidence":0,"t":96.352000000000004,"lever":null}
+{"conf":1,"pos":[-2.3239999999999998,0.23300000000000001,-65.933000000000007],"parsed":{"zoneIdx":5,"num":7,"zone":"F","floor":null},"t":96.667000000000002,"raw":"F7","hit":50,"e":"codeObserved","src":"raycast"}
+{"confidence":0,"numVec":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","lever":null,"t":96.667000000000002,"zoneVec":null,"obs":2,"e":"gridUpdated","residualRMS":0,"targetEst":null,"origin":null}
+{"raw":"지하 4층","t":96.668000000000006,"reason":"low-conf","e":"candidateRejected"}
+{"raw":"구해","t":96.668000000000006,"reason":"low-conf","e":"candidateRejected"}
+{"raw":"G7","t":96.668999999999997,"consecutive":1,"e":"raycastFailed"}
+{"conf":1,"t":96.668999999999997,"pos":null,"parsed":{"zoneIdx":6,"zone":"G","floor":null,"num":7},"raw":"G7","hit":9,"e":"codeObserved"}
+{"confidence":0,"numVec":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","lever":null,"t":96.668999999999997,"zoneVec":null,"obs":2,"e":"gridUpdated","residualRMS":0,"targetEst":null,"origin":null}
+{"reason":"low-conf","t":97,"e":"candidateRejected","raw":"그뿐 범구"}
+{"reason":"low-conf","t":97.001000000000005,"e":"candidateRejected","raw":"1해유ㄱ"}
+{"t":97.316000000000003,"pos":[-1.298,-0.023,-65.100999999999999],"e":"devicePose","heading":[0.121,-0.99299999999999999]}
+{"t":97.316999999999993,"reason":"low-conf","e":"candidateRejected","raw":"G7"}
+{"pos":[0.373,0.23799999999999999,-74.016000000000005],"hit":10,"src":"depth","t":97.683999999999997,"e":"codeObserved","parsed":{"zoneIdx":6,"zone":"G","floor":null,"num":7},"raw":"G7","conf":1}
+{"targetEst":null,"obs":2,"confidence":0,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","lever":null,"t":97.683999999999997,"e":"gridUpdated","numVec":null,"zoneVec":null,"origin":null,"residualRMS":0}
+{"t":98.034000000000006,"raw":"G6","reason":"low-conf","e":"candidateRejected"}
+{"t":98.034000000000006,"raw":"G7","reason":"low-conf","e":"candidateRejected"}
+{"t":98.034999999999997,"raw":"G7","consecutive":1,"e":"raycastFailed"}
+{"hit":11,"e":"codeObserved","raw":"G7","conf":1,"t":98.034999999999997,"pos":null,"parsed":{"floor":null,"zoneIdx":6,"zone":"G","num":7}}
+{"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","targetEst":null,"obs":2,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"confidence":0,"t":98.036000000000001,"lever":null}
+{"e":"candidateRejected","t":98.036000000000001,"raw":"OUT","reason":"low-conf"}
+{"e":"codeObserved","t":98.316999999999993,"raw":"G7","hit":12,"parsed":{"zoneIdx":6,"num":7,"zone":"G","floor":null},"conf":1,"src":"depth","pos":[0.373,0.223,-73.989000000000004]}
+{"e":"gridUpdated","t":98.316999999999993,"residualRMS":0,"zoneVec":null,"lever":null,"obs":2,"confidence":0,"targetEst":null,"origin":null,"numVec":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)"}
+{"e":"devicePose","pos":[-0.99399999999999999,-0.017999999999999999,-65.834999999999994],"heading":[0.222,-0.97499999999999998],"t":98.317999999999998}
+{"t":98.716999999999999,"raw":"6","reason":"skeleton-mismatch","e":"candidateRejected"}
+{"t":98.718000000000004,"raw":"G7","reason":"low-conf","e":"candidateRejected"}
+{"t":98.718999999999994,"raw":"G7","e":"raycastFailed","consecutive":1}
+{"parsed":{"zoneIdx":6,"num":7,"floor":null,"zone":"G"},"e":"codeObserved","raw":"G7","conf":1,"t":98.718999999999994,"pos":null,"hit":13}
+{"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","targetEst":null,"obs":2,"origin":null,"zoneVec":null,"numVec":null,"residualRMS":0,"confidence":0,"t":98.718999999999994,"lever":null}
+{"reason":"low-conf","raw":"OUTE","e":"candidateRejected","t":98.718999999999994}
+{"e":"raycastFailed","t":99.016999999999996,"raw":"G6","consecutive":2}
+{"pos":null,"conf":1,"e":"codeObserved","t":99.016999999999996,"hit":5,"parsed":{"floor":null,"zone":"G","zoneIdx":6,"num":6},"raw":"G6"}
+{"targetEst":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","residualRMS":0,"zoneVec":null,"lever":null,"e":"gridUpdated","confidence":0,"t":99.018000000000001,"origin":null,"numVec":null,"obs":2}
+{"pos":[0.36299999999999999,0.24299999999999999,-73.968999999999994],"conf":1,"src":"depth","t":99.018000000000001,"hit":14,"parsed":{"floor":null,"zone":"G","zoneIdx":6,"num":7},"e":"codeObserved","raw":"G7"}
+{"targetEst":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","residualRMS":0,"zoneVec":null,"lever":null,"e":"gridUpdated","confidence":0,"t":99.018000000000001,"origin":null,"numVec":null,"obs":2}
+{"t":99.019000000000005,"raw":"G7","consecutive":1,"e":"raycastFailed"}
+{"pos":null,"conf":1,"e":"codeObserved","t":99.019000000000005,"hit":15,"parsed":{"floor":null,"zoneIdx":6,"zone":"G","num":7},"raw":"G7"}
+{"targetEst":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","residualRMS":0,"zoneVec":null,"lever":null,"e":"gridUpdated","confidence":0,"t":99.019000000000005,"origin":null,"numVec":null,"obs":2}
+{"e":"candidateRejected","t":99.019000000000005,"raw":"OUTE","reason":"low-conf"}
+{"t":99.367000000000004,"raw":"06","e":"candidateRejected","reason":"low-conf"}
+{"t":99.367999999999995,"raw":"G7","e":"candidateRejected","reason":"low-conf"}
+{"t":99.367999999999995,"raw":"G7","e":"candidateRejected","reason":"low-conf"}
+{"heading":[0.14899999999999999,-0.98899999999999999],"pos":[-0.67500000000000004,-0.02,-66.713999999999999],"e":"devicePose","t":99.417000000000002}
+{"raw":"G6","t":99.700000000000003,"reason":"low-conf","e":"candidateRejected"}
+{"e":"candidateRejected","reason":"low-conf","raw":"G6","t":99.700999999999993}
+{"e":"candidateRejected","reason":"low-conf","raw":"CS","t":99.701999999999998}
+{"pos":[0.36599999999999999,0.23799999999999999,-73.900999999999996],"src":"depth","conf":1,"t":99.703000000000003,"hit":16,"parsed":{"zoneIdx":6,"num":7,"floor":null,"zone":"G"},"e":"codeObserved","raw":"G7"}
+{"targetEst":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","residualRMS":0,"zoneVec":null,"lever":null,"e":"gridUpdated","confidence":0,"t":99.703000000000003,"origin":null,"numVec":null,"obs":2}
+{"raw":"G7","t":99.703999999999994,"e":"raycastFailed","consecutive":1}
+{"pos":null,"conf":1,"e":"codeObserved","t":99.703999999999994,"hit":17,"parsed":{"zoneIdx":6,"num":7,"floor":null,"zone":"G"},"raw":"G7"}
+{"targetEst":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","residualRMS":0,"zoneVec":null,"lever":null,"e":"gridUpdated","confidence":0,"t":99.703999999999994,"origin":null,"numVec":null,"obs":2}
+{"raw":"C6","t":100.367,"e":"candidateRejected","reason":"low-conf"}
+{"conf":1,"parsed":{"zoneIdx":6,"floor":null,"num":7,"zone":"G"},"pos":[0.374,0.247,-73.900000000000006],"t":100.369,"raw":"G7","hit":18,"e":"codeObserved","src":"depth"}
+{"confidence":0,"numVec":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","lever":null,"t":100.369,"zoneVec":null,"obs":2,"e":"gridUpdated","residualRMS":0,"targetEst":null,"origin":null}
+{"raw":"G7","t":100.369,"consecutive":1,"e":"raycastFailed"}
+{"conf":1,"pos":null,"t":100.369,"parsed":{"floor":null,"num":7,"zoneIdx":6,"zone":"G"},"raw":"G7","hit":19,"e":"codeObserved"}
+{"confidence":0,"numVec":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","lever":null,"t":100.37,"zoneVec":null,"obs":2,"e":"gridUpdated","residualRMS":0,"targetEst":null,"origin":null}
+{"pos":[-0.40600000000000003,-0.052999999999999999,-67.555999999999997],"heading":[0.029999999999999999,-1],"e":"devicePose","t":100.434}
+{"e":"candidateRejected","raw":"G6","reason":"low-conf","t":101.051}
+{"e":"candidateRejected","raw":"¢6","reason":"low-conf","t":101.05200000000001}
+{"e":"devicePose","t":101.434,"heading":[0.14099999999999999,-0.98999999999999999],"pos":[-0.16500000000000001,-0.0070000000000000001,-68.477000000000004]}
+{"conf":1,"parsed":{"zoneIdx":6,"num":7,"zone":"G","floor":null},"pos":[0.377,0.247,-73.861999999999995],"t":101.73399999999999,"raw":"G7","hit":20,"e":"codeObserved","src":"depth"}
+{"confidence":0,"numVec":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","lever":null,"t":101.73399999999999,"zoneVec":null,"obs":2,"e":"gridUpdated","residualRMS":0,"targetEst":null,"origin":null}
+{"t":101.735,"raw":"G6","e":"candidateRejected","reason":"low-conf"}
+{"t":101.735,"raw":"¢6","e":"candidateRejected","reason":"low-conf"}
+{"t":101.736,"raw":"G7","consecutive":1,"e":"raycastFailed"}
+{"conf":1,"t":101.736,"parsed":{"zoneIdx":6,"floor":null,"num":7,"zone":"G"},"pos":null,"raw":"G7","hit":21,"e":"codeObserved"}
+{"confidence":0,"numVec":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","lever":null,"t":101.736,"zoneVec":null,"obs":2,"e":"gridUpdated","residualRMS":0,"targetEst":null,"origin":null}
+{"raw":"C","e":"candidateRejected","t":101.736,"reason":"low-conf"}
+{"raw":"0","e":"candidateRejected","t":101.73699999999999,"reason":"low-conf"}
+{"e":"raycastFailed","consecutive":2,"raw":"G6","t":101.98399999999999}
+{"parsed":{"num":6,"zoneIdx":6,"zone":"G","floor":null},"raw":"G6","pos":null,"e":"codeObserved","hit":6,"t":101.985,"conf":1}
+{"zoneVec":null,"origin":null,"e":"gridUpdated","lever":null,"residualRMS":0,"confidence":0,"t":101.985,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","targetEst":null,"numVec":null,"obs":2}
+{"raw":"G7","t":101.985,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"G7","t":101.986,"consecutive":3,"e":"raycastFailed"}
+{"parsed":{"floor":null,"num":7,"zoneIdx":6,"zone":"G"},"raw":"G7","pos":null,"e":"codeObserved","hit":22,"t":101.986,"conf":1}
+{"zoneVec":null,"origin":null,"e":"gridUpdated","lever":null,"residualRMS":0,"confidence":0,"t":101.986,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","targetEst":null,"numVec":null,"obs":2}
+{"t":102.351,"raw":"G7","conf":1,"parsed":{"num":7,"zoneIdx":6,"zone":"G","floor":null},"src":"raycast","pos":[0.372,0.24099999999999999,-73.843000000000004],"e":"codeObserved","hit":23}
+{"t":102.352,"targetEst":null,"obs":2,"confidence":0,"residualRMS":0,"numVec":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","e":"gridUpdated","origin":null,"zoneVec":null,"lever":null}
+{"reason":"low-conf","e":"candidateRejected","t":102.352,"raw":"a7"}
+{"t":102.518,"pos":[0.073999999999999996,-0.012,-69.497],"heading":[0.17999999999999999,-0.98399999999999999],"e":"devicePose"}
+{"e":"candidateRejected","reason":"low-conf","raw":"EIIM","t":102.718}
+{"e":"raycastFailed","consecutive":1,"raw":"G6","t":102.71899999999999}
+{"parsed":{"num":6,"zoneIdx":6,"zone":"G","floor":null},"conf":1,"raw":"G6","pos":null,"hit":7,"e":"codeObserved","t":102.71899999999999}
+{"origin":null,"targetEst":null,"e":"gridUpdated","obs":2,"numVec":null,"zoneVec":null,"residualRMS":0,"lever":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","t":102.71899999999999,"confidence":0}
+{"reason":"low-conf","t":102.71899999999999,"raw":"G7","e":"candidateRejected"}
+{"e":"raycastFailed","t":102.72,"consecutive":2,"raw":"G7"}
+{"parsed":{"floor":null,"num":7,"zoneIdx":6,"zone":"G"},"conf":1,"raw":"G7","pos":null,"hit":24,"e":"codeObserved","t":102.72}
+{"origin":null,"targetEst":null,"e":"gridUpdated","obs":2,"numVec":null,"zoneVec":null,"residualRMS":0,"lever":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","t":102.72,"confidence":0}
+{"consecutive":3,"raw":"G6","t":102.985,"e":"raycastFailed"}
+{"conf":1,"parsed":{"zoneIdx":6,"num":6,"zone":"G","floor":null},"e":"codeObserved","pos":null,"hit":8,"t":102.985,"raw":"G6"}
+{"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","lever":null,"e":"gridUpdated","obs":2,"confidence":0,"t":102.985,"numVec":null,"zoneVec":null,"residualRMS":0,"targetEst":null,"origin":null}
+{"reason":"low-conf","raw":"¢6","e":"candidateRejected","t":102.985}
+{"reason":"low-conf","raw":"G7","e":"candidateRejected","t":102.986}
+{"raw":"G7","consecutive":4,"e":"raycastFailed","t":102.986}
+{"pos":null,"raw":"G7","t":102.986,"e":"codeObserved","conf":1,"parsed":{"zoneIdx":6,"num":7,"zone":"G","floor":null},"hit":25}
+{"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"obs":2,"t":102.98699999999999,"e":"gridUpdated","residualRMS":0,"confidence":0,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","origin":null}
+{"t":103.38500000000001,"raw":"G6","consecutive":5,"e":"raycastFailed"}
+{"e":"codeObserved","conf":1,"parsed":{"zoneIdx":6,"floor":null,"num":6,"zone":"G"},"raw":"G6","t":103.38500000000001,"hit":9,"pos":null}
+{"confidence":0,"t":103.38500000000001,"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","zoneVec":null,"numVec":null,"lever":null,"targetEst":null,"origin":null,"residualRMS":0,"obs":2}
+{"raw":"06","reason":"low-conf","e":"candidateRejected","t":103.38500000000001}
+{"t":103.386,"conf":1,"pos":[0.379,0.252,-73.838999999999999],"parsed":{"zoneIdx":6,"floor":null,"num":7,"zone":"G"},"hit":26,"src":"raycast","e":"codeObserved","raw":"G7"}
+{"targetEst":null,"zoneVec":null,"confidence":0,"lever":null,"t":103.386,"residualRMS":0,"origin":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","numVec":null,"e":"gridUpdated","obs":2}
+{"raw":"G7","consecutive":1,"e":"raycastFailed","t":103.387}
+{"t":103.387,"pos":null,"conf":1,"parsed":{"zoneIdx":6,"num":7,"zone":"G","floor":null},"hit":27,"e":"codeObserved","raw":"G7"}
+{"targetEst":null,"zoneVec":null,"confidence":0,"lever":null,"t":103.387,"residualRMS":0,"origin":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","numVec":null,"e":"gridUpdated","obs":2}
+{"e":"devicePose","heading":[0.129,-0.99199999999999999],"pos":[0.32700000000000001,-0.017000000000000001,-70.471999999999994],"t":103.617}
+{"e":"raycastFailed","consecutive":2,"raw":"G6","t":103.66800000000001}
+{"pos":null,"raw":"G6","t":103.66800000000001,"e":"codeObserved","parsed":{"num":6,"zoneIdx":6,"zone":"G","floor":null},"conf":1,"hit":10}
+{"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"obs":2,"t":103.66800000000001,"e":"gridUpdated","residualRMS":0,"confidence":0,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","origin":null}
+{"reason":"low-conf","t":103.669,"raw":"G7","e":"candidateRejected"}
+{"reason":"low-conf","t":103.669,"raw":"1-19000","e":"candidateRejected"}
+{"reason":"low-conf","t":103.669,"raw":"G7","e":"candidateRejected"}
+{"raw":"G6","e":"raycastFailed","consecutive":3,"t":103.985}
+{"t":103.985,"raw":"G6","conf":1,"parsed":{"zone":"G","floor":null,"zoneIdx":6,"num":6},"e":"codeObserved","pos":null,"hit":11}
+{"t":103.985,"targetEst":null,"obs":2,"confidence":0,"residualRMS":0,"numVec":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","e":"gridUpdated","origin":null,"zoneVec":null,"lever":null}
+{"raw":"G7","t":103.985,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"G7","t":103.986,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"G7","e":"candidateRejected","reason":"low-conf","t":104.33499999999999}
+{"e":"devicePose","pos":[0.56899999999999995,-0.02,-71.332999999999998],"heading":[0.0089999999999999993,-1],"t":104.634}
+{"raw":"G7","t":104.73399999999999,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"로 10T를","t":104.735,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"G7","t":104.736,"consecutive":4,"e":"raycastFailed"}
+{"pos":null,"raw":"G7","t":104.736,"e":"codeObserved","conf":1,"parsed":{"floor":null,"num":7,"zoneIdx":6,"zone":"G"},"hit":28}
+{"targetEst":null,"zoneVec":null,"numVec":null,"lever":null,"obs":2,"t":104.736,"e":"gridUpdated","residualRMS":0,"confidence":0,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","origin":null}
+{"raw":"G7","t":105.018,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"G7","t":105.01900000000001,"consecutive":5,"e":"raycastFailed"}
+{"t":105.01900000000001,"raw":"G7","conf":1,"parsed":{"floor":null,"num":7,"zoneIdx":6,"zone":"G"},"e":"codeObserved","pos":null,"hit":29}
+{"t":105.02,"targetEst":null,"obs":2,"confidence":0,"residualRMS":0,"numVec":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","e":"gridUpdated","origin":null,"zoneVec":null,"lever":null}
+{"reason":"low-conf","raw":"지한 4출","e":"candidateRejected","t":105.02}
+{"raw":"G7","e":"candidateRejected","t":105.33499999999999,"reason":"low-conf"}
+{"raw":"지해세층","e":"candidateRejected","t":105.33499999999999,"reason":"low-conf"}
+{"raw":"C7","e":"candidateRejected","t":105.336,"reason":"low-conf"}
+{"e":"devicePose","pos":[0.85999999999999999,-0.027,-72.167000000000002],"heading":[-0.28100000000000003,-0.95999999999999996],"t":105.634}
+{"t":105.718,"raw":"G6","reason":"low-conf","e":"candidateRejected"}
+{"t":105.71899999999999,"raw":"G7","reason":"low-conf","e":"candidateRejected"}
+{"t":105.72,"raw":"지하 4층","reason":"low-conf","e":"candidateRejected"}
+{"hit":30,"t":106.01900000000001,"parsed":{"zone":"G","num":7,"floor":null,"zoneIdx":6},"raw":"G7","pos":[0.378,0.252,-73.805000000000007],"conf":1,"src":"raycast","e":"codeObserved"}
+{"e":"gridUpdated","t":106.01900000000001,"targetEst":null,"obs":2,"zoneVec":null,"lever":null,"origin":null,"numVec":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","residualRMS":0,"confidence":0}
+{"e":"candidateRejected","reason":"low-conf","raw":"지하 4층","t":106.36799999999999}
+{"pos":[1.3500000000000001,0.02,-72.951999999999998],"t":106.634,"heading":[-0.45400000000000001,-0.89100000000000001],"e":"devicePose"}
+{"raw":"C7","e":"candidateRejected","t":106.736,"reason":"low-conf"}
+{"raw":"지하 4층","e":"candidateRejected","t":106.73699999999999,"reason":"low-conf"}
+{"raw":"G7","t":107.002,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"지하 4층","t":107.003,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"¢6","t":107.003,"e":"candidateRejected","reason":"low-conf"}
+{"e":"devicePose","t":107.63500000000001,"pos":[1.6359999999999999,-0.017000000000000001,-73.721000000000004],"heading":[0.27200000000000002,-0.96199999999999997]}
+{"raw":"C7","e":"candidateRejected","t":108.068,"reason":"low-conf"}
+{"pos":[1.5329999999999999,-0.052999999999999999,-74.576999999999998],"t":108.63500000000001,"heading":[-0.17299999999999999,-0.98499999999999999],"e":"devicePose"}
+{"e":"candidateRejected","reason":"low-conf","raw":"HS","t":109.08499999999999}
+{"e":"candidateRejected","reason":"low-conf","raw":"G6","t":109.086}
+{"e":"candidateRejected","reason":"low-conf","raw":"지하 수출","t":109.086}
+{"e":"candidateRejected","reason":"low-conf","raw":"G6","t":109.087}
+{"parsed":{"floor":null,"zoneIdx":6,"zone":"G","num":7},"conf":1,"e":"codeObserved","pos":[3.1709999999999998,0.24299999999999999,-81.805000000000007],"hit":31,"src":"depth","t":109.087,"raw":"G7"}
+{"stage":"searching","lever":null,"e":"gridUpdated","obs":1,"confidence":0,"t":109.08799999999999,"numVec":null,"zoneVec":null,"residualRMS":0,"targetEst":null,"origin":null}
+{"e":"candidateRejected","reason":"low-conf","raw":"지하 4층","t":109.08799999999999}
+{"t":109.63500000000001,"pos":[1.117,-0.095000000000000001,-75.370000000000005],"heading":[-0.47699999999999998,-0.879],"e":"devicePose"}
+{"e":"candidateRejected","raw":"90","t":109.702,"reason":"low-conf"}
+{"raw":"G6","t":110.05200000000001,"consecutive":1,"e":"raycastFailed"}
+{"e":"codeObserved","t":110.053,"raw":"G6","hit":12,"parsed":{"floor":null,"num":6,"zoneIdx":6,"zone":"G"},"conf":1,"pos":null}
+{"e":"gridUpdated","t":110.053,"residualRMS":0,"zoneVec":null,"lever":null,"obs":1,"confidence":0,"targetEst":null,"origin":null,"numVec":null,"stage":"searching"}
+{"t":110.053,"reason":"low-conf","raw":"6","e":"candidateRejected"}
+{"t":110.054,"reason":"low-conf","raw":"¢6","e":"candidateRejected"}
+{"e":"devicePose","t":110.63500000000001,"pos":[0.45300000000000001,-0.073999999999999996,-76.066000000000003],"heading":[-0.76700000000000002,-0.64200000000000002]}
+{"t":111.63500000000001,"pos":[-0.42099999999999999,-0.028000000000000001,-76.668000000000006],"heading":[-1,0.002],"e":"devicePose"}
+{"raw":"G6","e":"candidateRejected","reason":"low-conf","t":111.702}
+{"t":112.036,"reason":"low-conf","raw":"55","e":"candidateRejected"}
+{"e":"codeObserved","conf":1,"parsed":{"floor":null,"num":6,"zoneIdx":6,"zone":"G"},"src":"raycast","raw":"G6","t":112.03700000000001,"hit":13,"pos":[-3.8410000000000002,0.26200000000000001,-75.739999999999995]}
+{"confidence":0,"t":112.038,"e":"gridUpdated","stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","zoneVec":null,"numVec":null,"lever":null,"targetEst":null,"origin":null,"residualRMS":0,"obs":2}
+{"parsed":{"floor":null,"zoneIdx":6,"zone":"G","num":6},"raw":"G6","conf":1,"src":"raycast","t":112.35299999999999,"pos":[-3.8490000000000002,0.27300000000000002,-75.730999999999995],"e":"codeObserved","hit":14}
+{"lever":null,"numVec":null,"stage":"needMoreObservation(missing: Navigation.GridEstimate.Axis.number)","obs":2,"origin":null,"residualRMS":0,"t":112.35299999999999,"targetEst":null,"confidence":0,"e":"gridUpdated","zoneVec":null}
+{"e":"devicePose","heading":[-0.92400000000000004,0.38200000000000001],"pos":[-1.349,-0.0070000000000000001,-76.884],"t":112.636}
+{"reason":"low-conf","raw":"F6","t":112.71899999999999,"e":"candidateRejected"}
+{"reason":"low-conf","e":"candidateRejected","raw":"6","t":112.72}
+{"t":113.069,"raw":"G6","reason":"low-conf","e":"candidateRejected"}
+{"t":113.06999999999999,"raw":"소화전","reason":"low-conf","e":"candidateRejected"}
+{"e":"candidateRejected","t":113.352,"reason":"low-conf","raw":"G6"}
+{"e":"candidateRejected","raw":"11%","reason":"low-conf","t":113.736}
+{"e":"candidateRejected","raw":"G6","reason":"low-conf","t":113.73699999999999}
+{"e":"candidateRejected","raw":"방수기구합","reason":"low-conf","t":113.73699999999999}
+{"e":"candidateRejected","raw":"FREMDEANT","reason":"low-conf","t":113.738}
+{"pos":[-2.2559999999999998,-0.0080000000000000002,-76.936999999999998],"t":113.738,"heading":[-0.82999999999999996,0.55800000000000005],"e":"devicePose"}
+{"e":"candidateRejected","raw":"F6","reason":"low-conf","t":114.01900000000001}
+{"e":"candidateRejected","raw":"방수기구화!","reason":"low-conf","t":114.02}
+{"e":"candidateRejected","raw":"FRE MORNT","reason":"low-conf","t":114.021}
+{"raw":"5","t":114.386,"reason":"low-conf","e":"candidateRejected"}
+{"raw":"소초","t":114.387,"reason":"low-conf","e":"candidateRejected"}
+{"heading":[-0.879,0.47699999999999998],"pos":[-3.1850000000000001,-0.070999999999999994,-77.304000000000002],"e":"devicePose","t":114.836}
+{"t":115.93600000000001,"heading":[0.28999999999999998,-0.95699999999999996],"pos":[-3.6320000000000001,0.064000000000000001,-77.950000000000003],"e":"devicePose"}
+{"reason":"low-conf","e":"candidateRejected","t":116.053,"raw":"롯V"}
+{"reason":"low-conf","e":"candidateRejected","t":116.054,"raw":"6"}
+{"reason":"low-conf","e":"candidateRejected","t":116.054,"raw":"지하 4층"}
+{"reason":"low-conf","e":"candidateRejected","t":116.054,"raw":"36년 5300"}
+{"reason":"low-conf","e":"candidateRejected","t":116.35299999999999,"raw":"G6"}
+{"reason":"low-conf","t":116.736,"raw":"36너 5300","e":"candidateRejected"}
+{"reason":"low-conf","t":116.73699999999999,"raw":"G6","e":"candidateRejected"}
+{"reason":"low-conf","t":116.73699999999999,"raw":"지하 4층","e":"candidateRejected"}
+{"e":"devicePose","heading":[0.38300000000000001,-0.92400000000000004],"t":116.93600000000001,"pos":[-4.298,0.070000000000000007,-78.343999999999994]}
+{"e":"candidateRejected","raw":"G6","t":117.01900000000001,"reason":"low-conf"}
+{"e":"candidateRejected","reason":"low-conf","raw":"HI","t":117.386}
+{"e":"candidateRejected","reason":"low-conf","raw":"36너 5300","t":117.38800000000001}
+{"e":"candidateRejected","reason":"low-conf","raw":"6","t":117.38800000000001}
+{"e":"candidateRejected","reason":"low-conf","raw":"지하 4등","t":117.389}
+{"heading":[-0.151,-0.98899999999999999],"pos":[-5.3070000000000004,0.051999999999999998,-78.822999999999993],"t":117.93600000000001,"e":"devicePose"}
+{"reason":"low-conf","e":"candidateRejected","t":118.72,"raw":"J5"}
+{"reason":"low-conf","e":"candidateRejected","t":118.721,"raw":"¢6"}
+{"reason":"low-conf","e":"candidateRejected","t":118.721,"raw":"2"}
+{"reason":"low-conf","t":119.02,"raw":"06","e":"candidateRejected"}
+{"heading":[-0.42199999999999999,-0.90700000000000003],"t":119.03700000000001,"pos":[-6.3680000000000003,0.047,-79.206000000000003],"e":"devicePose"}
+{"e":"candidateRejected","reason":"low-conf","raw":"100","t":119.404}
+{"e":"candidateRejected","reason":"low-conf","raw":"6","t":119.405}
+{"e":"candidateRejected","reason":"low-conf","raw":"37시 0249","t":119.405}
+{"raw":"H5","e":"candidateRejected","t":119.70399999999999,"reason":"low-conf"}
+{"raw":"G6","e":"candidateRejected","t":119.70399999999999,"reason":"low-conf"}
+{"raw":"-37시 0249","e":"candidateRejected","t":119.705,"reason":"low-conf"}
+{"raw":"100","e":"candidateRejected","t":119.705,"reason":"low-conf"}
+{"raw":"100","e":"candidateRejected","t":120.003,"reason":"low-conf"}
+{"raw":"G6","e":"candidateRejected","t":120.004,"reason":"low-conf"}
+{"e":"devicePose","pos":[-7.2530000000000001,0.037999999999999999,-79.555999999999997],"heading":[-0.34599999999999997,-0.93799999999999994],"t":120.136}
+{"raw":"HS","t":120.387,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"137시 0249","t":120.387,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"100","t":120.38800000000001,"e":"candidateRejected","reason":"low-conf"}
+{"t":120.687,"reason":"low-conf","e":"candidateRejected","raw":"3780249"}
+{"t":120.687,"reason":"low-conf","e":"candidateRejected","raw":"ST"}
+{"raw":"OT","t":121.004,"reason":"low-conf","e":"candidateRejected"}
+{"heading":[-0.17100000000000001,-0.98499999999999999],"t":121.136,"e":"devicePose","pos":[-7.9779999999999998,0.01,-79.933000000000007]}
+{"raw":"50","e":"candidateRejected","t":121.37,"reason":"low-conf"}
+{"raw":"537M 0249","e":"candidateRejected","t":121.371,"reason":"low-conf"}
+{"e":"candidateRejected","raw":"-37H 0249","t":121.687,"reason":"low-conf"}
+{"reason":"low-conf","e":"candidateRejected","raw":"500","t":122.021}
+{"reason":"low-conf","e":"candidateRejected","raw":"•37시 0249","t":122.02200000000001}
+{"heading":[-0.098000000000000004,-0.995],"t":122.137,"pos":[-8.7639999999999993,-0.0050000000000000001,-80.328999999999994],"e":"devicePose"}
+{"heading":[-1,-0.01],"e":"devicePose","pos":[-9.9700000000000006,-0.051999999999999998,-80.459999999999994],"t":123.137}
+{"hit":15,"raw":"G6","conf":1,"src":"raycast","t":123.738,"pos":[-11.986000000000001,0.28000000000000003,-79.046000000000006],"e":"codeObserved","parsed":{"floor":null,"zoneIdx":6,"zone":"G","num":6}}
+{"lever":null,"numVec":null,"stage":"searching","obs":0,"origin":null,"residualRMS":0,"t":123.738,"targetEst":null,"confidence":0,"e":"gridUpdated","zoneVec":null}
+{"t":123.739,"e":"candidateRejected","raw":"베상벨","reason":"low-conf"}
+{"pos":[-10.877000000000001,-0.055,-80.310000000000002],"t":124.23699999999999,"e":"devicePose","heading":[-0.55000000000000004,0.83499999999999996]}
+{"t":124.404,"raw":"80g","e":"candidateRejected","reason":"low-conf"}
+{"t":124.405,"raw":"6","e":"candidateRejected","reason":"low-conf"}
+{"t":124.40600000000001,"raw":"비상뺄","e":"candidateRejected","reason":"low-conf"}
+{"t":124.40600000000001,"raw":"ENERGENCY","e":"candidateRejected","reason":"low-conf"}
+{"hit":16,"pos":[-11.984999999999999,0.28899999999999998,-79.034999999999997],"e":"codeObserved","conf":1,"raw":"G6","t":124.705,"src":"raycast","parsed":{"floor":null,"zoneIdx":6,"zone":"G","num":6}}
+{"origin":null,"residualRMS":0,"numVec":null,"e":"gridUpdated","targetEst":null,"confidence":0,"lever":null,"obs":0,"zoneVec":null,"stage":"searching","t":124.705}
+{"raw":"G6","reason":"low-conf","t":125.021,"e":"candidateRejected"}
+{"raw":"비상벨","reason":"low-conf","t":125.02200000000001,"e":"candidateRejected"}
+{"raw":"비상벌","reason":"low-conf","t":125.023,"e":"candidateRejected"}
+{"heading":[-0.35899999999999999,0.93300000000000005],"e":"devicePose","t":125.23699999999999,"pos":[-11.353,0.017999999999999999,-80.519000000000005]}
+{"raw":"G6","t":125.371,"reason":"low-conf","e":"candidateRejected"}
+{"raw":"비상벨","t":125.372,"reason":"low-conf","e":"candidateRejected"}
+{"raw":"비상벨","t":125.373,"reason":"low-conf","e":"candidateRejected"}
+{"reason":"low-conf","e":"candidateRejected","raw":"SOS","t":125.67100000000001}
+{"reason":"low-conf","e":"candidateRejected","raw":"G6","t":125.67100000000001}
+{"raw":"G6","reason":"low-conf","t":126.021,"e":"candidateRejected"}
+{"raw":"비상뽕","reason":"low-conf","t":126.023,"e":"candidateRejected"}
+{"t":126.23699999999999,"heading":[-0.087999999999999995,0.996],"pos":[-11.962,0.0060000000000000001,-80.632999999999996],"e":"devicePose"}
+{"pos":[-11.988,0.28299999999999997,-79.037000000000006],"conf":1,"src":"raycast","t":126.33799999999999,"e":"codeObserved","parsed":{"num":6,"floor":null,"zoneIdx":6,"zone":"G"},"raw":"G6","hit":17}
+{"lever":null,"t":126.33799999999999,"origin":null,"numVec":null,"e":"gridUpdated","obs":0,"residualRMS":0,"zoneVec":null,"targetEst":null,"confidence":0,"stage":"searching"}
+{"t":126.34,"raw":"비상별","e":"candidateRejected","reason":"low-conf"}
+{"reason":"low-conf","t":126.70399999999999,"e":"candidateRejected","raw":"$15"}
+{"conf":1,"e":"codeObserved","src":"raycast","parsed":{"num":6,"zone":"G","floor":null,"zoneIdx":6},"pos":[-11.986000000000001,0.28100000000000003,-79.030000000000001],"raw":"G6","t":126.706,"hit":18}
+{"residualRMS":0,"stage":"searching","obs":0,"origin":null,"confidence":0,"numVec":null,"lever":null,"zoneVec":null,"e":"gridUpdated","t":126.706,"targetEst":null}
+{"raw":"비정헬","e":"candidateRejected","reason":"low-conf","t":126.706}
+{"raw":"F6","e":"candidateRejected","reason":"low-conf","t":126.70699999999999}
+{"heading":[-0.94599999999999995,0.32400000000000001],"e":"devicePose","t":127.238,"pos":[-12.958,-0.040000000000000001,-81.168999999999997]}
+{"to":"arrived","t":127.738,"e":"stateTransition","from":"needMore","trigger":"target 2 consecutive"}
+{"t":127.738,"e":"sessionEnd","by":"target-recognition","elapsed":127.738}
