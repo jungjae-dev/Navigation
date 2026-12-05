@@ -7,13 +7,14 @@
 | e | 페이로드 | 목적 |
 |---|---|---|
 | `sessionStart` | `mode`(scan/find), `target`(find 시 코드·토큰·skeleton), `neighbors`, `device`(기종·LiDAR 여부) | 리플레이 초기 조건 |
-| `codeObserved` | `raw`, `parsed{floor,zone,zoneIdx,num}`, `pos[x,y,z]?`(raycast 실패 시 null), `conf`, `hit`(누적 횟수) | 핀 꽂기 재현 |
+| `codeObserved` | `raw`, `parsed{floor,zone,zoneIdx,num}`, `pos[x,y,z]?`(raycast 실패 시 null), `conf`, `hit`(누적 횟수), `src?`(raycast/depth) | 핀 꽂기 재현 |
+| `targetSighted` | `raw`, `pos[x,y,z]?`, `conf`, `src?` | 도착 판정 입력. 목표 코드 인식은 격자에 들어가지 않아 `codeObserved`로 남지 않는다 — 이 이벤트가 없으면 로그만으로 도착 근거를 확인할 수 없다(261205 분석) |
 | `candidateRejected` | `raw`, `reason`(skeleton-mismatch/low-conf/…) | 필터 검증(FR-008) |
 | `raycastFailed` | `raw`, `consecutive` | 지각 실패 진단(FR-015) |
 | `trackingChanged` | `state`(normal/limited), `reason?` | 환경 진단 |
 | `devicePose` | `pos[x,y,z]`, `heading[x,z]` (1Hz 스로틀) | 화살표 각도 재계산 |
-| `gridUpdated` | `stage`, `origin`, `rowVec`, `colVec`, `residualRMS`, `targetEst[x,z]?`, `confidence` | 피팅 재현 |
-| `guidanceShown` | `state`, `arrowDeg?`, `distanceM?`, `confidence` | 표시값 vs 재계산 대조(추정 vs 렌더 버그 구분) |
+| `gridUpdated` | `stage`, `obs`, `origin`, `zoneVec`, `numVec`, `residualRMS`, `targetEst[x,z]?`, `confidence`(구 3단계), `lever`, `conf%`, `uncU`/`uncFit`/`uncExp`, `span` (v3 필드는 spec 006 FR-115) | 피팅 재현 |
+| `guidanceShown` | `state`, `arrowDeg?`, `distanceM?`, `confidence`, `conf%`, `msg?` | 표시값 vs 재계산 대조(추정 vs 렌더 버그 구분) |
 | `stateTransition` | `from`, `to`, `trigger`(예: residual-exceeded 3.4m) | 상태 기계 검증(DR-004와 동일 지점) |
 | `arrivalConfirmed` / `sessionEnd` | `by`(target-recognition/manual), `elapsed` | 종료 |
 

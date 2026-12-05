@@ -41,6 +41,12 @@ def summarize(path: Path) -> None:
         codes = collections.Counter(e["raw"] for e in obs)
         print(f"  코드(횟수): {dict(codes.most_common(10))}")
 
+    # 목표 코드 인식(도착 판정 입력) — 격자에 안 들어가므로 codeObserved에는 없다 (261205 이후 로그)
+    sightings = [e for e in events if e["e"] == "targetSighted"]
+    if sightings:
+        located = sum(1 for e in sightings if e.get("pos"))
+        print(f"  목표 인식 {len(sightings)}건 (위치 확보 {located}) — 첫 {sightings[0]['t']:.1f}s, 마지막 {sightings[-1]['t']:.1f}s")
+
     rejected = collections.Counter(e["reason"] for e in events if e["e"] == "candidateRejected")
     if rejected:
         print(f"  기각: {dict(rejected)}")

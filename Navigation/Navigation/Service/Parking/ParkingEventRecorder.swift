@@ -71,6 +71,15 @@ final class ParkingEventRecorder {
         write(event: "codeObserved", payload)
     }
 
+    /// 목표 코드 인식 — 도착 판정에만 쓰이고 격자에 안 들어가 codeObserved로 남지 않는다.
+    /// 261205 분석: 세 세션 모두 로그에 목표 코드 인식이 없어 도착 근거를 로그로 확인할 수 없었다
+    func targetSighted(raw: String, position: simd_float3?, confidence: Float, source: String?) {
+        var payload: [String: Any] = ["raw": raw, "conf": round3(Double(confidence))]
+        if let source { payload["src"] = source }
+        payload["pos"] = position.map { [round3(Double($0.x)), round3(Double($0.y)), round3(Double($0.z))] } ?? NSNull()
+        write(event: "targetSighted", payload)
+    }
+
     func candidateRejected(raw: String, reason: String) {
         write(event: "candidateRejected", ["raw": raw, "reason": reason])
     }

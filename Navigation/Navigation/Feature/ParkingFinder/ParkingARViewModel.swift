@@ -439,6 +439,7 @@ final class ParkingARViewModel {
                 && floorCompatible
         }()
         if isTargetMatch {
+            recorder?.targetSighted(raw: text, position: position, confidence: confidence, source: source)
             if arrivalTracker.registerTargetSighting() {
                 logState(to: "arrived", trigger: "target \(ParkingTuning.arrivalConsecutive) consecutive")
                 guidanceState.send(.arrived)
