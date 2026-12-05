@@ -601,6 +601,11 @@ final class ParkingARViewModel {
     /// FR-111 미니맵 스냅샷 — 추정기가 내준 값만 재배치한다(미니맵 전용 계산 금지)
     private func publishMinimapSnapshot() {
         guard let device = lastDevicePosition, let forward = lastDeviceForward else { return }
+        // FR-117: 범위 밖이면 목표 점도 화살표와 같은 추정이라 그리지 않는다(관측한 기둥·자취는 유지)
+        let showsTarget: Bool = {
+            guard case .find(let record) = mode else { return false }
+            return PillarCodeParser.supportsDirectionalGuidance(skeleton: record.templateSkeleton)
+        }()
         let now = sessionSeconds()
         var signs: [MinimapSnapshot.Sign] = []
         for observation in observations.values {
@@ -632,7 +637,7 @@ final class ParkingARViewModel {
             device: device,
             forward: forward,
             signs: signs,
-            target: cachedTargetPosition,
+            target: showsTarget ? cachedTargetPosition : nil,
             uncertaintyRadius: band == nil ? (lastEstimate?.uncertainty.radius ?? 0) : max(0.5, shortRadius),
             uncertaintyBand: band,
             // 보장이 깨지면 표시 백분율도 함께 내려야 한다 — lastShownPercent에 고착되면
@@ -652,6 +657,9 @@ final class ParkingARViewModel {
         guard let hint, !hint.isEmpty else { return action }
         return "\(hint)\n\(action)"
     }
+
+    /// FR-117 범위 밖 주차장의 행동 지시 — 방향 대신 번호 힌트와 사진으로 찾게 한다
+    static let unsupportedLayoutAction = "이 주차장은 방향 화살표 없이 안내해요 — 기둥 번호를 따라가며 찾아주세요"
 
     /// 보장 실패 원인별 행동 지시 — 원인을 단정하면 45m 떨어진 사용자에게 "거의 다 왔다"고 말하게 된다
     static func failureAction(_ failure: GuidanceGeometry.GuaranteeFailure?) -> String {
@@ -701,6 +709,15 @@ final class ParkingARViewModel {
         case .degraded:
             newState = .degraded(targetCode: record.targetCodeRaw, hint: lastGradientMessage)
         case .axisGuidance, .gridGuidance:
+            // FR-117: 범위 밖 형식은 추정이 서도 방향을 내지 않는다 — 근접 카드도 같은 추정 거리에 기대므로 함께 끈다
+            guard PillarCodeParser.supportsDirectionalGuidance(skeleton: record.templateSkeleton) else {
+                proximityPrompt.send(nil)
+                newState = .needMore(message: Self.combined(
+                    hint: lastGradientMessage,
+                    action: Self.unsupportedLayoutAction
+                ))
+                break
+            }
             guard let target = cachedTargetPosition,
                   let devicePos = lastDevicePosition,
                   let forward = lastDeviceForward else {

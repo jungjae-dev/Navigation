@@ -68,6 +68,8 @@ struct ParkingEventReplayer {
         // VM.Observation 패리티 — 같은 SignInstanceSet 타입을 쓴다 (FR-107)
         var observations: [String: (parsed: ParsedCode, hits: Int, signs: SignInstanceSet)] = [:]
         var targetParsed: ParsedCode?
+        // VM 패리티(FR-117): 범위 밖 형식이면 화살표를 평가하지 않는다. 형식 미기록(구 로그)은 지원으로 본다
+        var supportsDirection = true
         var neighborRaws: Set<String> = []
         var sawSessionStart = false
         var lastRecomputed: GridEstimate?
@@ -87,6 +89,9 @@ struct ParkingEventReplayer {
                 if let target = object["target"] as? [String: Any],
                    let raw = target["raw"] as? String {
                     targetParsed = PillarCodeParser.parse(raw)
+                    if let skeleton = target["skeleton"] as? String {
+                        supportsDirection = PillarCodeParser.supportsDirectionalGuidance(skeleton: skeleton)
+                    }
                 }
                 // VM 패리티: 인접 목격 신뢰도 부스트(FR-013a) 재현용 (PR#49 리뷰 — 미파싱으로 confidence 경로 불일치)
                 if let neighbors = object["neighbors"] as? [String] {
@@ -208,7 +213,7 @@ struct ParkingEventReplayer {
                 }
                 // 포즈 갱신 시점마다 화살표 표시 여부를 재평가 — VM.updateDevicePose와 같은 주기 (PR#49 M5)
                 result.posesSeen += 1
-                if let estimate = lastRecomputed, let target = estimate.targetPosition,
+                if supportsDirection, let estimate = lastRecomputed, let target = estimate.targetPosition,
                    let position = devicePosition, let forward = deviceForward {
                     let geometry = GuidanceGeometry.evaluate(
                         target: target, uncertainty: estimate.uncertainty,

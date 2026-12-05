@@ -142,4 +142,15 @@ struct PillarCodeParserTests {
     @Test func gridUsableRequiresZoneOrNumber() {
         #expect(PillarCodeParser.parse("B2-A-3")?.isGridUsable == true)
     }
+
+    // MARK: - FR-117 지원 범위 (구역+번호만 방향 안내)
+
+    @Test func directionalGuidanceRequiresZoneAndNumber() {
+        for skeleton in ["ZN", "Z-N", "F-ZN", "F-Z-N"] {
+            #expect(PillarCodeParser.supportsDirectionalGuidance(skeleton: skeleton), "\(skeleton)")
+        }
+        for skeleton in ["N", "F-N", "Z", "F-Z", PillarCodeParser.rawSkeleton] {
+            #expect(!PillarCodeParser.supportsDirectionalGuidance(skeleton: skeleton), "\(skeleton)")
+        }
+    }
 }

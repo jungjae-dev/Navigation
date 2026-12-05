@@ -87,6 +87,8 @@ struct ParkingReplayTests {
         if case .axisGuidance = result.finalEstimate?.stage {} else {
             Issue.record("expected axisGuidance, got \(String(describing: result.finalEstimate?.stage))")
         }
+        // FR-117: 번호 단독(N) 주차장은 범위 밖 — 축이 서도 화살표를 내지 않는다 (이전 45.5%)
+        #expect(result.arrowShown == 0, "범위 밖 화살표 \(result.arrowShown)회")
     }
 
     @Test func fieldLogFind3ZNLotReplaysWithFreshnessImprovement() throws {

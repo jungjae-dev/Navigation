@@ -101,6 +101,13 @@ nonisolated enum PillarCodeParser {
         return stripFloor(candidate.skeleton) == stripFloor(skeleton)
     }
 
+    /// FR-117 지원 범위 — 구역과 번호를 둘 다 가진 형식(ZN·Z-N, 층 접두 포함)만 방향 안내 대상.
+    /// 번호 단독(N)·구역 단독·RAW는 격자 두 축의 전제가 없어 화살표가 맞는다는 근거가 없다
+    /// (260710 번호 단독 주차장 리플레이에서 점선 화살표가 45% 동안 표시됐다)
+    static func supportsDirectionalGuidance(skeleton: String) -> Bool {
+        ["ZN", "Z-N"].contains(stripFloor(skeleton))
+    }
+
     // MARK: - Helpers
 
     private static func normalize(_ text: String) -> String {

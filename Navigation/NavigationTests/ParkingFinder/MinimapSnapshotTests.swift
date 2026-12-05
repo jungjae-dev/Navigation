@@ -113,6 +113,32 @@ struct MinimapSnapshotTests {
         #expect(viewModel.proximityPrompt.value == "B2-A-3")
     }
 
+    @Test func numberOnlyLotHidesArrowCardAndMinimapTarget() {
+        // FR-117: 번호 단독(N) 주차장은 범위 밖 — 번호축이 서도 화살표·근접 카드·미니맵 목표점을 내지 않는다
+        let record = ParkingSessionRecord(
+            targetCodeRaw: "3", floorToken: nil, floorSource: .code,
+            zoneToken: nil, numberValue: 3, templateSkeleton: "N"
+        )
+        let viewModel = ParkingARViewModel(mode: .find(target: record))
+        for (code, x) in [("1", Float(0)), ("5", Float(8))] {
+            for _ in 0..<2 {
+                viewModel.addRecognition(text: code, confidence: 0.9, position: simd_float3(x, 0, 0))
+            }
+        }
+        pose(viewModel, x: 0, z: 2)
+        if case .guiding = viewModel.guidanceState.value {
+            Issue.record("범위 밖인데 화살표 상태: \(viewModel.guidanceState.value)")
+        }
+        if case .needMore(let message) = viewModel.guidanceState.value {
+            #expect(message.contains(ParkingARViewModel.unsupportedLayoutAction))
+        }
+        #expect(viewModel.proximityPrompt.value == nil)
+        let snapshot = viewModel.minimapSnapshot.value
+        #expect(snapshot != nil)
+        #expect(snapshot?.target == nil)
+        #expect(snapshot?.signs.isEmpty == false)   // 관측한 기둥과 자취는 그대로
+    }
+
     @Test func invalidationClearsMinimapState() {
         let viewModel = makeViewModel()
         pose(viewModel, x: 0, z: 0)
