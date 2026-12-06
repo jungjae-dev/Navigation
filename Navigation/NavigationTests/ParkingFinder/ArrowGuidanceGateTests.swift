@@ -13,6 +13,7 @@ struct ArrowGuidanceGateTests {
         "parking-20260801-111450-find", "parking-20260911-102531-find",
         "parking-20260911-121615-find", "parking-20260911-122157-find",
         "parking-20260919-180117-find", "parking-20261003-151811-find", "parking-20261205-131211-find",
+        "parking-20261206-115301-find",
     ]
 
     private func replay(_ name: String) throws -> ParkingEventReplayer.ReplayResult {
@@ -97,12 +98,13 @@ struct ArrowGuidanceGateTests {
         for name in allFixtures {
             let r = try replay(name)
             lines.append(String(
-                format: "%@: 포즈 %d, 화살표 %d (%.1f%%), 거리표시 %d, 최대%% %d, 최대거리 %.1fm, 최소스팬 %.1fm, 최대점프 %.1fm@%.1fs(obs %d→%d), 누적이동 %.1fm, 불일치 %d",
+                format: "%@: 포즈 %d, 화살표 %d (%.1f%%), 거리표시 %d, 최대%% %d, 최대거리 %.1fm, 최소스팬 %.1fm, 최대점프 %.1fm@%.1fs(obs %d→%d), 누적이동 %.1fm, 불일치 %d, 오답(>30°) %@",
                 name.replacingOccurrences(of: "parking-", with: ""),
                 r.posesSeen, r.arrowShown, r.arrowAvailability * 100,
                 r.distanceShown, r.maxPercentWhenShown, r.maxDistanceWhenShown,
                 r.minSpanWhenShown.isFinite ? r.minSpanWhenShown : 0,
-                r.maxTargetJump, r.maxTargetJumpAt, r.maxTargetJumpObs.from, r.maxTargetJumpObs.to, r.targetPathLength, r.mismatches.count
+                r.maxTargetJump, r.maxTargetJumpAt, r.maxTargetJumpObs.from, r.maxTargetJumpObs.to, r.targetPathLength, r.mismatches.count,
+                Self.wrongArrows(r, where: \.shown)
             ))
         }
         let dump = lines.joined(separator: "\n")
@@ -112,6 +114,54 @@ struct ArrowGuidanceGateTests {
         try? dump.write(toFile: dumpDirectory + "arrow_gate_metrics.txt", atomically: true, encoding: .utf8)
         print("=== v3 게이트 지표 ===\n" + dump)
         #expect(!lines.isEmpty)
+    }
+
+    // MARK: - 게이트 규칙 후보 비교 (261206 분석 — 표시율만으로는 안전을 판정할 수 없다)
+
+    /// 정답 근사(도착 인식 순간 기기 위치)가 있는 세션에서 표시된 화살표 중 방위 30° 초과 수.
+    /// "오답 n/판정 m"으로 낸다 — 정답이 없는 세션(화면 이탈)은 "-"
+    static func wrongArrows(_ r: ParkingEventReplayer.ReplayResult,
+                            where shown: (ParkingEventReplayer.ArrowSample) -> Bool) -> String {
+        guard let truth = r.arrivalPosition else { return "-" }
+        let errors = r.arrowSamples.filter(shown).compactMap { $0.bearingError(truth: truth) }
+        let wrong = errors.filter { $0 > ParkingTuning.guaranteeMaxAngle }.count
+        return "\(wrong)/\(errors.count)"
+    }
+
+    @Test func dumpsGatePolicyComparison() throws {
+        typealias Sample = ParkingEventReplayer.ArrowSample
+        let lever = ParkingTuning.extrapolationLeverLimit
+        let policies: [(String, (Sample) -> Bool)] = [
+            ("현행(스팬1.2)", \.shown),
+            ("스팬1.5", { $0.angleOK && $0.spanRatio <= 1.5 }),
+            ("스팬2.0", { $0.angleOK && $0.spanRatio <= 2.0 }),
+            ("레버≤\(lever)", { $0.angleOK && ($0.lever ?? .infinity) <= lever }),
+            ("스팬1.2|레버", { $0.angleOK && ($0.spanRatio <= 1.2 || ($0.lever ?? .infinity) <= lever) }),
+            ("각도만", \.angleOK),
+        ]
+        var lines = ["세션 | " + policies.map(\.0).joined(separator: " | ") + "   (표시/포즈, 오답>30°/판정)"]
+        // 표본 원자료 — 정답 거리 기준·새 규칙 후보를 재빌드 없이 파이썬으로 탐색하기 위함
+        var csv = ["session,t,dx,dz,tx,tz,angleOK,spanRatio,lever,shown,truthX,truthZ"]
+        for name in allFixtures {
+            let r = try replay(name)
+            for s in r.arrowSamples {
+                csv.append([name, "\(s.time)", "\(s.device.x)", "\(s.device.y)", "\(s.target.x)", "\(s.target.y)",
+                            "\(s.angleOK)", "\(s.spanRatio)", s.lever.map { "\($0)" } ?? "",
+                            "\(s.shown)", r.arrivalPosition.map { "\($0.x)" } ?? "",
+                            r.arrivalPosition.map { "\($0.y)" } ?? ""].joined(separator: ","))
+            }
+            let cells = policies.map { _, rule in
+                "\(r.arrowSamples.filter(rule).count)/\(r.posesSeen) \(Self.wrongArrows(r, where: rule))"
+            }
+            lines.append(name.replacingOccurrences(of: "parking-", with: "") + " | " + cells.joined(separator: " | "))
+        }
+        let dump = lines.joined(separator: "\n")
+        let dumpDirectory = ProcessInfo.processInfo.environment["SIMULATOR_HOST_HOME"].map { $0 + "/Library/Caches/" }
+            ?? NSTemporaryDirectory()
+        try? dump.write(toFile: dumpDirectory + "arrow_gate_policies.txt", atomically: true, encoding: .utf8)
+        try? csv.joined(separator: "\n").write(toFile: dumpDirectory + "arrow_gate_samples.csv", atomically: true, encoding: .utf8)
+        print("=== 게이트 규칙 후보 비교 ===\n" + dump)
+        #expect(lines.count > 1)
     }
 }
 

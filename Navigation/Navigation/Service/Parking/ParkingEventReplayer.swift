@@ -40,6 +40,12 @@ struct ParkingEventReplayer {
         var maxTargetJumpAt = 0.0
         var maxTargetJumpObs = (from: 0, to: 0)
 
+        /// 포즈마다의 게이트 입력 — 규칙 후보를 같은 리플레이로 비교하기 위한 기록 (261206 분석)
+        var arrowSamples: [ArrowSample] = []
+        /// 도착 인식으로 끝난 세션의 마지막 기기 위치 — 화살표 정오 판정의 근사 정답.
+        /// 기둥을 읽은 거리만큼(수 m) 오차가 있으므로 가까운 표본은 판정에서 뺀다(ArrowSample.bearingError)
+        var arrivalPosition: SIMD2<Double>?
+
         var isConsistent: Bool { mismatches.isEmpty }
         /// SC-101 화살표 가동률 — 세션 전체(포즈 이벤트) 기준
         var arrowAvailability: Double {
@@ -48,6 +54,31 @@ struct ParkingEventReplayer {
         /// 추정이 있었던 순간만의 가동률 — 진단용 보조 지표(기준선 비교에는 쓰지 않는다)
         var arrowAvailabilityWhenEstimating: Double {
             geometryEvaluated == 0 ? 0 : Double(arrowShown) / Double(geometryEvaluated)
+        }
+    }
+
+    struct ArrowSample {
+        let time: Double
+        let device: SIMD2<Double>
+        let target: SIMD2<Double>
+        /// FR-101 각도 보장(asin(U/d) ≤ 30°)만 본 결과 — 스팬 규칙과 분리
+        let angleOK: Bool
+        /// 표시 거리 / 관측 스팬
+        let spanRatio: Double
+        /// G1 외삽 레버 √(aᵀM⁻¹a) — 1D·2D 적합이 아니면 nil
+        let lever: Double?
+        /// 현행 규칙으로 실제 표시했는가
+        let shown: Bool
+
+        /// 정답 근사 대비 화살표 방위 오차(rad). 정답과 가까우면 nil —
+        /// 도착 순간 기기 위치는 목표 기둥에서 수 m 떨어져 있고 성공 세션의 추정 오차도 6~10m라,
+        /// 20m 안쪽에서는 30° 초과가 "다가갈수록 각이 벌어지는" 기하 착시로 쏟아진다(261206 분석: 10m 기준 시 성공 세션 0801 7/12 오답)
+        func bearingError(truth: SIMD2<Double>, minimumDistance: Double = 20) -> Double? {
+            let toTruth = truth - device
+            let toTarget = target - device
+            guard simd_length(toTruth) >= minimumDistance, simd_length(toTarget) > 1e-6 else { return nil }
+            let cross = toTruth.x * toTarget.y - toTruth.y * toTarget.x
+            return abs(atan2(cross, simd_dot(toTruth, toTarget)))
         }
     }
 
@@ -222,6 +253,14 @@ struct ParkingEventReplayer {
                         confidencePercent: estimate.confidencePercent
                     )
                     result.geometryEvaluated += 1
+                    result.arrowSamples.append(ArrowSample(
+                        time: (object["t"] as? Double) ?? 0,
+                        device: position, target: target,
+                        angleOK: geometry.guaranteeAngle <= ParkingTuning.guaranteeMaxAngle,
+                        spanRatio: estimate.observationSpan > 0 ? geometry.distance / estimate.observationSpan : .infinity,
+                        lever: estimate.extrapolationLever,
+                        shown: geometry.isDirectionGuaranteed
+                    ))
                     if geometry.isDirectionGuaranteed {
                         result.arrowShown += 1
                         result.maxPercentWhenShown = max(result.maxPercentWhenShown, geometry.displayPercent)
@@ -233,6 +272,11 @@ struct ParkingEventReplayer {
                         }
                         if geometry.isDistanceDisplayable { result.distanceShown += 1 }
                     }
+                }
+
+            case "sessionEnd":
+                if (object["by"] as? String) == "target-recognition" {
+                    result.arrivalPosition = devicePosition
                 }
 
             case "observationsInvalidated":

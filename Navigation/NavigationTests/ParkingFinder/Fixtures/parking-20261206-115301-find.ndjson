@@ -1,0 +1,1203 @@
+{"target":{"floor":"B3","skeleton":"ZN","raw":"J4"},"mode":"find","device":"iPhone","neighbors":[],"e":"sessionStart","lidar":true,"t":0.001}
+{"t":0.56000000000000005,"heading":[0.099000000000000005,-0.995],"pos":[0,0,0],"e":"devicePose"}
+{"e":"trackingChanged","reason":"excessiveMotion","t":1.3440000000000001,"state":"limited"}
+{"pos":[0.019,0.043999999999999997,0.053999999999999999],"heading":[1,-0.024],"e":"devicePose","t":1.577}
+{"reason":null,"state":"normal","e":"trackingChanged","t":2.0430000000000001}
+{"reason":"low-conf","e":"candidateRejected","raw":"F4","t":2.044}
+{"hit":1,"conf":1,"parsed":{"num":3,"zoneIdx":5,"floor":null,"zone":"F"},"t":2.0449999999999999,"raw":"F3","src":"depth","e":"codeObserved","pos":[7.8499999999999996,0.11700000000000001,-3.2989999999999999]}
+{"span":0,"uncExp":0,"residualRMS":0,"origin":null,"conf%":5,"numVec":null,"zoneVec":null,"uncU":0,"t":2.0459999999999998,"e":"gridUpdated","obs":0,"lever":null,"targetEst":null,"stage":"searching","confidence":0,"uncFit":0}
+{"t":2.0459999999999998,"e":"stateTransition","to":"searching","trigger":"obs=0","from":"-"}
+{"confidence":0,"conf%":5,"arrowDeg":null,"state":"searching","t":2.0459999999999998,"distanceM":null,"msg":null,"e":"guidanceShown"}
+{"pos":[0.55500000000000005,-0.091999999999999998,-0.62],"t":2.5779999999999998,"e":"devicePose","heading":[0.999,-0.036999999999999998]}
+{"arrowDeg":null,"conf%":5,"distanceM":null,"confidence":0,"state":"searching","t":3.077,"msg":null,"e":"guidanceShown"}
+{"e":"devicePose","pos":[1.147,-0.11799999999999999,-1.0660000000000001],"heading":[0.96499999999999997,0.26200000000000001],"t":3.677}
+{"conf":1,"src":"depth","t":3.9870000000000001,"parsed":{"zoneIdx":5,"num":3,"floor":null,"zone":"F"},"e":"codeObserved","pos":[7.6020000000000003,0.106,-2.6240000000000001],"raw":"F3","hit":2}
+{"confidence":0,"conf%":5,"residualRMS":0,"numVec":null,"uncU":0,"obs":1,"origin":null,"lever":null,"t":3.988,"span":0,"uncExp":0,"targetEst":null,"stage":"searching","uncFit":0,"zoneVec":null,"e":"gridUpdated"}
+{"from":"searching","t":3.988,"e":"stateTransition","to":"needMore","trigger":"obs=1"}
+{"distanceM":null,"e":"guidanceShown","t":4.1689999999999996,"arrowDeg":null,"msg":"지금 F구역 — 목표는 J구역이에요 (약 4개 구역 차이)","conf%":5,"state":"needMore","confidence":0}
+{"t":4.6529999999999996,"raw":"F4","consecutive":1,"e":"raycastFailed"}
+{"e":"codeObserved","pos":null,"t":4.6529999999999996,"parsed":{"zone":"F","floor":null,"num":4,"zoneIdx":5},"raw":"F4","hit":1,"conf":1}
+{"origin":null,"uncU":0,"zoneVec":null,"obs":1,"stage":"searching","targetEst":null,"numVec":null,"lever":null,"uncExp":0,"t":4.6529999999999996,"conf%":5,"confidence":0,"uncFit":0,"residualRMS":0,"e":"gridUpdated","span":0}
+{"e":"raycastFailed","consecutive":2,"t":4.6539999999999999,"raw":"F4"}
+{"e":"codeObserved","pos":null,"t":4.6539999999999999,"parsed":{"num":4,"zone":"F","zoneIdx":5,"floor":null},"raw":"F4","hit":2,"conf":1}
+{"origin":null,"uncU":0,"zoneVec":null,"obs":1,"stage":"searching","targetEst":null,"numVec":null,"lever":null,"uncExp":0,"t":4.6539999999999999,"conf%":5,"confidence":0,"uncFit":0,"residualRMS":0,"e":"gridUpdated","span":0}
+{"src":"depth","e":"codeObserved","pos":[7.5369999999999999,0.122,-2.536],"t":4.6550000000000002,"parsed":{"num":3,"zone":"F","zoneIdx":5,"floor":null},"raw":"F3","hit":3,"conf":1}
+{"origin":null,"uncU":0,"zoneVec":null,"obs":1,"stage":"searching","targetEst":null,"numVec":null,"lever":null,"uncExp":0,"t":4.6550000000000002,"conf%":5,"confidence":0,"uncFit":0,"residualRMS":0,"e":"gridUpdated","span":0}
+{"t":4.657,"raw":"E4","consecutive":1,"e":"raycastFailed"}
+{"e":"codeObserved","pos":null,"t":4.657,"parsed":{"zone":"E","floor":null,"num":4,"zoneIdx":4},"raw":"E4","hit":1,"conf":1}
+{"origin":null,"uncU":0,"zoneVec":null,"obs":1,"stage":"searching","targetEst":null,"numVec":null,"lever":null,"uncExp":0,"t":4.657,"conf%":5,"confidence":0,"uncFit":0,"residualRMS":0,"e":"gridUpdated","span":0}
+{"e":"candidateRejected","reason":"low-conf","raw":"[043 6072•","t":4.657}
+{"e":"raycastFailed","consecutive":2,"raw":"E4","t":4.6580000000000004}
+{"e":"codeObserved","pos":null,"t":4.6580000000000004,"parsed":{"num":4,"zone":"E","zoneIdx":4,"floor":null},"raw":"E4","hit":2,"conf":1}
+{"origin":null,"uncU":0,"zoneVec":null,"obs":1,"stage":"searching","targetEst":null,"numVec":null,"lever":null,"uncExp":0,"t":4.6580000000000004,"conf%":5,"confidence":0,"uncFit":0,"residualRMS":0,"e":"gridUpdated","span":0}
+{"pos":[1.8160000000000001,-0.11600000000000001,-1.581],"t":4.7690000000000001,"heading":[0.97099999999999997,-0.23899999999999999],"e":"devicePose"}
+{"raw":"F4","e":"raycastFailed","t":4.9359999999999999,"consecutive":3}
+{"raw":"F4","conf":1,"pos":null,"t":4.9359999999999999,"e":"codeObserved","parsed":{"floor":null,"zoneIdx":5,"num":4,"zone":"F"},"hit":3}
+{"numVec":null,"origin":null,"uncExp":0,"targetEst":null,"zoneVec":null,"confidence":0,"residualRMS":0,"span":0,"stage":"searching","conf%":5,"t":4.9359999999999999,"uncU":0,"e":"gridUpdated","uncFit":0,"lever":null,"obs":1}
+{"e":"raycastFailed","raw":"F4","consecutive":4,"t":4.9370000000000003}
+{"raw":"F4","conf":1,"pos":null,"t":4.9370000000000003,"e":"codeObserved","parsed":{"num":4,"zoneIdx":5,"floor":null,"zone":"F"},"hit":4}
+{"numVec":null,"origin":null,"uncExp":0,"targetEst":null,"zoneVec":null,"confidence":0,"residualRMS":0,"span":0,"stage":"searching","conf%":5,"t":4.9370000000000003,"uncU":0,"e":"gridUpdated","uncFit":0,"lever":null,"obs":1}
+{"raw":"F3","conf":1,"pos":[7.4960000000000004,0.10100000000000001,-2.6400000000000001],"t":4.9370000000000003,"e":"codeObserved","parsed":{"num":3,"zoneIdx":5,"floor":null,"zone":"F"},"src":"depth","hit":4}
+{"numVec":null,"origin":null,"uncExp":0,"targetEst":null,"zoneVec":null,"confidence":0,"residualRMS":0,"span":0,"stage":"searching","conf%":5,"t":4.9370000000000003,"uncU":0,"e":"gridUpdated","uncFit":0,"lever":null,"obs":1}
+{"raw":"지하 3층","e":"candidateRejected","t":4.9379999999999997,"reason":"low-conf"}
+{"raw":"E4","e":"raycastFailed","t":4.9379999999999997,"consecutive":1}
+{"raw":"E4","conf":1,"pos":null,"t":4.9379999999999997,"e":"codeObserved","parsed":{"floor":null,"zoneIdx":4,"num":4,"zone":"E"},"hit":3}
+{"numVec":null,"origin":null,"uncExp":0,"targetEst":null,"zoneVec":null,"confidence":0,"residualRMS":0,"span":0,"stage":"searching","conf%":5,"t":4.9379999999999997,"uncU":0,"e":"gridUpdated","uncFit":0,"lever":null,"obs":1}
+{"e":"candidateRejected","raw":"~040 5008","reason":"low-conf","t":4.9390000000000001}
+{"e":"raycastFailed","raw":"E4","consecutive":2,"t":4.9390000000000001}
+{"raw":"E4","conf":1,"pos":null,"t":4.9390000000000001,"e":"codeObserved","parsed":{"num":4,"zoneIdx":4,"floor":null,"zone":"E"},"hit":4}
+{"numVec":null,"origin":null,"uncExp":0,"targetEst":null,"zoneVec":null,"confidence":0,"residualRMS":0,"span":0,"stage":"searching","conf%":5,"t":4.9390000000000001,"uncU":0,"e":"gridUpdated","uncFit":0,"lever":null,"obs":1}
+{"distanceM":null,"t":5.1769999999999996,"conf%":5,"e":"guidanceShown","state":"needMore","msg":"지금 E구역 — 목표는 J구역이에요 (약 5개 구역 차이)","arrowDeg":null,"confidence":0}
+{"consecutive":3,"t":5.2949999999999999,"raw":"F4","e":"raycastFailed"}
+{"conf":1,"t":5.2949999999999999,"raw":"F4","pos":null,"hit":5,"parsed":{"floor":null,"zoneIdx":5,"zone":"F","num":4},"e":"codeObserved"}
+{"uncExp":0,"e":"gridUpdated","obs":1,"confidence":0,"lever":null,"targetEst":null,"span":0,"zoneVec":null,"residualRMS":0,"numVec":null,"uncU":0,"t":5.2949999999999999,"stage":"searching","conf%":5,"uncFit":0,"origin":null}
+{"raw":"F4","consecutive":4,"e":"raycastFailed","t":5.2960000000000003}
+{"conf":1,"t":5.2960000000000003,"raw":"F4","pos":null,"hit":6,"parsed":{"zone":"F","zoneIdx":5,"num":4,"floor":null},"e":"codeObserved"}
+{"span":0,"t":5.2960000000000003,"uncExp":0,"e":"gridUpdated","obs":1,"residualRMS":0,"lever":null,"confidence":0,"stage":"searching","zoneVec":null,"conf%":5,"uncU":0,"targetEst":null,"numVec":null,"uncFit":0,"origin":null}
+{"src":"depth","conf":1,"t":5.2960000000000003,"raw":"F3","pos":[7.4669999999999996,0.070999999999999994,-2.665],"hit":5,"parsed":{"num":3,"zone":"F","floor":null,"zoneIdx":5},"e":"codeObserved"}
+{"span":0,"t":5.2960000000000003,"uncExp":0,"e":"gridUpdated","obs":1,"residualRMS":0,"lever":null,"confidence":0,"stage":"searching","zoneVec":null,"conf%":5,"uncU":0,"targetEst":null,"numVec":null,"uncFit":0,"origin":null}
+{"reason":"low-conf","e":"candidateRejected","t":5.2969999999999997,"raw":"지하 3층"}
+{"consecutive":1,"e":"raycastFailed","t":5.2969999999999997,"raw":"E4"}
+{"t":5.2969999999999997,"conf":1,"raw":"E4","pos":null,"hit":5,"parsed":{"num":4,"zone":"E","floor":null,"zoneIdx":4},"e":"codeObserved"}
+{"span":0,"t":5.2969999999999997,"uncExp":0,"e":"gridUpdated","obs":1,"residualRMS":0,"lever":null,"confidence":0,"stage":"searching","zoneVec":null,"conf%":5,"uncU":0,"targetEst":null,"numVec":null,"uncFit":0,"origin":null}
+{"raw":"E4","consecutive":2,"e":"raycastFailed","t":5.298}
+{"t":5.298,"conf":1,"raw":"E4","pos":null,"hit":6,"parsed":{"zone":"E","zoneIdx":4,"num":4,"floor":null},"e":"codeObserved"}
+{"span":0,"t":5.298,"uncExp":0,"e":"gridUpdated","obs":1,"residualRMS":0,"lever":null,"confidence":0,"stage":"searching","zoneVec":null,"conf%":5,"uncU":0,"targetEst":null,"numVec":null,"uncFit":0,"origin":null}
+{"parsed":{"floor":null,"num":4,"zone":"F","zoneIdx":5},"conf":1,"t":5.6440000000000001,"hit":7,"src":"depth","pos":[11.510999999999999,0.063,-5.798],"raw":"F4","e":"codeObserved"}
+{"confidence":0,"conf%":5,"residualRMS":0,"numVec":[3.9199999999999999,-3.0449999999999999],"uncU":68,"obs":2,"origin":[-4.1699999999999999,6.3810000000000002],"lever":1,"t":5.6449999999999996,"span":4.9640000000000004,"uncExp":0.0089999999999999993,"targetEst":[11.510999999999999,-5.798],"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)","uncFit":0.5,"zoneVec":null,"e":"gridUpdated"}
+{"parsed":{"floor":null,"num":3,"zone":"F","zoneIdx":5},"conf":1,"t":5.6459999999999999,"hit":6,"src":"depth","pos":[7.4779999999999998,0.053999999999999999,-2.6829999999999998],"raw":"F3","e":"codeObserved"}
+{"confidence":0,"conf%":5,"residualRMS":0,"numVec":[3.9390000000000001,-3.056],"uncU":68,"obs":2,"origin":[-4.2460000000000004,6.4269999999999996],"lever":1,"t":5.6459999999999999,"span":4.9859999999999998,"uncExp":0,"targetEst":[11.510999999999999,-5.798],"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)","uncFit":0.5,"zoneVec":null,"e":"gridUpdated"}
+{"e":"devicePose","heading":[0.85999999999999999,-0.51000000000000001],"t":5.7770000000000001,"pos":[2.4329999999999998,-0.14199999999999999,-2.1160000000000001]}
+{"raw":"F3","t":5.9610000000000003,"reason":"low-conf","e":"candidateRejected"}
+{"e":"guidanceShown","t":6.1769999999999996,"conf%":5,"confidence":0,"arrowDeg":null,"state":"needMore","msg":"지금 F구역 — 목표는 J구역이에요 (약 4개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","distanceM":null}
+{"t":6.7779999999999996,"heading":[0.23000000000000001,-0.97299999999999998],"pos":[2.9100000000000001,-0.13300000000000001,-2.8140000000000001],"e":"devicePose"}
+{"distanceM":null,"msg":"지금 F구역 — 목표는 J구역이에요 (약 4개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","e":"guidanceShown","conf%":5,"confidence":0,"t":7.1779999999999999,"state":"needMore","arrowDeg":null}
+{"raw":"G3","e":"candidateRejected","t":7.3440000000000003,"reason":"low-conf"}
+{"hit":7,"raw":"F3","src":"depth","t":7.3449999999999998,"parsed":{"zone":"F","num":3,"zoneIdx":5,"floor":null},"conf":1,"pos":[2.8220000000000001,0.023,-9.2739999999999991],"e":"codeObserved"}
+{"origin":[-23.245999999999999,-19.704000000000001],"uncExp":0.042999999999999997,"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)","targetEst":[11.510999999999999,-5.798],"zoneVec":null,"uncU":68,"t":7.3460000000000001,"span":9.359,"e":"gridUpdated","lever":1,"confidence":0,"numVec":[8.6890000000000001,3.4769999999999999],"uncFit":0.5,"obs":2,"conf%":5,"residualRMS":0}
+{"raw":"지하 3호","e":"candidateRejected","t":7.3460000000000001,"reason":"low-conf"}
+{"hit":8,"raw":"F4","src":"depth","t":7.3470000000000004,"parsed":{"zone":"F","num":4,"zoneIdx":5,"floor":null},"conf":1,"pos":[6.1699999999999999,0.037999999999999999,-12.442],"e":"codeObserved"}
+{"origin":[11.779,26.361999999999998],"uncExp":0.042999999999999997,"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)","targetEst":[6.1699999999999999,-12.442],"zoneVec":null,"uncU":68,"t":7.3470000000000004,"span":9.8019999999999996,"e":"gridUpdated","lever":1,"confidence":0,"numVec":[-1.4019999999999999,-9.7010000000000005],"uncFit":0.5,"obs":2,"conf%":5,"residualRMS":0}
+{"hit":9,"raw":"F4","src":"depth","t":7.3470000000000004,"parsed":{"zone":"F","num":4,"zoneIdx":5,"floor":null},"conf":1,"pos":[6.7380000000000004,0.043999999999999997,-12.036],"e":"codeObserved"}
+{"origin":[10.927,25.753],"uncExp":0.042999999999999997,"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)","targetEst":[6.4539999999999997,-12.239000000000001],"zoneVec":null,"uncU":68,"t":7.3470000000000004,"span":9.5640000000000001,"e":"gridUpdated","lever":1,"confidence":0,"numVec":[-1.1180000000000001,-9.4979999999999993],"uncFit":0.5,"obs":2,"conf%":5,"residualRMS":0}
+{"raw":"NOENTW","t":7.6609999999999996,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"NOENTRY","t":7.6619999999999999,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"G3","t":7.6630000000000003,"e":"raycastFailed","consecutive":1}
+{"conf":1,"t":7.6630000000000003,"pos":null,"e":"codeObserved","parsed":{"zoneIdx":6,"num":3,"zone":"G","floor":null},"hit":1,"raw":"G3"}
+{"obs":2,"e":"gridUpdated","numVec":[-1.1180000000000001,-9.4979999999999993],"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)","uncFit":0.5,"targetEst":[6.4539999999999997,-12.239000000000001],"confidence":0,"lever":1,"zoneVec":null,"residualRMS":0,"span":9.5640000000000001,"origin":[10.927,25.753],"uncU":68,"conf%":5,"uncExp":0.058000000000000003,"t":7.6630000000000003}
+{"conf":1,"t":7.6630000000000003,"pos":[2.8199999999999998,0.025999999999999999,-9.2260000000000009],"src":"depth","e":"codeObserved","parsed":{"zoneIdx":5,"num":3,"zone":"F","floor":null},"hit":8,"raw":"F3"}
+{"obs":2,"e":"gridUpdated","numVec":[-1.1180000000000001,-9.4979999999999993],"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)","uncFit":0.5,"targetEst":[6.4539999999999997,-12.239000000000001],"confidence":0,"lever":1,"zoneVec":null,"residualRMS":0,"span":9.5640000000000001,"origin":[10.927,25.753],"uncU":68,"conf%":5,"uncExp":0.058000000000000003,"t":7.6630000000000003}
+{"conf":1,"t":7.6639999999999997,"pos":[6.1539999999999999,0.045999999999999999,-12.378],"src":"depth","e":"codeObserved","parsed":{"zoneIdx":5,"num":4,"zone":"F","floor":null},"hit":10,"raw":"F4"}
+{"obs":2,"e":"gridUpdated","numVec":[-1.218,-9.5440000000000005],"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)","uncFit":0.5,"targetEst":[6.3540000000000001,-12.286],"confidence":0,"lever":1,"zoneVec":null,"residualRMS":0,"span":9.6219999999999999,"origin":[11.226000000000001,25.890999999999998],"uncU":68,"conf%":5,"uncExp":0.050000000000000003,"t":7.6639999999999997}
+{"conf":1,"t":7.6639999999999997,"pos":[6.7590000000000003,0.044999999999999998,-12.061],"src":"depth","e":"codeObserved","parsed":{"zoneIdx":5,"num":4,"zone":"F","floor":null},"hit":11,"raw":"F4"}
+{"obs":2,"e":"gridUpdated","numVec":[-1.117,-9.4879999999999995],"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)","uncFit":0.5,"targetEst":[6.4550000000000001,-12.228999999999999],"confidence":0,"lever":1,"zoneVec":null,"residualRMS":0,"span":9.5540000000000003,"origin":[10.922000000000001,25.722999999999999],"uncU":68,"conf%":5,"uncExp":0.050000000000000003,"t":7.6639999999999997}
+{"t":7.6639999999999997,"reason":"low-conf","raw":"365일 2A시가","e":"candidateRejected"}
+{"e":"devicePose","heading":[-0.02,-1],"t":7.8780000000000001,"pos":[3.181,-0.11799999999999999,-3.5169999999999999]}
+{"t":7.9610000000000003,"consecutive":1,"e":"raycastFailed","raw":"G3"}
+{"parsed":{"num":3,"floor":null,"zone":"G","zoneIdx":6},"e":"codeObserved","pos":null,"t":7.9610000000000003,"conf":1,"raw":"G3","hit":2}
+{"zoneVec":null,"uncU":68,"origin":[10.922000000000001,25.722999999999999],"uncFit":0.5,"lever":1,"residualRMS":0,"span":9.5540000000000003,"e":"gridUpdated","conf%":5,"uncExp":0.065000000000000002,"numVec":[-1.117,-9.4879999999999995],"targetEst":[6.4550000000000001,-12.228999999999999],"obs":2,"t":7.9619999999999997,"confidence":0,"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)"}
+{"e":"candidateRejected","t":7.9619999999999997,"raw":"MOONIY","reason":"low-conf"}
+{"parsed":{"num":3,"floor":null,"zone":"F","zoneIdx":5},"e":"codeObserved","pos":[2.8340000000000001,0.029000000000000001,-9.1890000000000001],"t":7.9630000000000001,"conf":1,"raw":"F3","hit":9,"src":"depth"}
+{"zoneVec":null,"uncU":68,"origin":[10.922000000000001,25.722999999999999],"uncFit":0.5,"lever":1,"residualRMS":0,"span":9.5540000000000003,"e":"gridUpdated","conf%":5,"uncExp":0.065000000000000002,"numVec":[-1.117,-9.4879999999999995],"targetEst":[6.4550000000000001,-12.228999999999999],"obs":2,"t":7.9630000000000001,"confidence":0,"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)"}
+{"e":"candidateRejected","t":7.9630000000000001,"raw":"지하 3층","reason":"low-conf"}
+{"e":"candidateRejected","t":7.9630000000000001,"raw":"MOIm","reason":"low-conf"}
+{"parsed":{"num":4,"floor":null,"zone":"F","zoneIdx":5},"e":"codeObserved","pos":[6.1580000000000004,0.024,-12.308],"t":7.9640000000000004,"conf":1,"raw":"F4","hit":12,"src":"depth"}
+{"zoneVec":null,"uncU":68,"origin":[11.1,25.77],"uncFit":0.5,"lever":1,"residualRMS":0,"span":9.5760000000000005,"e":"gridUpdated","conf%":5,"uncExp":0.058000000000000003,"numVec":[-1.1759999999999999,-9.5039999999999996],"targetEst":[6.3959999999999999,-12.244999999999999],"obs":2,"t":7.9640000000000004,"confidence":0,"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)"}
+{"parsed":{"num":4,"floor":null,"zone":"F","zoneIdx":5},"e":"codeObserved","pos":[6.8029999999999999,0.034000000000000002,-12.042],"t":7.9640000000000004,"conf":1,"raw":"F4","hit":13,"src":"depth"}
+{"zoneVec":null,"uncU":68,"origin":[10.897,25.667999999999999],"uncFit":0.5,"lever":1,"residualRMS":0,"span":9.5350000000000001,"e":"gridUpdated","conf%":5,"uncExp":0.058000000000000003,"numVec":[-1.1080000000000001,-9.4700000000000006],"targetEst":[6.4630000000000001,-12.211],"obs":2,"t":7.9640000000000004,"confidence":0,"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)"}
+{"confidence":0,"arrowDeg":null,"state":"needMore","distanceM":null,"e":"guidanceShown","msg":"지금 F구역 — 목표는 J구역이에요 (약 4개 구역 차이)\n방향을 좁히는 중이에요 — 다른 기둥을 비춰주세요","t":8.2780000000000005,"conf%":5}
+{"reason":"low-conf","raw":"NOENTL","t":8.2949999999999999,"e":"candidateRejected"}
+{"reason":"low-conf","raw":"MOENTRY","t":8.2959999999999994,"e":"candidateRejected"}
+{"e":"raycastFailed","raw":"G3","consecutive":1,"t":8.2970000000000006}
+{"conf":1,"t":8.2970000000000006,"raw":"G3","hit":3,"e":"codeObserved","parsed":{"floor":null,"zone":"G","num":3,"zoneIdx":6},"pos":null}
+{"obs":2,"e":"gridUpdated","numVec":[-1.1080000000000001,-9.4700000000000006],"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)","uncFit":0.5,"targetEst":[6.4630000000000001,-12.211],"confidence":0,"lever":1,"zoneVec":null,"residualRMS":0,"span":9.5350000000000001,"origin":[10.897,25.667999999999999],"uncU":68,"conf%":5,"uncExp":0.074999999999999997,"t":8.2970000000000006}
+{"consecutive":2,"e":"raycastFailed","raw":"G3","t":8.2970000000000006}
+{"conf":1,"t":8.2970000000000006,"raw":"G3","hit":4,"e":"codeObserved","parsed":{"floor":null,"zoneIdx":6,"zone":"G","num":3},"pos":null}
+{"obs":2,"e":"gridUpdated","numVec":[-1.1080000000000001,-9.4700000000000006],"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)","uncFit":0.5,"targetEst":[6.4630000000000001,-12.211],"confidence":0,"lever":1,"zoneVec":null,"residualRMS":0,"span":9.5350000000000001,"origin":[10.897,25.667999999999999],"uncU":68,"conf%":5,"uncExp":0.074999999999999997,"t":8.2970000000000006}
+{"conf":1,"t":8.298,"raw":"F3","hit":10,"src":"depth","e":"codeObserved","parsed":{"floor":null,"zoneIdx":5,"zone":"F","num":3},"pos":[2.8559999999999999,0.039,-9.1890000000000001]}
+{"obs":2,"e":"gridUpdated","numVec":[-1.1080000000000001,-9.4700000000000006],"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)","uncFit":0.5,"targetEst":[6.4630000000000001,-12.211],"confidence":0,"lever":1,"zoneVec":null,"residualRMS":0,"span":9.5350000000000001,"origin":[10.897,25.667999999999999],"uncU":68,"conf%":5,"uncExp":0.074999999999999997,"t":8.298}
+{"reason":"low-conf","raw":"지하 3층","t":8.298,"e":"candidateRejected"}
+{"conf":1,"t":8.298,"raw":"F4","hit":14,"src":"depth","e":"codeObserved","parsed":{"floor":null,"zone":"F","num":4,"zoneIdx":5},"pos":[6.2119999999999997,0.039,-12.327]}
+{"obs":2,"e":"gridUpdated","numVec":[-1.1439999999999999,-9.4860000000000007],"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)","uncFit":0.5,"targetEst":[6.4279999999999999,-12.228],"confidence":0,"lever":1,"zoneVec":null,"residualRMS":0,"span":9.5549999999999997,"origin":[11.004,25.718],"uncU":68,"conf%":5,"uncExp":0.066000000000000003,"t":8.2989999999999995}
+{"t":8.6449999999999996,"raw":"DOBITDY","reason":"low-conf","e":"candidateRejected"}
+{"t":8.6460000000000008,"reason":"low-conf","raw":"G3","e":"candidateRejected"}
+{"conf":1,"src":"depth","t":8.6460000000000008,"parsed":{"floor":null,"zone":"F","zoneIdx":5,"num":3},"e":"codeObserved","pos":[2.8780000000000001,0.042999999999999997,-9.2110000000000003],"hit":11,"raw":"F3"}
+{"zoneVec":null,"uncU":68,"origin":[11.004,25.718],"uncFit":0.5,"lever":1,"residualRMS":0,"span":9.5549999999999997,"e":"gridUpdated","conf%":5,"uncExp":0.084000000000000005,"numVec":[-1.1439999999999999,-9.4860000000000007],"targetEst":[6.4279999999999999,-12.228],"obs":2,"t":8.6460000000000008,"confidence":0,"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)"}
+{"t":8.6470000000000002,"reason":"low-conf","raw":"지하 3층","e":"candidateRejected"}
+{"t":8.6470000000000002,"reason":"low-conf","raw":"3Ara.","e":"candidateRejected"}
+{"e":"devicePose","pos":[3.3479999999999999,-0.14799999999999999,-4.298],"t":8.8780000000000001,"heading":[-0.215,-0.97699999999999998]}
+{"e":"candidateRejected","raw":"G3","t":8.9789999999999992,"reason":"low-conf"}
+{"e":"candidateRejected","raw":"MGTY","t":8.9789999999999992,"reason":"low-conf"}
+{"e":"candidateRejected","raw":"G3","t":8.9800000000000004,"reason":"low-conf"}
+{"pos":[2.8719999999999999,0.048000000000000001,-9.2530000000000001],"parsed":{"zoneIdx":5,"zone":"F","floor":null,"num":3},"src":"raycast","hit":12,"e":"codeObserved","t":8.9800000000000004,"conf":1,"raw":"F3"}
+{"zoneVec":null,"uncU":68,"origin":[11.004,25.718],"uncFit":0.5,"lever":1,"residualRMS":0,"span":9.5549999999999997,"e":"gridUpdated","conf%":5,"uncExp":0.10000000000000001,"numVec":[-1.1439999999999999,-9.4860000000000007],"targetEst":[6.4279999999999999,-12.228],"obs":2,"t":8.9800000000000004,"confidence":0,"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)"}
+{"reason":"low-conf","t":8.9809999999999999,"raw":"지하 3층","e":"candidateRejected"}
+{"reason":"low-conf","t":8.9809999999999999,"raw":"365일 24시간 9구시","e":"candidateRejected"}
+{"t":9.2789999999999999,"confidence":0,"msg":"지금 F구역 — 목표는 J구역이에요 (약 4개 구역 차이)\n방향을 좁히는 중이에요 — 다른 기둥을 비춰주세요","state":"needMore","arrowDeg":null,"e":"guidanceShown","distanceM":null,"conf%":5}
+{"conf":1,"src":"raycast","t":9.2799999999999994,"parsed":{"zoneIdx":5,"num":3,"floor":null,"zone":"F"},"e":"codeObserved","pos":[2.8570000000000002,0.033000000000000002,-9.234],"hit":13,"raw":"F3"}
+{"obs":2,"e":"gridUpdated","numVec":[-1.1439999999999999,-9.4860000000000007],"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)","uncFit":0.5,"targetEst":[6.4279999999999999,-12.228],"confidence":0,"lever":1,"zoneVec":null,"residualRMS":0,"span":9.5549999999999997,"origin":[11.004,25.718],"uncU":68,"conf%":5,"uncExp":0.115,"t":9.2799999999999994}
+{"reason":"low-conf","t":9.6790000000000003,"e":"candidateRejected","raw":"¢3"}
+{"reason":"low-conf","t":9.6799999999999997,"e":"candidateRejected","raw":"지하 3층"}
+{"conf":1,"raw":"F3","hit":14,"src":"raycast","parsed":{"floor":null,"zone":"F","zoneIdx":5,"num":3},"e":"codeObserved","t":9.6809999999999992,"pos":[2.875,0.035000000000000003,-9.234]}
+{"obs":2,"e":"gridUpdated","numVec":[-1.1439999999999999,-9.4860000000000007],"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)","uncFit":0.5,"targetEst":[6.4279999999999999,-12.228],"confidence":0,"lever":1,"zoneVec":null,"residualRMS":0,"span":9.5549999999999997,"origin":[11.004,25.718],"uncU":68,"conf%":5,"uncExp":0.13500000000000001,"t":9.6809999999999992}
+{"e":"devicePose","heading":[-0.433,-0.90100000000000002],"t":9.8810000000000002,"pos":[3.2879999999999998,-0.14199999999999999,-5.1059999999999999]}
+{"src":"raycast","pos":[2.891,0.041000000000000002,-9.234],"hit":15,"conf":1,"raw":"F3","t":9.9789999999999992,"e":"codeObserved","parsed":{"zoneIdx":5,"floor":null,"num":3,"zone":"F"}}
+{"confidence":0,"uncFit":0.5,"origin":[11.004,25.718],"residualRMS":0,"span":9.5549999999999997,"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)","t":9.9789999999999992,"lever":1,"numVec":[-1.1439999999999999,-9.4860000000000007],"conf%":5,"uncU":68,"e":"gridUpdated","targetEst":[6.4279999999999999,-12.228],"uncExp":0.14999999999999999,"zoneVec":null,"obs":2}
+{"raw":"365일 24시간 응급실","t":9.9800000000000004,"reason":"low-conf","e":"candidateRejected"}
+{"raw":"마치J드!","t":9.9800000000000004,"reason":"low-conf","e":"candidateRejected"}
+{"pos":[2.9129999999999998,0.045999999999999999,-9.2200000000000006],"src":"raycast","conf":1,"parsed":{"zoneIdx":5,"zone":"F","num":3,"floor":null},"t":10.295999999999999,"hit":16,"e":"codeObserved","raw":"F3"}
+{"zoneVec":null,"uncU":68,"origin":[11.004,25.718],"uncFit":0.5,"lever":1,"residualRMS":0,"span":9.5549999999999997,"e":"gridUpdated","conf%":5,"uncExp":0.16600000000000001,"numVec":[-1.1439999999999999,-9.4860000000000007],"targetEst":[6.4279999999999999,-12.228],"obs":2,"t":10.295999999999999,"confidence":0,"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)"}
+{"state":"needMore","msg":"지금 F구역 — 목표는 J구역이에요 (약 4개 구역 차이)\n방향을 좁히는 중이에요 — 다른 기둥을 비춰주세요","t":10.295999999999999,"conf%":5,"e":"guidanceShown","confidence":0,"distanceM":null,"arrowDeg":null}
+{"reason":"low-conf","t":10.297000000000001,"e":"candidateRejected","raw":"지하 3층"}
+{"reason":"low-conf","t":10.297000000000001,"e":"candidateRejected","raw":"385일 24시간 음급실"}
+{"t":10.629,"e":"raycastFailed","consecutive":1,"raw":"G3"}
+{"e":"codeObserved","pos":null,"t":10.629,"parsed":{"zoneIdx":6,"zone":"G","num":3,"floor":null},"raw":"G3","hit":5,"conf":1}
+{"obs":2,"e":"gridUpdated","numVec":[-1.1439999999999999,-9.4860000000000007],"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)","uncFit":0.5,"targetEst":[6.4279999999999999,-12.228],"confidence":0,"lever":1,"zoneVec":null,"residualRMS":0,"span":9.5549999999999997,"origin":[11.004,25.718],"uncU":68,"conf%":5,"uncExp":0.183,"t":10.629}
+{"e":"candidateRejected","raw":"지하 3층","t":10.629,"reason":"low-conf"}
+{"e":"candidateRejected","raw":"}","t":10.630000000000001,"reason":"low-conf"}
+{"src":"raycast","e":"codeObserved","pos":[2.9020000000000001,0.040000000000000001,-9.1910000000000007],"t":10.630000000000001,"parsed":{"zoneIdx":5,"zone":"F","num":3,"floor":null},"raw":"F3","hit":17,"conf":1}
+{"obs":2,"e":"gridUpdated","numVec":[-1.1439999999999999,-9.4860000000000007],"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)","uncFit":0.5,"targetEst":[6.4279999999999999,-12.228],"confidence":0,"lever":1,"zoneVec":null,"residualRMS":0,"span":9.5549999999999997,"origin":[11.004,25.718],"uncU":68,"conf%":5,"uncExp":0.183,"t":10.630000000000001}
+{"e":"devicePose","t":10.978,"pos":[3.0859999999999999,-0.123,-5.992],"heading":[-0.48299999999999998,-0.876]}
+{"e":"raycastFailed","t":10.98,"raw":"G3","consecutive":1}
+{"conf":1,"parsed":{"zone":"G","num":3,"zoneIdx":6,"floor":null},"raw":"G3","t":10.98,"hit":6,"e":"codeObserved","pos":null}
+{"zoneVec":null,"uncU":68,"origin":[11.004,25.718],"uncFit":0.5,"lever":1,"residualRMS":0,"span":9.5549999999999997,"e":"gridUpdated","conf%":5,"uncExp":0.20000000000000001,"numVec":[-1.1439999999999999,-9.4860000000000007],"targetEst":[6.4279999999999999,-12.228],"obs":2,"t":10.98,"confidence":0,"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)"}
+{"raw":"F3","t":10.981,"reason":"low-conf","e":"candidateRejected"}
+{"e":"candidateRejected","reason":"low-conf","t":10.981,"raw":"지하 3층"}
+{"e":"candidateRejected","reason":"low-conf","t":10.981,"raw":"요시"}
+{"raw":"24시가 음근","t":11.279,"e":"candidateRejected","reason":"low-conf"}
+{"conf%":5,"arrowDeg":null,"state":"needMore","distanceM":null,"e":"guidanceShown","msg":"지금 G구역 — 목표는 J구역이에요 (약 3개 구역 차이)\n방향을 좁히는 중이에요 — 다른 기둥을 비춰주세요","t":11.378,"confidence":0}
+{"reason":"low-conf","e":"candidateRejected","raw":"8!","t":11.997}
+{"reason":"low-conf","e":"candidateRejected","raw":"G3","t":11.997}
+{"e":"devicePose","t":12.079000000000001,"heading":[-0.96599999999999997,-0.25800000000000001],"pos":[2.4950000000000001,-0.127,-6.665]}
+{"e":"candidateRejected","reason":"low-conf","raw":"G.","t":12.362}
+{"t":12.379,"arrowDeg":null,"msg":"지금 G구역 — 목표는 J구역이에요 (약 3개 구역 차이)\n방향을 좁히는 중이에요 — 다른 기둥을 비춰주세요","state":"needMore","confidence":0,"e":"guidanceShown","distanceM":null,"conf%":5}
+{"raw":"G3","t":12.662000000000001,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"25 3443","reason":"low-conf","e":"candidateRejected","t":12.996}
+{"raw":"G3","e":"raycastFailed","t":12.997999999999999,"consecutive":2}
+{"hit":7,"pos":null,"parsed":{"zoneIdx":6,"zone":"G","floor":null,"num":3},"e":"codeObserved","conf":1,"raw":"G3","t":12.997999999999999}
+{"confidence":0,"uncFit":0.5,"origin":[11.004,25.718],"residualRMS":0,"span":9.5549999999999997,"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)","t":12.997999999999999,"lever":1,"numVec":[-1.1439999999999999,-9.4860000000000007],"conf%":5,"uncU":68,"e":"gridUpdated","targetEst":[6.4279999999999999,-12.228],"uncExp":0.30099999999999999,"zoneVec":null,"obs":2}
+{"e":"candidateRejected","raw":"G3","t":12.997999999999999,"reason":"low-conf"}
+{"e":"candidateRejected","raw":"H3","t":12.999000000000001,"reason":"low-conf"}
+{"e":"devicePose","pos":[1.998,-0.113,-7.359],"t":13.178000000000001,"heading":[-0.95099999999999996,-0.308]}
+{"reason":"low-conf","e":"candidateRejected","raw":"C3","t":13.279999999999999}
+{"t":13.48,"msg":"지금 G구역 — 목표는 J구역이에요 (약 3개 구역 차이)\n방향을 좁히는 중이에요 — 다른 기둥을 비춰주세요","conf%":5,"distanceM":null,"arrowDeg":null,"state":"needMore","e":"guidanceShown","confidence":0}
+{"t":13.98,"raw":"G3","consecutive":3,"e":"raycastFailed"}
+{"pos":null,"conf":1,"e":"codeObserved","t":13.98,"hit":8,"raw":"G3","parsed":{"num":3,"zone":"G","zoneIdx":6,"floor":null}}
+{"zoneVec":null,"uncU":68,"origin":[11.004,25.718],"uncFit":0.5,"lever":1,"residualRMS":0,"span":9.5549999999999997,"e":"gridUpdated","conf%":5,"uncExp":0.34999999999999998,"numVec":[-1.1439999999999999,-9.4860000000000007],"targetEst":[6.4279999999999999,-12.228],"obs":2,"t":13.98,"confidence":0,"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)"}
+{"e":"candidateRejected","raw":"G3","reason":"low-conf","t":13.981}
+{"e":"devicePose","heading":[-0.48199999999999998,-0.876],"pos":[1.5800000000000001,-0.083000000000000004,-8.0190000000000001],"t":14.18}
+{"t":14.329000000000001,"reason":"low-conf","e":"candidateRejected","raw":"G3"}
+{"t":14.33,"reason":"low-conf","e":"candidateRejected","raw":"G3"}
+{"arrowDeg":null,"e":"guidanceShown","t":14.579000000000001,"state":"needMore","distanceM":null,"conf%":5,"confidence":0,"msg":"지금 G구역 — 목표는 J구역이에요 (약 3개 구역 차이)\n방향을 좁히는 중이에요 — 다른 기둥을 비춰주세요"}
+{"reason":"low-conf","e":"candidateRejected","raw":"HB","t":14.645}
+{"e":"raycastFailed","t":14.646000000000001,"raw":"G3","consecutive":4}
+{"t":14.647,"parsed":{"num":3,"floor":null,"zone":"G","zoneIdx":6},"hit":9,"conf":1,"e":"codeObserved","raw":"G3","pos":null}
+{"obs":2,"e":"gridUpdated","numVec":[-1.1439999999999999,-9.4860000000000007],"stage":"axisGuidance(axis: Navigation.GridEstimate.Axis.number)","uncFit":0.5,"targetEst":[6.4279999999999999,-12.228],"confidence":0,"lever":1,"zoneVec":null,"residualRMS":0,"span":9.5549999999999997,"origin":[11.004,25.718],"uncU":68,"conf%":5,"uncExp":0.38400000000000001,"t":14.647}
+{"t":14.647,"parsed":{"num":3,"floor":null,"zone":"G","zoneIdx":6},"src":"depth","hit":10,"conf":1,"e":"codeObserved","raw":"G3","pos":[-2.2850000000000001,0.029999999999999999,-15.640000000000001]}
+{"obs":3,"e":"gridUpdated","numVec":[8.6449999999999996,3.4260000000000002],"stage":"gridGuidance","uncFit":0.5,"targetEst":[-9.0909999999999993,-31.466999999999999],"confidence":0,"lever":5.7450000000000001,"zoneVec":[-5.1509999999999998,-6.4169999999999998],"residualRMS":0,"span":16.946999999999999,"origin":[2.6819999999999999,12.587],"uncU":0,"conf%":29,"uncExp":0.217,"t":14.648}
+{"e":"candidateRejected","raw":"20337091","t":14.648,"reason":"low-conf"}
+{"t":14.98,"e":"raycastFailed","consecutive":1,"raw":"H3"}
+{"pos":null,"t":14.98,"parsed":{"zoneIdx":7,"zone":"H","floor":null,"num":3},"conf":1,"hit":1,"e":"codeObserved","raw":"H3"}
+{"obs":3,"e":"gridUpdated","numVec":[8.6449999999999996,3.4260000000000002],"stage":"gridGuidance","uncFit":0.5,"targetEst":[-9.0909999999999993,-31.466999999999999],"confidence":0,"lever":5.7450000000000001,"zoneVec":[-5.1509999999999998,-6.4169999999999998],"residualRMS":0,"span":16.946999999999999,"origin":[2.6819999999999999,12.587],"uncU":0,"conf%":30,"uncExp":0.23400000000000001,"t":14.98}
+{"e":"candidateRejected","reason":"low-conf","t":14.981,"raw":"G3"}
+{"e":"raycastFailed","t":14.981,"raw":"G3","consecutive":2}
+{"pos":null,"t":14.981,"parsed":{"zone":"G","floor":null,"zoneIdx":6,"num":3},"conf":1,"hit":11,"e":"codeObserved","raw":"G3"}
+{"obs":3,"e":"gridUpdated","numVec":[8.6449999999999996,3.4260000000000002],"stage":"gridGuidance","uncFit":0.5,"targetEst":[-9.0909999999999993,-31.466999999999999],"confidence":0,"lever":5.7450000000000001,"zoneVec":[-5.1509999999999998,-6.4169999999999998],"residualRMS":0,"span":16.946999999999999,"origin":[2.6819999999999999,12.587],"uncU":0,"conf%":32,"uncExp":0.23400000000000001,"t":14.981999999999999}
+{"t":14.981999999999999,"reason":"low-conf","e":"candidateRejected","raw":"B"}
+{"t":14.981999999999999,"reason":"low-conf","e":"candidateRejected","raw":"37091"}
+{"t":15.279,"pos":[1.0369999999999999,-0.078,-8.7119999999999997],"e":"devicePose","heading":[-0.44600000000000001,-0.89500000000000002]}
+{"reason":"low-conf","raw":"H3","e":"candidateRejected","t":15.295999999999999}
+{"reason":"low-conf","raw":"G3","e":"candidateRejected","t":15.297000000000001}
+{"raw":"G3","pos":[-2.2759999999999998,0.032000000000000001,-15.616],"hit":12,"src":"depth","t":15.297000000000001,"conf":1,"e":"codeObserved","parsed":{"floor":null,"zone":"G","zoneIdx":6,"num":3}}
+{"zoneVec":[-5.1459999999999999,-6.4050000000000002],"uncU":0,"origin":[2.6589999999999998,12.525],"uncFit":0.5,"lever":5.7450000000000001,"residualRMS":0,"span":16.936,"e":"gridUpdated","conf%":33,"uncExp":0.23899999999999999,"numVec":[8.6449999999999996,3.4260000000000002],"targetEst":[-9.0730000000000004,-31.417999999999999],"obs":3,"t":15.298,"confidence":0,"stage":"gridGuidance"}
+{"reason":"low-conf","raw":"G4","e":"candidateRejected","t":15.298}
+{"msg":"지금 G구역 — 목표는 J구역이에요 (약 3개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","distanceM":null,"state":"needMore","conf%":33,"arrowDeg":null,"t":15.595000000000001,"e":"guidanceShown","confidence":0}
+{"t":15.679,"consecutive":1,"e":"raycastFailed","raw":"G3"}
+{"conf":1,"t":15.679,"raw":"G3","e":"codeObserved","parsed":{"zone":"G","floor":null,"num":3,"zoneIdx":6},"hit":13,"pos":null}
+{"confidence":0,"uncFit":0.5,"origin":[2.6589999999999998,12.525],"residualRMS":0,"span":16.936,"stage":"gridGuidance","t":15.68,"lever":5.7450000000000001,"numVec":[8.6449999999999996,3.4260000000000002],"conf%":34,"uncU":0,"e":"gridUpdated","targetEst":[-9.0730000000000004,-31.417999999999999],"uncExp":0.25800000000000001,"zoneVec":[-5.1459999999999999,-6.4050000000000002],"obs":3}
+{"reason":"low-conf","raw":"G3","t":15.68,"e":"candidateRejected"}
+{"e":"raycastFailed","raw":"G4","t":15.680999999999999,"consecutive":2}
+{"conf":1,"t":15.680999999999999,"raw":"G4","e":"codeObserved","parsed":{"floor":null,"num":4,"zoneIdx":6,"zone":"G"},"hit":1,"pos":null}
+{"confidence":0,"uncFit":0.5,"origin":[2.6589999999999998,12.525],"residualRMS":0,"span":16.936,"stage":"gridGuidance","t":15.682,"lever":5.7450000000000001,"numVec":[8.6449999999999996,3.4260000000000002],"conf%":35,"uncU":0,"e":"gridUpdated","targetEst":[-9.0730000000000004,-31.417999999999999],"uncExp":0.25800000000000001,"zoneVec":[-5.1459999999999999,-6.4050000000000002],"obs":3}
+{"t":15.682,"e":"candidateRejected","reason":"low-conf","raw":"점요 5753"}
+{"raw":"H3","reason":"low-conf","e":"candidateRejected","t":15.98}
+{"raw":"G3","reason":"low-conf","e":"candidateRejected","t":15.981}
+{"pos":[-2.2650000000000001,0.039,-15.612],"raw":"G3","src":"depth","e":"codeObserved","t":15.981,"parsed":{"floor":null,"zone":"G","zoneIdx":6,"num":3},"conf":1,"hit":14}
+{"e":"gridUpdated","zoneVec":[-5.141,-6.4000000000000004],"uncFit":0.5,"uncExp":0.26100000000000001,"uncU":0,"confidence":0,"t":15.981999999999999,"targetEst":[-9.0519999999999996,-31.396000000000001],"origin":[2.633,12.497999999999999],"span":16.928999999999998,"residualRMS":0,"conf%":37,"lever":5.7450000000000001,"stage":"gridGuidance","obs":3,"numVec":[8.6449999999999996,3.4260000000000002]}
+{"t":15.981999999999999,"raw":"G4","reason":"low-conf","e":"candidateRejected"}
+{"e":"devicePose","pos":[0.58499999999999996,-0.070999999999999994,-9.3949999999999996],"heading":[-0.45500000000000002,-0.89000000000000001],"t":16.279}
+{"raw":"G3","e":"raycastFailed","t":16.297000000000001,"consecutive":1}
+{"e":"codeObserved","hit":15,"t":16.297000000000001,"pos":null,"raw":"G3","conf":1,"parsed":{"zone":"G","floor":null,"zoneIdx":6,"num":3}}
+{"obs":3,"e":"gridUpdated","numVec":[8.6449999999999996,3.4260000000000002],"stage":"gridGuidance","uncFit":0.5,"targetEst":[-9.0519999999999996,-31.396000000000001],"confidence":0,"lever":5.7450000000000001,"zoneVec":[-5.141,-6.4000000000000004],"residualRMS":0,"span":16.928999999999998,"origin":[2.633,12.497999999999999],"uncU":0,"conf%":38,"uncExp":0.27700000000000002,"t":16.297000000000001}
+{"raw":"G3","e":"candidateRejected","t":16.297999999999998,"reason":"low-conf"}
+{"raw":"G4","e":"raycastFailed","t":16.297999999999998,"consecutive":2}
+{"e":"codeObserved","hit":2,"t":16.297999999999998,"pos":null,"raw":"G4","conf":1,"parsed":{"floor":null,"zoneIdx":6,"num":4,"zone":"G"}}
+{"obs":3,"e":"gridUpdated","numVec":[8.6449999999999996,3.4260000000000002],"stage":"gridGuidance","uncFit":0.5,"targetEst":[-9.0519999999999996,-31.396000000000001],"confidence":0,"lever":5.7450000000000001,"zoneVec":[-5.141,-6.4000000000000004],"residualRMS":0,"span":16.928999999999998,"origin":[2.633,12.497999999999999],"uncU":0,"conf%":39,"uncExp":0.27700000000000002,"t":16.298999999999999}
+{"e":"candidateRejected","reason":"low-conf","t":16.298999999999999,"raw":"정토 5153"}
+{"reason":"low-conf","e":"candidateRejected","raw":"C","t":16.611999999999998}
+{"reason":"low-conf","e":"candidateRejected","raw":"G3","t":16.613}
+{"consecutive":3,"e":"raycastFailed","raw":"G4","t":16.614000000000001}
+{"e":"codeObserved","parsed":{"zoneIdx":6,"zone":"G","floor":null,"num":4},"pos":null,"hit":3,"conf":1,"t":16.614000000000001,"raw":"G4"}
+{"obs":3,"e":"gridUpdated","numVec":[8.6449999999999996,3.4260000000000002],"stage":"gridGuidance","uncFit":0.5,"targetEst":[-9.0519999999999996,-31.396000000000001],"confidence":0,"lever":5.7450000000000001,"zoneVec":[-5.141,-6.4000000000000004],"residualRMS":0,"span":16.928999999999998,"origin":[2.633,12.497999999999999],"uncU":0,"conf%":40,"uncExp":0.29299999999999998,"t":16.614000000000001}
+{"e":"guidanceShown","arrowDeg":null,"msg":"지금 G구역 — 목표는 J구역이에요 (약 3개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","confidence":0,"conf%":40,"state":"needMore","t":16.614999999999998,"distanceM":null}
+{"e":"candidateRejected","t":16.98,"reason":"low-conf","raw":"G3"}
+{"e":"raycastFailed","t":16.981000000000002,"consecutive":4,"raw":"G4"}
+{"e":"codeObserved","conf":1,"parsed":{"floor":null,"zoneIdx":6,"zone":"G","num":4},"t":16.981999999999999,"pos":null,"hit":4,"raw":"G4"}
+{"obs":3,"e":"gridUpdated","numVec":[8.6449999999999996,3.4260000000000002],"stage":"gridGuidance","uncFit":0.5,"targetEst":[-9.0519999999999996,-31.396000000000001],"confidence":0,"lever":5.7450000000000001,"zoneVec":[-5.141,-6.4000000000000004],"residualRMS":0,"span":16.928999999999998,"origin":[2.633,12.497999999999999],"uncU":0,"conf%":41,"uncExp":0.311,"t":16.981999999999999}
+{"t":17.279,"e":"devicePose","heading":[-0.50900000000000001,-0.86099999999999999],"pos":[0.14099999999999999,-0.083000000000000004,-10.068]}
+{"e":"raycastFailed","t":17.346,"raw":"G3","consecutive":5}
+{"conf":1,"t":17.346,"parsed":{"zone":"G","num":3,"floor":null,"zoneIdx":6},"e":"codeObserved","pos":null,"raw":"G3","hit":16}
+{"confidence":0,"uncFit":0.5,"origin":[2.633,12.497999999999999],"residualRMS":0,"span":16.928999999999998,"stage":"gridGuidance","t":17.347000000000001,"lever":5.7450000000000001,"numVec":[8.6449999999999996,3.4260000000000002],"conf%":41,"uncU":0,"e":"gridUpdated","targetEst":[-9.0519999999999996,-31.396000000000001],"uncExp":0.33000000000000002,"zoneVec":[-5.141,-6.4000000000000004],"obs":3}
+{"conf":1,"src":"depth","t":17.347999999999999,"parsed":{"floor":null,"zone":"G","zoneIdx":6,"num":3},"e":"codeObserved","pos":[-2.246,0.041000000000000002,-15.586],"raw":"G3","hit":17}
+{"confidence":0,"uncFit":0.5,"origin":[2.5960000000000001,12.452],"residualRMS":0,"span":16.917999999999999,"stage":"gridGuidance","t":17.347999999999999,"lever":5.7450000000000001,"numVec":[8.6449999999999996,3.4260000000000002],"conf%":41,"uncU":0,"e":"gridUpdated","targetEst":[-9.0220000000000002,-31.359000000000002],"uncExp":0.307,"zoneVec":[-5.133,-6.3899999999999997],"obs":3}
+{"raw":"G4","consecutive":1,"e":"raycastFailed","t":17.347999999999999}
+{"conf":1,"t":17.347999999999999,"parsed":{"floor":null,"zone":"G","zoneIdx":6,"num":4},"e":"codeObserved","pos":null,"hit":5,"raw":"G4"}
+{"confidence":0,"uncFit":0.5,"origin":[2.5960000000000001,12.452],"residualRMS":0,"span":16.917999999999999,"stage":"gridGuidance","t":17.349,"lever":5.7450000000000001,"numVec":[8.6449999999999996,3.4260000000000002],"conf%":41,"uncU":0,"e":"gridUpdated","targetEst":[-9.0220000000000002,-31.359000000000002],"uncExp":0.307,"zoneVec":[-5.133,-6.3899999999999997],"obs":3}
+{"reason":"low-conf","t":17.349,"e":"candidateRejected","raw":"8 5753"}
+{"arrowDeg":null,"conf%":41,"state":"needMore","t":17.678999999999998,"distanceM":null,"confidence":0,"e":"guidanceShown","msg":"지금 G구역 — 목표는 J구역이에요 (약 3개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요"}
+{"e":"raycastFailed","raw":"G2","consecutive":2,"t":18.013000000000002}
+{"conf":1,"raw":"G2","hit":1,"parsed":{"zoneIdx":6,"floor":null,"zone":"G","num":2},"e":"codeObserved","t":18.013000000000002,"pos":null}
+{"stage":"gridGuidance","e":"gridUpdated","t":18.013999999999999,"obs":3,"conf%":41,"origin":[2.5960000000000001,12.452],"uncExp":0.34000000000000002,"zoneVec":[-5.133,-6.3899999999999997],"residualRMS":0,"uncU":0,"numVec":[8.6449999999999996,3.4260000000000002],"confidence":0,"span":16.917999999999999,"targetEst":[-9.0220000000000002,-31.359000000000002],"lever":5.7450000000000001,"uncFit":0.5}
+{"e":"candidateRejected","reason":"low-conf","t":18.013999999999999,"raw":"5409-"}
+{"e":"candidateRejected","reason":"low-conf","t":18.015000000000001,"raw":"G3"}
+{"e":"candidateRejected","reason":"low-conf","t":18.015000000000001,"raw":"6106%8"}
+{"e":"raycastFailed","consecutive":3,"t":18.015000000000001,"raw":"G3"}
+{"conf":1,"raw":"G3","hit":18,"parsed":{"zoneIdx":6,"num":3,"zone":"G","floor":null},"e":"codeObserved","t":18.015000000000001,"pos":null}
+{"stage":"gridGuidance","e":"gridUpdated","t":18.015999999999998,"obs":3,"conf%":41,"origin":[2.5960000000000001,12.452],"uncExp":0.34000000000000002,"zoneVec":[-5.133,-6.3899999999999997],"residualRMS":0,"uncU":0,"numVec":[8.6449999999999996,3.4260000000000002],"confidence":0,"span":16.917999999999999,"targetEst":[-9.0220000000000002,-31.359000000000002],"lever":5.7450000000000001,"uncFit":0.5}
+{"raw":"G1","reason":"low-conf","t":18.312999999999999,"e":"candidateRejected"}
+{"raw":"G2","reason":"low-conf","t":18.312999999999999,"e":"candidateRejected"}
+{"raw":"5409-","reason":"low-conf","t":18.312999999999999,"e":"candidateRejected"}
+{"raw":"511주 5%2]","reason":"low-conf","t":18.314,"e":"candidateRejected"}
+{"raw":"C3","reason":"low-conf","t":18.314,"e":"candidateRejected"}
+{"raw":"G3","reason":"low-conf","t":18.314,"e":"candidateRejected"}
+{"raw":"G3","consecutive":4,"t":18.315000000000001,"e":"raycastFailed"}
+{"conf":1,"t":18.315000000000001,"raw":"G3","e":"codeObserved","parsed":{"floor":null,"zoneIdx":6,"zone":"G","num":3},"hit":19,"pos":null}
+{"e":"gridUpdated","zoneVec":[-5.133,-6.3899999999999997],"uncFit":0.5,"uncExp":0.35499999999999998,"uncU":0,"confidence":0,"t":18.315000000000001,"targetEst":[-9.0220000000000002,-31.359000000000002],"origin":[2.5960000000000001,12.452],"span":16.917999999999999,"residualRMS":0,"conf%":41,"lever":5.7450000000000001,"stage":"gridGuidance","obs":3,"numVec":[8.6449999999999996,3.4260000000000002]}
+{"t":18.379000000000001,"e":"devicePose","heading":[-1,0.0070000000000000001],"pos":[-0.505,-0.098000000000000004,-10.766]}
+{"t":18.629999999999999,"consecutive":5,"raw":"G2","e":"raycastFailed"}
+{"t":18.629999999999999,"pos":null,"e":"codeObserved","hit":2,"parsed":{"floor":null,"zone":"G","num":2,"zoneIdx":6},"raw":"G2","conf":1}
+{"confidence":0,"uncFit":0.5,"origin":[2.5960000000000001,12.452],"residualRMS":0,"span":16.917999999999999,"stage":"gridGuidance","t":18.629999999999999,"lever":5.7450000000000001,"numVec":[8.6449999999999996,3.4260000000000002],"conf%":41,"uncU":0,"e":"gridUpdated","targetEst":[-9.0220000000000002,-31.359000000000002],"uncExp":0.371,"zoneVec":[-5.133,-6.3899999999999997],"obs":3}
+{"t":18.631,"raw":"409 :","e":"candidateRejected","reason":"low-conf"}
+{"t":18.631,"raw":"33","e":"candidateRejected","reason":"low-conf"}
+{"t":18.632000000000001,"raw":"G3","e":"candidateRejected","reason":"low-conf"}
+{"t":18.632000000000001,"raw":"M러3A","e":"candidateRejected","reason":"low-conf"}
+{"t":18.632000000000001,"raw":"STTE 6288","e":"candidateRejected","reason":"low-conf"}
+{"t":18.632999999999999,"raw":"G5","e":"candidateRejected","reason":"low-conf"}
+{"conf%":41,"arrowDeg":null,"confidence":0,"msg":"지금 G구역 — 목표는 J구역이에요 (약 3개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","t":18.696000000000002,"distanceM":null,"e":"guidanceShown","state":"needMore"}
+{"t":18.98,"reason":"low-conf","e":"candidateRejected","raw":"G1"}
+{"consecutive":6,"t":18.981000000000002,"e":"raycastFailed","raw":"G2"}
+{"e":"codeObserved","pos":null,"t":18.981999999999999,"parsed":{"floor":null,"zone":"G","num":2,"zoneIdx":6},"raw":"G2","hit":3,"conf":1}
+{"e":"gridUpdated","zoneVec":[-5.133,-6.3899999999999997],"uncFit":0.5,"uncExp":0.38900000000000001,"uncU":0,"confidence":0,"t":18.981999999999999,"targetEst":[-9.0220000000000002,-31.359000000000002],"origin":[2.5960000000000001,12.452],"span":16.917999999999999,"residualRMS":0,"conf%":41,"lever":5.7450000000000001,"stage":"gridGuidance","obs":3,"numVec":[8.6449999999999996,3.4260000000000002]}
+{"t":18.981999999999999,"reason":"low-conf","e":"candidateRejected","raw":"0117 5962"}
+{"t":18.983000000000001,"reason":"skeleton-mismatch","e":"candidateRejected","raw":"3"}
+{"e":"devicePose","heading":[-0.997,-0.074999999999999997],"pos":[-1.0409999999999999,-0.12,-11.443],"t":19.379000000000001}
+{"distanceM":null,"t":19.780000000000001,"e":"guidanceShown","arrowDeg":null,"msg":"지금 G구역 — 목표는 J구역이에요 (약 3개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","confidence":0,"conf%":41,"state":"needMore"}
+{"t":20.312999999999999,"e":"candidateRejected","raw":"이7A시가 요근식","reason":"low-conf"}
+{"pos":[-1.3140000000000001,-0.11799999999999999,-12.17],"t":20.379000000000001,"heading":[-0.34499999999999997,-0.93899999999999995],"e":"devicePose"}
+{"t":20.613,"reason":"low-conf","e":"candidateRejected","raw":"G3"}
+{"t":20.614000000000001,"reason":"low-conf","e":"candidateRejected","raw":"C3"}
+{"t":20.614000000000001,"reason":"low-conf","e":"candidateRejected","raw":"금실"}
+{"t":20.882000000000001,"confidence":0,"arrowDeg":null,"distanceM":null,"state":"needMore","conf%":41,"msg":"지금 G구역 — 목표는 J구역이에요 (약 3개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","e":"guidanceShown"}
+{"to":"격자 안내","t":20.98,"from":"needMore","trigger":"obs=3","e":"stateTransition"}
+{"consecutive":7,"t":20.981000000000002,"raw":"G3","e":"raycastFailed"}
+{"parsed":{"num":3,"floor":null,"zone":"G","zoneIdx":6},"t":20.981000000000002,"pos":null,"raw":"G3","conf":1,"hit":20,"e":"codeObserved"}
+{"targetEst":[-9.0220000000000002,-31.359000000000002],"confidence":0,"residualRMS":0,"uncU":0,"uncFit":0.5,"stage":"gridGuidance","origin":[2.5960000000000001,12.452],"e":"gridUpdated","zoneVec":[-5.133,-6.3899999999999997],"span":16.917999999999999,"t":20.981999999999999,"obs":3,"lever":5.7450000000000001,"conf%":41,"numVec":[8.6449999999999996,3.4260000000000002],"uncExp":0.48899999999999999}
+{"e":"candidateRejected","raw":"G3","reason":"low-conf","t":20.981999999999999}
+{"e":"codeObserved","raw":"G3","hit":21,"pos":[-6.9530000000000003,0.0060000000000000001,-21.274999999999999],"t":21.280999999999999,"conf":1,"src":"depth","parsed":{"floor":null,"zone":"G","zoneIdx":6,"num":3}}
+{"uncFit":0.5,"numVec":[8.6449999999999996,3.4260000000000002],"span":24.093,"t":21.280999999999999,"uncU":0,"conf%":30,"targetEst":[-27.763000000000002,-54.006],"e":"gridUpdated","origin":[26.021000000000001,40.761000000000003],"stage":"gridGuidance","confidence":0,"residualRMS":0,"uncExp":0.438,"obs":3,"lever":5.7450000000000001,"zoneVec":[-9.8179999999999996,-12.052]}
+{"from":"격자 안내","trigger":"obs=3","e":"stateTransition","t":21.280999999999999,"to":"needMore"}
+{"raw":"•그실","e":"candidateRejected","reason":"low-conf","t":21.282}
+{"t":21.379000000000001,"heading":[-0.25800000000000001,-0.96599999999999997],"e":"devicePose","pos":[-1.8149999999999999,-0.122,-12.791]}
+{"t":21.613,"e":"candidateRejected","raw":"G3","reason":"low-conf"}
+{"e":"guidanceShown","t":21.885000000000002,"conf%":30,"confidence":0,"arrowDeg":null,"msg":"지금 G구역 — 목표는 J구역이에요 (약 3개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","state":"needMore","distanceM":null}
+{"src":"depth","e":"codeObserved","pos":[-7.4779999999999998,0.036999999999999998,-22.079000000000001],"t":22.030000000000001,"parsed":{"floor":null,"num":3,"zoneIdx":6,"zone":"G"},"raw":"G3","hit":22,"conf":1}
+{"origin":[27.334,42.771000000000001],"obs":3,"t":22.030999999999999,"e":"gridUpdated","targetEst":[-28.812999999999999,-55.613999999999997],"uncExp":0.46300000000000002,"residualRMS":0,"numVec":[8.6449999999999996,3.4260000000000002],"stage":"gridGuidance","zoneVec":[-10.081,-12.454000000000001],"lever":5.7450000000000001,"confidence":0,"conf%":31,"span":24.553000000000001,"uncU":0,"uncFit":0.5}
+{"t":22.032,"raw":"G3","reason":"low-conf","e":"candidateRejected"}
+{"t":22.032,"raw":"지하 3층","reason":"low-conf","e":"candidateRejected"}
+{"t":22.033000000000001,"raw":"TAADES","reason":"low-conf","e":"candidateRejected"}
+{"t":22.033000000000001,"raw":"Bfoed","reason":"low-conf","e":"candidateRejected"}
+{"t":22.033999999999999,"raw":"25","reason":"low-conf","e":"candidateRejected"}
+{"t":22.033999999999999,"raw":"G4","e":"raycastFailed","consecutive":1}
+{"e":"codeObserved","pos":null,"t":22.033999999999999,"parsed":{"num":4,"floor":null,"zone":"G","zoneIdx":6},"raw":"G4","hit":6,"conf":1}
+{"stage":"gridGuidance","e":"gridUpdated","t":22.035,"obs":3,"conf%":32,"origin":[27.334,42.771000000000001],"uncExp":0.46300000000000002,"zoneVec":[-10.081,-12.454000000000001],"residualRMS":0,"uncU":0,"numVec":[8.6449999999999996,3.4260000000000002],"confidence":0,"span":24.553000000000001,"targetEst":[-28.812999999999999,-55.613999999999997],"lever":5.7450000000000001,"uncFit":0.5}
+{"t":22.035,"raw":"G4","reason":"low-conf","e":"candidateRejected"}
+{"raw":"G3","reason":"low-conf","t":22.312999999999999,"e":"candidateRejected"}
+{"pos":[-2.242,-0.105,-13.404999999999999],"t":22.379999999999999,"heading":[-0.035000000000000003,-0.999],"e":"devicePose"}
+{"e":"candidateRejected","raw":"TRADERS","reason":"low-conf","t":22.646999999999998}
+{"e":"candidateRejected","raw":"HOLE3AE TCUB","reason":"low-conf","t":22.648}
+{"e":"candidateRejected","raw":"G3","reason":"low-conf","t":22.648}
+{"distanceM":null,"t":22.98,"conf%":32,"e":"guidanceShown","state":"needMore","msg":"지금 G구역 — 목표는 J구역이에요 (약 3개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","arrowDeg":null,"confidence":0}
+{"src":"depth","raw":"G3","t":23.329999999999998,"pos":[-7.4770000000000003,0.049000000000000002,-22.152999999999999],"e":"codeObserved","parsed":{"floor":null,"zone":"G","zoneIdx":6,"num":3},"hit":23,"conf":1}
+{"uncFit":0.5,"numVec":[8.6449999999999996,3.4260000000000002],"span":24.722000000000001,"t":23.331,"uncU":0,"conf%":33,"targetEst":[-29.161999999999999,-56.249000000000002],"e":"gridUpdated","origin":[27.77,43.564],"stage":"gridGuidance","confidence":0,"residualRMS":0,"uncExp":0.50600000000000001,"obs":3,"lever":5.7450000000000001,"zoneVec":[-10.167999999999999,-12.613]}
+{"raw":"지하 3층","e":"candidateRejected","reason":"low-conf","t":23.332000000000001}
+{"raw":"WHOLESALE CLUB","e":"candidateRejected","reason":"low-conf","t":23.332999999999998}
+{"t":23.379999999999999,"e":"devicePose","pos":[-2.7040000000000002,-0.11899999999999999,-14.000999999999999],"heading":[-0.31900000000000001,-0.94799999999999995]}
+{"t":23.997,"arrowDeg":null,"state":"needMore","msg":"지금 G구역 — 목표는 J구역이에요 (약 3개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","conf%":33,"distanceM":null,"e":"guidanceShown","confidence":0}
+{"e":"candidateRejected","raw":"지하 3층","reason":"low-conf","t":23.998000000000001}
+{"e":"candidateRejected","raw":"WHSIESALE DUUB","reason":"low-conf","t":24}
+{"t":24.396999999999998,"heading":[0.17999999999999999,-0.98399999999999999],"pos":[-3.0529999999999999,-0.066000000000000003,-14.458],"e":"devicePose"}
+{"t":24.664000000000001,"raw":"C4","e":"candidateRejected","reason":"low-conf"}
+{"t":24.664999999999999,"consecutive":1,"raw":"G4","e":"raycastFailed"}
+{"conf":1,"t":24.664999999999999,"parsed":{"num":4,"zoneIdx":6,"floor":null,"zone":"G"},"e":"codeObserved","pos":null,"raw":"G4","hit":7}
+{"origin":[27.77,43.564],"confidence":0,"uncU":0,"e":"gridUpdated","numVec":[8.6449999999999996,3.4260000000000002],"t":24.666,"lever":5.7450000000000001,"uncExp":0.57299999999999995,"conf%":35,"uncFit":0.5,"residualRMS":0,"targetEst":[-29.161999999999999,-56.249000000000002],"obs":3,"span":24.722000000000001,"zoneVec":[-10.167999999999999,-12.613],"stage":"gridGuidance"}
+{"t":24.666,"raw":"¢3","e":"candidateRejected","reason":"low-conf"}
+{"t":24.667000000000002,"raw":"지하 3층","e":"candidateRejected","reason":"low-conf"}
+{"t":24.997,"e":"candidateRejected","raw":"¢3","reason":"low-conf"}
+{"t":24.998000000000001,"e":"candidateRejected","raw":"지하 3층","reason":"low-conf"}
+{"t":24.998999999999999,"e":"candidateRejected","raw":"WHCLESALE CLUB","reason":"low-conf"}
+{"e":"guidanceShown","arrowDeg":null,"msg":"지금 G구역 — 목표는 J구역이에요 (약 3개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","confidence":0,"conf%":35,"state":"needMore","t":25.097000000000001,"distanceM":null}
+{"t":25.329999999999998,"e":"candidateRejected","raw":"14","reason":"low-conf"}
+{"t":25.331,"e":"candidateRejected","raw":"지하 3층","reason":"low-conf"}
+{"t":25.332000000000001,"e":"candidateRejected","raw":"MHOLESALE CLLB","reason":"low-conf"}
+{"t":25.396999999999998,"heading":[0.35099999999999998,-0.93600000000000005],"pos":[-3.4380000000000002,-0.070999999999999994,-14.885999999999999],"e":"devicePose"}
+{"t":25.963999999999999,"e":"candidateRejected","raw":"24시간 용급보","reason":"low-conf"}
+{"distanceM":null,"t":26.097000000000001,"e":"guidanceShown","arrowDeg":null,"conf%":35,"confidence":0,"msg":"지금 G구역 — 목표는 J구역이에요 (약 3개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","state":"needMore"}
+{"e":"candidateRejected","t":26.314,"reason":"low-conf","raw":"¢3"}
+{"e":"candidateRejected","t":26.315000000000001,"reason":"low-conf","raw":"치[고든 서울고든"}
+{"e":"devicePose","t":26.398,"heading":[-0.59299999999999997,-0.80500000000000005],"pos":[-3.9260000000000002,-0.13400000000000001,-15.494999999999999]}
+{"raw":"H3","e":"candidateRejected","t":26.646999999999998,"reason":"low-conf"}
+{"raw":"G3","e":"candidateRejected","t":26.648,"reason":"low-conf"}
+{"raw":"H3","t":26.998000000000001,"consecutive":2,"e":"raycastFailed"}
+{"conf":1,"t":26.998000000000001,"parsed":{"floor":null,"num":3,"zone":"H","zoneIdx":7},"e":"codeObserved","pos":null,"hit":2,"raw":"H3"}
+{"e":"gridUpdated","zoneVec":[-10.167999999999999,-12.613],"uncFit":0.5,"uncExp":0.68999999999999995,"uncU":0,"confidence":0,"t":26.998000000000001,"targetEst":[-29.161999999999999,-56.249000000000002],"origin":[27.77,43.564],"span":24.722000000000001,"residualRMS":0,"conf%":36,"lever":5.7450000000000001,"stage":"gridGuidance","obs":3,"numVec":[8.6449999999999996,3.4260000000000002]}
+{"conf":1,"src":"depth","t":26.998999999999999,"parsed":{"floor":null,"num":3,"zone":"G","zoneIdx":6},"e":"codeObserved","pos":[-7.4699999999999998,0.021999999999999999,-22.106999999999999],"hit":24,"raw":"G3"}
+{"e":"gridUpdated","zoneVec":[-10.210000000000001,-12.680999999999999],"uncFit":0.5,"uncExp":0.629,"uncU":0,"confidence":0,"t":26.998999999999999,"targetEst":[-29.329000000000001,-56.520000000000003],"origin":[27.978999999999999,43.902999999999999],"span":24.797999999999998,"residualRMS":0,"conf%":37,"lever":5.7450000000000001,"stage":"gridGuidance","obs":3,"numVec":[8.6449999999999996,3.4260000000000002]}
+{"raw":"28%내","t":27,"reason":"low-conf","e":"candidateRejected"}
+{"msg":"지금 G구역 — 목표는 J구역이에요 (약 3개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","confidence":0,"arrowDeg":null,"t":27.196999999999999,"e":"guidanceShown","distanceM":null,"conf%":37,"state":"needMore"}
+{"e":"candidateRejected","reason":"skeleton-mismatch","t":27.331,"raw":"H"}
+{"e":"candidateRejected","reason":"low-conf","t":27.332000000000001,"raw":"3"}
+{"e":"candidateRejected","reason":"low-conf","t":27.332000000000001,"raw":"G3"}
+{"e":"candidateRejected","reason":"low-conf","t":27.332000000000001,"raw":"지하 3층"}
+{"e":"candidateRejected","reason":"low-conf","t":27.332999999999998,"raw":"이치그드\/서울고든"}
+{"heading":[-0.55200000000000005,-0.83399999999999996],"pos":[-4.3920000000000003,-0.13500000000000001,-16.283999999999999],"t":27.497,"e":"devicePose"}
+{"raw":"G3","reason":"low-conf","e":"candidateRejected","t":27.631}
+{"raw":"지하 3초","reason":"low-conf","e":"candidateRejected","t":27.632000000000001}
+{"t":27.998999999999999,"e":"raycastFailed","consecutive":1,"raw":"H3"}
+{"raw":"H3","e":"codeObserved","t":27.998999999999999,"conf":1,"hit":3,"parsed":{"zone":"H","floor":null,"zoneIdx":7,"num":3},"pos":null}
+{"obs":3,"residualRMS":0,"uncU":0,"uncFit":0.5,"conf%":38,"origin":[27.978999999999999,43.902999999999999],"uncExp":0.67900000000000005,"numVec":[8.6449999999999996,3.4260000000000002],"stage":"gridGuidance","confidence":0,"targetEst":[-29.329000000000001,-56.520000000000003],"span":24.797999999999998,"zoneVec":[-10.210000000000001,-12.680999999999999],"lever":5.7450000000000001,"e":"gridUpdated","t":27.998999999999999}
+{"t":28,"reason":"low-conf","raw":"G3","e":"candidateRejected"}
+{"t":28.001000000000001,"reason":"low-conf","raw":"지하 3층","e":"candidateRejected"}
+{"t":28.001999999999999,"reason":"low-conf","e":"candidateRejected","raw":"다치고든서울고든"}
+{"t":28.003,"reason":"low-conf","e":"candidateRejected","raw":"\""}
+{"t":28.003,"reason":"low-conf","e":"candidateRejected","raw":"0그시"}
+{"t":28.003,"reason":"low-conf","e":"candidateRejected","raw":"• 종미역 3번 출구"}
+{"distanceM":null,"msg":"지금 H구역 — 목표는 J구역이에요 (약 2개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","conf%":38,"arrowDeg":null,"confidence":0,"state":"needMore","t":28.198,"e":"guidanceShown"}
+{"raw":"짜하 3등","e":"candidateRejected","t":28.314,"reason":"low-conf"}
+{"e":"devicePose","pos":[-4.8819999999999997,-0.14299999999999999,-17.015000000000001],"t":28.498000000000001,"heading":[-0.51600000000000001,-0.85699999999999998]}
+{"t":28.631,"consecutive":2,"raw":"H3","e":"raycastFailed"}
+{"conf":1,"t":28.631,"parsed":{"zone":"H","zoneIdx":7,"num":3,"floor":null},"e":"codeObserved","pos":null,"raw":"H3","hit":4}
+{"e":"gridUpdated","origin":[27.978999999999999,43.902999999999999],"uncU":0,"span":24.797999999999998,"targetEst":[-29.329000000000001,-56.520000000000003],"lever":5.7450000000000001,"zoneVec":[-10.210000000000001,-12.680999999999999],"conf%":39,"confidence":0,"uncFit":0.5,"residualRMS":0,"numVec":[8.6449999999999996,3.4260000000000002],"stage":"gridGuidance","uncExp":0.70999999999999996,"t":28.632000000000001,"obs":3}
+{"raw":"G3","e":"candidateRejected","t":28.632000000000001,"reason":"low-conf"}
+{"raw":"지하 3층","e":"candidateRejected","t":28.632999999999999,"reason":"low-conf"}
+{"raw":"H3","t":28.998999999999999,"consecutive":3,"e":"raycastFailed"}
+{"t":28.998999999999999,"e":"codeObserved","parsed":{"num":3,"zone":"H","floor":null,"zoneIdx":7},"pos":null,"hit":5,"raw":"H3","conf":1}
+{"e":"gridUpdated","zoneVec":[-10.210000000000001,-12.680999999999999],"uncFit":0.5,"uncExp":0.72899999999999998,"uncU":0,"confidence":0,"t":29,"targetEst":[-29.329000000000001,-56.520000000000003],"origin":[27.978999999999999,43.902999999999999],"span":24.797999999999998,"residualRMS":0,"conf%":41,"lever":5.7450000000000001,"stage":"gridGuidance","obs":3,"numVec":[8.6449999999999996,3.4260000000000002]}
+{"t":29,"e":"codeObserved","src":"raycast","parsed":{"num":3,"zone":"G","floor":null,"zoneIdx":6},"pos":[-7.4930000000000003,0.028000000000000001,-22.198],"raw":"G3","hit":25,"conf":1}
+{"e":"gridUpdated","zoneVec":[-10.24,-12.739000000000001],"uncFit":0.5,"uncExp":0.69499999999999995,"uncU":0,"confidence":0,"t":29.001000000000001,"targetEst":[-29.448,-56.755000000000003],"origin":[28.126999999999999,44.197000000000003],"span":24.859000000000002,"residualRMS":0,"conf%":42,"lever":5.7450000000000001,"stage":"gridGuidance","obs":3,"numVec":[8.6449999999999996,3.4260000000000002]}
+{"t":29.001000000000001,"reason":"low-conf","e":"candidateRejected","raw":"지화 3층"}
+{"t":29.001999999999999,"reason":"low-conf","e":"candidateRejected","raw":"P치금드서울고든"}
+{"confidence":0,"conf%":42,"arrowDeg":null,"state":"needMore","t":29.297000000000001,"distanceM":null,"msg":"지금 G구역 — 목표는 J구역이에요 (약 3개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","e":"guidanceShown"}
+{"t":29.314,"e":"candidateRejected","raw":"G3","reason":"low-conf"}
+{"t":29.597000000000001,"pos":[-5.46,-0.155,-17.817],"heading":[-0.38600000000000001,-0.92300000000000004],"e":"devicePose"}
+{"raw":"HB","reason":"low-conf","t":29.681000000000001,"e":"candidateRejected"}
+{"pos":[-7.5140000000000002,0.019,-22.227],"conf":1,"e":"codeObserved","t":29.683,"hit":26,"src":"raycast","raw":"G3","parsed":{"zoneIdx":6,"floor":null,"zone":"G","num":3}}
+{"uncFit":0.5,"numVec":[8.6449999999999996,3.4260000000000002],"span":24.905000000000001,"t":29.683,"uncU":0,"conf%":42,"targetEst":[-29.541,-56.930999999999997],"e":"gridUpdated","origin":[28.244,44.417000000000002],"stage":"gridGuidance","confidence":0,"residualRMS":0,"uncExp":0.71799999999999997,"obs":3,"lever":5.7450000000000001,"zoneVec":[-10.263,-12.782999999999999]}
+{"reason":"low-conf","raw":"6일 24시간 응급실","e":"candidateRejected","t":29.684000000000001}
+{"reason":"low-conf","raw":"\/고든 서울고드","e":"candidateRejected","t":29.684000000000001}
+{"raw":"H3","e":"candidateRejected","reason":"low-conf","t":29.998999999999999}
+{"e":"candidateRejected","raw":"G3","t":29.998999999999999,"reason":"low-conf"}
+{"e":"candidateRejected","raw":"지하 3층","reason":"low-conf","t":30}
+{"e":"candidateRejected","raw":"5일24서 울고트","t":30.001000000000001,"reason":"low-conf"}
+{"arrowDeg":null,"e":"guidanceShown","t":30.297999999999998,"state":"needMore","distanceM":null,"conf%":42,"confidence":0,"msg":"지금 G구역 — 목표는 J구역이에요 (약 3개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요"}
+{"raw":"G3","t":30.331,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"다치고든 서서울고든","t":30.332999999999998,"e":"candidateRejected","reason":"low-conf"}
+{"t":30.597999999999999,"pos":[-6.0359999999999996,-0.13200000000000001,-18.481000000000002],"e":"devicePose","heading":[-0.47699999999999998,-0.879]}
+{"raw":"H3","consecutive":1,"e":"raycastFailed","t":30.648}
+{"parsed":{"zoneIdx":7,"floor":null,"zone":"H","num":3},"e":"codeObserved","pos":null,"conf":1,"hit":6,"raw":"H3","t":30.649000000000001}
+{"uncFit":0.5,"numVec":[8.6449999999999996,3.4260000000000002],"span":24.905000000000001,"t":30.649000000000001,"uncU":0,"conf%":42,"targetEst":[-29.541,-56.930999999999997],"e":"gridUpdated","origin":[28.244,44.417000000000002],"stage":"gridGuidance","confidence":0,"residualRMS":0,"uncExp":0.76600000000000001,"obs":3,"lever":5.7450000000000001,"zoneVec":[-10.263,-12.782999999999999]}
+{"raw":"¢3","reason":"low-conf","e":"candidateRejected","t":30.649999999999999}
+{"raw":"2의 24시간 응급실","reason":"low-conf","e":"candidateRejected","t":30.649999999999999}
+{"reason":"low-conf","t":30.998999999999999,"raw":"H3","e":"candidateRejected"}
+{"reason":"low-conf","t":30.998999999999999,"raw":"G3","e":"candidateRejected"}
+{"reason":"low-conf","t":31,"raw":"지하 3층","e":"candidateRejected"}
+{"reason":"low-conf","t":31,"raw":"\"이 주의","e":"candidateRejected"}
+{"reason":"low-conf","t":31,"raw":"0AUTI0N","e":"candidateRejected"}
+{"reason":"low-conf","t":31.001000000000001,"raw":"다치고든 서울고든","e":"candidateRejected"}
+{"state":"needMore","t":31.297999999999998,"msg":"지금 H구역 — 목표는 J구역이에요 (약 2개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","distanceM":null,"confidence":0,"arrowDeg":null,"conf%":42,"e":"guidanceShown"}
+{"reason":"low-conf","raw":"H3","e":"candidateRejected","t":31.331}
+{"src":"raycast","conf":1,"t":31.332000000000001,"raw":"G3","pos":[-7.569,0.029999999999999999,-22.285],"hit":27,"parsed":{"floor":null,"zone":"G","zoneIdx":6,"num":3},"e":"codeObserved"}
+{"e":"gridUpdated","zoneVec":[-10.287000000000001,-12.823],"uncFit":0.5,"uncExp":0.77300000000000002,"uncU":0,"confidence":0,"t":31.332999999999998,"targetEst":[-29.638999999999999,-57.090000000000003],"origin":[28.366,44.616],"span":24.949000000000002,"residualRMS":0,"conf%":42,"lever":5.7450000000000001,"stage":"gridGuidance","obs":3,"numVec":[8.6449999999999996,3.4260000000000002]}
+{"reason":"low-conf","raw":"지하 3층","e":"candidateRejected","t":31.332999999999998}
+{"reason":"low-conf","raw":"SAUTISN","e":"candidateRejected","t":31.332999999999998}
+{"reason":"low-conf","raw":"다치고든 서울고든","e":"candidateRejected","t":31.334}
+{"heading":[-0.42699999999999999,-0.90400000000000003],"t":31.597999999999999,"pos":[-6.5469999999999997,-0.13200000000000001,-19.163],"e":"devicePose"}
+{"reason":"low-conf","t":31.664999999999999,"e":"candidateRejected","raw":"H3"}
+{"src":"raycast","raw":"G3","e":"codeObserved","t":31.666,"conf":1,"hit":28,"pos":[-7.556,0.036999999999999998,-22.282],"parsed":{"zone":"G","num":3,"floor":null,"zoneIdx":6}}
+{"confidence":0,"origin":[28.449999999999999,44.762999999999998],"lever":5.7450000000000001,"residualRMS":0,"span":24.981000000000002,"uncU":0,"t":31.666,"obs":3,"conf%":42,"targetEst":[-29.706,-57.207999999999998],"zoneVec":[-10.304,-12.853],"uncExp":0.78400000000000003,"numVec":[8.6449999999999996,3.4260000000000002],"stage":"gridGuidance","uncFit":0.5,"e":"gridUpdated"}
+{"reason":"low-conf","t":31.667000000000002,"e":"candidateRejected","raw":"다치고든 서울고든"}
+{"reason":"low-conf","t":31.667000000000002,"e":"candidateRejected","raw":"와상"}
+{"reason":"low-conf","t":31.667999999999999,"e":"candidateRejected","raw":"응급실"}
+{"raw":"HR","t":31.998000000000001,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"G3","t":31.998999999999999,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"뽀랜주의","t":32,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"입 ?4시간 응급실","t":32,"e":"candidateRejected","reason":"low-conf"}
+{"arrowDeg":null,"conf%":42,"distanceM":null,"confidence":0,"state":"needMore","t":32.298000000000002,"msg":"지금 G구역 — 목표는 J구역이에요 (약 3개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","e":"guidanceShown"}
+{"raw":"G3","reason":"low-conf","t":32.298000000000002,"e":"candidateRejected"}
+{"t":32.597999999999999,"e":"devicePose","heading":[0.52900000000000003,-0.84899999999999998],"pos":[-6.7599999999999998,-0.044999999999999998,-19.785]}
+{"conf":1,"t":33.015999999999998,"raw":"G4","hit":8,"src":"depth","e":"codeObserved","parsed":{"floor":null,"zone":"G","zoneIdx":6,"num":4},"pos":[-4.2990000000000004,0.042000000000000003,-25.539999999999999]}
+{"stage":"gridGuidance","conf%":46,"uncExp":0.60599999999999998,"zoneVec":[-10.515000000000001,-13.083],"residualRMS":0.156,"targetEst":[-35.738999999999997,-64.673000000000002],"numVec":[3.351,-3.2349999999999999],"origin":[45.494,66.009],"lever":3.5710000000000002,"uncU":0,"uncFit":0.55700000000000005,"confidence":1,"t":33.017000000000003,"span":17.821000000000002,"e":"gridUpdated","obs":4}
+{"raw":"G4","consecutive":1,"e":"raycastFailed","t":33.018000000000001}
+{"conf":1,"t":33.018000000000001,"raw":"G4","hit":9,"e":"codeObserved","parsed":{"zoneIdx":6,"num":4,"zone":"G","floor":null},"pos":null}
+{"stage":"gridGuidance","conf%":48,"uncExp":0.60599999999999998,"zoneVec":[-10.515000000000001,-13.083],"residualRMS":0.156,"targetEst":[-35.738999999999997,-64.673000000000002],"numVec":[3.351,-3.2349999999999999],"origin":[45.494,66.009],"lever":3.5710000000000002,"uncU":0,"uncFit":0.55700000000000005,"confidence":1,"t":33.018000000000001,"span":17.821000000000002,"e":"gridUpdated","obs":4}
+{"src":"depth","parsed":{"floor":null,"zoneIdx":6,"zone":"G","num":4},"e":"codeObserved","pos":[-4.29,0.036999999999999998,-25.535],"conf":1,"raw":"G4","hit":10,"t":33.314999999999998}
+{"obs":4,"residualRMS":0.155,"uncU":0,"uncFit":0.55300000000000005,"conf%":50,"origin":[45.475999999999999,65.998999999999995],"uncExp":0.61699999999999999,"numVec":[3.3530000000000002,-3.2330000000000001],"stage":"gridGuidance","confidence":1,"targetEst":[-35.728999999999999,-64.668000000000006],"span":17.817,"zoneVec":[-10.513,-13.081],"lever":3.5710000000000002,"e":"gridUpdated","t":33.316000000000003}
+{"e":"guidanceShown","state":"needMore","distanceM":null,"confidence":1,"conf%":50,"arrowDeg":null,"t":33.317,"msg":"지금 G구역 — 목표는 J구역이에요 (약 3개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요"}
+{"reason":"low-conf","raw":"G4","e":"candidateRejected","t":33.317}
+{"parsed":{"floor":null,"zone":"G","zoneIdx":6,"num":4},"e":"codeObserved","pos":[-4.2910000000000004,0.037999999999999999,-25.468],"t":33.682000000000002,"conf":1,"raw":"G4","hit":11,"src":"depth"}
+{"e":"gridUpdated","zoneVec":[-10.513,-13.07],"uncFit":0.53700000000000003,"uncExp":0.63100000000000001,"uncU":0,"confidence":1,"t":33.683,"targetEst":[-35.726999999999997,-64.614999999999995],"origin":[45.470999999999997,65.899000000000001],"span":17.795000000000002,"residualRMS":0.14999999999999999,"conf%":52,"lever":3.5710000000000002,"stage":"gridGuidance","obs":4,"numVec":[3.3540000000000001,-3.222]}
+{"reason":"low-conf","e":"candidateRejected","raw":"(!","t":33.683999999999997}
+{"consecutive":1,"e":"raycastFailed","raw":"G4","t":33.685000000000002}
+{"parsed":{"floor":null,"zone":"G","zoneIdx":6,"num":4},"e":"codeObserved","pos":null,"t":33.685000000000002,"conf":1,"raw":"G4","hit":12}
+{"e":"gridUpdated","zoneVec":[-10.513,-13.07],"uncFit":0.53700000000000003,"uncExp":0.63100000000000001,"uncU":0,"confidence":1,"t":33.686,"targetEst":[-35.726999999999997,-64.614999999999995],"origin":[45.470999999999997,65.899000000000001],"span":17.795000000000002,"residualRMS":0.14999999999999999,"conf%":54,"lever":3.5710000000000002,"stage":"gridGuidance","obs":4,"numVec":[3.3540000000000001,-3.222]}
+{"e":"devicePose","pos":[-7.165,-0.074999999999999997,-20.332000000000001],"heading":[0.51000000000000001,-0.85999999999999999],"t":33.688000000000002}
+{"t":33.932000000000002,"raw":"G4","src":"depth","hit":13,"parsed":{"zone":"G","num":4,"floor":null,"zoneIdx":6},"pos":[-4.2999999999999998,0.037999999999999999,-25.489000000000001],"conf":1,"e":"codeObserved"}
+{"lever":3.5710000000000002,"uncExp":0.64000000000000001,"e":"gridUpdated","conf%":56,"span":17.789999999999999,"uncU":0,"uncFit":0.53400000000000003,"zoneVec":[-10.513,-13.067],"targetEst":[-35.729999999999997,-64.600999999999999],"numVec":[3.3530000000000002,-3.2189999999999999],"t":33.933,"obs":4,"stage":"gridGuidance","confidence":1,"residualRMS":0.14999999999999999,"origin":[45.478000000000002,65.872]}
+{"raw":"64","reason":"low-conf","t":33.933,"e":"candidateRejected"}
+{"pos":[-4.3010000000000002,0.039,-25.494],"e":"codeObserved","raw":"G4","conf":1,"hit":14,"parsed":{"zone":"G","num":4,"floor":null,"zoneIdx":6},"t":34.316000000000003,"src":"depth"}
+{"conf%":58,"t":34.316000000000003,"uncFit":0.53300000000000003,"targetEst":[-35.732999999999997,-64.593999999999994],"uncU":0,"span":17.788,"lever":3.5710000000000002,"obs":4,"e":"gridUpdated","uncExp":0.65400000000000003,"confidence":1,"zoneVec":[-10.513999999999999,-13.065],"numVec":[3.3519999999999999,-3.2170000000000001],"stage":"gridGuidance","origin":[45.484000000000002,65.859999999999999],"residualRMS":0.14899999999999999}
+{"confidence":1,"state":"needMore","msg":"지금 G구역 — 목표는 J구역이에요 (약 3개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","distanceM":null,"conf%":58,"t":34.317,"arrowDeg":null,"e":"guidanceShown"}
+{"raw":"G4","e":"raycastFailed","t":34.317,"consecutive":1}
+{"pos":null,"raw":"G4","conf":1,"parsed":{"zoneIdx":6,"num":4,"floor":null,"zone":"G"},"t":34.317,"hit":15,"e":"codeObserved"}
+{"conf%":59,"t":34.317999999999998,"uncFit":0.53300000000000003,"targetEst":[-35.732999999999997,-64.593999999999994],"uncU":0,"span":17.788,"lever":3.5710000000000002,"obs":4,"e":"gridUpdated","uncExp":0.65400000000000003,"confidence":1,"zoneVec":[-10.513999999999999,-13.065],"numVec":[3.3519999999999999,-3.2170000000000001],"stage":"gridGuidance","origin":[45.484000000000002,65.859999999999999],"residualRMS":0.14899999999999999}
+{"raw":"G4","t":34.317999999999998,"consecutive":2,"e":"raycastFailed"}
+{"pos":null,"raw":"G4","conf":1,"hit":16,"t":34.317999999999998,"parsed":{"zone":"G","num":4,"floor":null,"zoneIdx":6},"e":"codeObserved"}
+{"conf%":61,"t":34.319000000000003,"uncFit":0.53300000000000003,"targetEst":[-35.732999999999997,-64.593999999999994],"uncU":0,"span":17.788,"lever":3.5710000000000002,"obs":4,"e":"gridUpdated","uncExp":0.65500000000000003,"confidence":1,"zoneVec":[-10.513999999999999,-13.065],"numVec":[3.3519999999999999,-3.2170000000000001],"stage":"gridGuidance","origin":[45.484000000000002,65.859999999999999],"residualRMS":0.14899999999999999}
+{"e":"candidateRejected","raw":"3","t":34.600000000000001,"reason":"skeleton-mismatch"}
+{"e":"candidateRejected","raw":"3층","t":34.600999999999999,"reason":"low-conf"}
+{"e":"candidateRejected","raw":"G4","t":34.600999999999999,"reason":"low-conf"}
+{"e":"devicePose","pos":[-7.6079999999999997,-0.079000000000000001,-20.788],"heading":[0.35799999999999998,-0.93400000000000005],"t":34.698}
+{"e":"candidateRejected","raw":"C3","t":34.965000000000003,"reason":"low-conf"}
+{"e":"candidateRejected","raw":"지하3등","t":34.966000000000001,"reason":"low-conf"}
+{"reason":"low-conf","t":35.314999999999998,"raw":"C3","e":"candidateRejected"}
+{"reason":"low-conf","t":35.316000000000003,"raw":"지해 3통","e":"candidateRejected"}
+{"arrowDeg":null,"msg":"지금 G구역 — 목표는 J구역이에요 (약 3개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","conf%":61,"confidence":1,"t":35.381999999999998,"e":"guidanceShown","distanceM":null,"state":"needMore"}
+{"pos":[-8.2349999999999994,-0.21199999999999999,-21.201000000000001],"heading":[-0.38300000000000001,-0.92400000000000004],"t":35.781999999999996,"e":"devicePose"}
+{"t":36.015999999999998,"raw":"Sos","reason":"low-conf","e":"candidateRejected"}
+{"parsed":{"zone":"H","num":3,"floor":null,"zoneIdx":7},"hit":7,"conf":1,"t":36.017000000000003,"raw":"H3","src":"depth","e":"codeObserved","pos":[-12.832000000000001,0.040000000000000001,-28.765999999999998]}
+{"confidence":1,"origin":[64.063000000000002,91.762],"lever":2.3239999999999998,"residualRMS":0.218,"span":33.07,"uncU":0,"t":36.017000000000003,"obs":5,"conf%":52,"targetEst":[-35.006999999999998,-64.596000000000004],"zoneVec":[-10.305999999999999,-13.065],"uncExp":0.78500000000000003,"numVec":[-1.5780000000000001,-9.6920000000000002],"stage":"gridGuidance","uncFit":0.50700000000000001,"e":"gridUpdated"}
+{"t":36.017000000000003,"consecutive":1,"raw":"H4","e":"raycastFailed"}
+{"hit":1,"conf":1,"parsed":{"num":4,"zone":"H","floor":null,"zoneIdx":7},"t":36.017000000000003,"raw":"H4","e":"codeObserved","pos":null}
+{"confidence":1,"origin":[64.063000000000002,91.762],"lever":2.3239999999999998,"residualRMS":0.218,"span":33.07,"uncU":0,"t":36.018000000000001,"obs":5,"conf%":54,"targetEst":[-35.006999999999998,-64.596000000000004],"zoneVec":[-10.305999999999999,-13.065],"uncExp":0.78500000000000003,"numVec":[-1.5780000000000001,-9.6920000000000002],"stage":"gridGuidance","uncFit":0.50700000000000001,"e":"gridUpdated"}
+{"t":36.018000000000001,"raw":"5일 24시간 응급실","e":"candidateRejected","reason":"low-conf"}
+{"t":36.018999999999998,"raw":"\/고든\/울고든","e":"candidateRejected","reason":"low-conf"}
+{"t":36.020000000000003,"raw":"9 풍미역 3번 출구","e":"candidateRejected","reason":"low-conf"}
+{"t":36.020000000000003,"raw":"☆ 1070-0124","e":"candidateRejected","reason":"low-conf"}
+{"t":36.021000000000001,"raw":"서울고픈영원","e":"candidateRejected","reason":"low-conf"}
+{"t":36.021000000000001,"raw":"건구마집","e":"candidateRejected","reason":"low-conf"}
+{"t":36.021000000000001,"raw":"지하","e":"candidateRejected","reason":"low-conf"}
+{"raw":"H3","e":"candidateRejected","t":36.281999999999996,"reason":"low-conf"}
+{"t":36.381999999999998,"state":"needMore","arrowDeg":null,"msg":"지금 H구역 — 목표는 J구역이에요 (약 2개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","conf%":54,"distanceM":null,"e":"guidanceShown","confidence":1}
+{"t":36.781999999999996,"heading":[-0.95499999999999996,-0.29699999999999999],"pos":[-8.4640000000000004,-0.38700000000000001,-21.164999999999999],"e":"devicePose"}
+{"distanceM":null,"t":37.381999999999998,"conf%":54,"e":"guidanceShown","state":"needMore","msg":"지금 H구역 — 목표는 J구역이에요 (약 2개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","arrowDeg":null,"confidence":1}
+{"pos":[-8.5739999999999998,-0.40300000000000002,-21.108000000000001],"heading":[-0.95899999999999996,0.28399999999999997],"e":"devicePose","t":37.881999999999998}
+{"arrowDeg":null,"confidence":1,"e":"guidanceShown","state":"needMore","t":38.383000000000003,"conf%":54,"distanceM":null,"msg":"지금 H구역 — 목표는 J구역이에요 (약 2개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요"}
+{"t":38.982999999999997,"pos":[-8.7390000000000008,-0.432,-21.538],"heading":[-0.998,-0.063],"e":"devicePose"}
+{"raw":"1938 9432","e":"candidateRejected","reason":"low-conf","t":39.348999999999997}
+{"raw":"ATHL.CLL","e":"candidateRejected","reason":"low-conf","t":39.350999999999999}
+{"arrowDeg":null,"e":"guidanceShown","t":39.481999999999999,"state":"needMore","distanceM":null,"conf%":54,"confidence":1,"msg":"지금 H구역 — 목표는 J구역이에요 (약 2개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요"}
+{"t":39.982999999999997,"reason":"low-conf","e":"candidateRejected","raw":"H3"}
+{"t":39.984000000000002,"reason":"low-conf","e":"candidateRejected","raw":"H3"}
+{"heading":[-0.99099999999999999,0.13700000000000001],"pos":[-8.9800000000000004,-0.38400000000000001,-21.850000000000001],"e":"devicePose","t":39.987000000000002}
+{"arrowDeg":null,"state":"needMore","conf%":54,"e":"guidanceShown","t":40.482999999999997,"msg":"지금 H구역 — 목표는 J구역이에요 (약 2개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","confidence":1,"distanceM":null}
+{"reason":"low-conf","e":"candidateRejected","t":40.683,"raw":"¼3"}
+{"raw":"6","e":"candidateRejected","t":40.966999999999999,"reason":"skeleton-mismatch"}
+{"raw":"BLCLUB","e":"candidateRejected","t":40.968000000000004,"reason":"low-conf"}
+{"heading":[-1,0.012999999999999999],"e":"devicePose","pos":[-9.3789999999999996,-0.40300000000000002,-22.343],"t":41.082000000000001}
+{"e":"candidateRejected","reason":"low-conf","t":41.299999999999997,"raw":"WEST"}
+{"e":"candidateRejected","reason":"low-conf","t":41.301000000000002,"raw":"NCLUB"}
+{"confidence":1,"state":"needMore","distanceM":null,"msg":"지금 H구역 — 목표는 J구역이에요 (약 2개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","conf%":54,"t":41.582999999999998,"arrowDeg":null,"e":"guidanceShown"}
+{"t":42.082999999999998,"heading":[-0.29099999999999998,-0.95699999999999996],"pos":[-9.6609999999999996,-0.192,-22.963999999999999],"e":"devicePose"}
+{"reason":"low-conf","raw":"H3","t":42.316000000000003,"e":"candidateRejected"}
+{"reason":"low-conf","raw":"H3","t":42.317,"e":"candidateRejected"}
+{"raw":"H4","e":"raycastFailed","t":42.317999999999998,"consecutive":2}
+{"t":42.317999999999998,"hit":2,"conf":1,"pos":null,"e":"codeObserved","raw":"H4","parsed":{"floor":null,"num":4,"zone":"H","zoneIdx":7}}
+{"conf%":55,"zoneVec":[-10.305999999999999,-13.065],"origin":[64.063000000000002,91.762],"obs":5,"uncExp":1.1000000000000001,"t":42.317999999999998,"e":"gridUpdated","span":33.07,"numVec":[-1.5780000000000001,-9.6920000000000002],"uncU":0,"targetEst":[-35.006999999999998,-64.596000000000004],"residualRMS":0.218,"lever":2.3239999999999998,"confidence":1,"stage":"gridGuidance","uncFit":0.50700000000000001}
+{"e":"candidateRejected","t":42.319000000000003,"raw":"P8l0-040","reason":"low-conf"}
+{"e":"candidateRejected","t":42.319000000000003,"raw":"a ne hine","reason":"low-conf"}
+{"e":"candidateRejected","t":42.319000000000003,"raw":"치고든 \/서울고든","reason":"low-conf"}
+{"e":"candidateRejected","t":42.32,"raw":"05일 24시간 응급실","reason":"low-conf"}
+{"distanceM":null,"msg":"지금 H구역 — 목표는 J구역이에요 (약 2개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","e":"guidanceShown","conf%":55,"confidence":1,"t":42.582999999999998,"arrowDeg":null,"state":"needMore"}
+{"e":"candidateRejected","reason":"low-conf","raw":"HS","t":42.600000000000001}
+{"e":"codeObserved","hit":8,"src":"depth","raw":"H3","pos":[-12.816000000000001,0.0089999999999999993,-28.835999999999999],"parsed":{"floor":null,"zone":"H","zoneIdx":7,"num":3},"conf":1,"t":42.950000000000003}
+{"conf%":58,"t":42.951000000000001,"uncFit":0.50600000000000001,"targetEst":[-34.994999999999997,-64.644000000000005],"uncU":0,"span":33.091999999999999,"lever":2.3239999999999998,"obs":5,"e":"gridUpdated","uncExp":1.0620000000000001,"confidence":1,"zoneVec":[-10.303000000000001,-13.079000000000001],"numVec":[-1.579,-9.6880000000000006],"stage":"gridGuidance","origin":[64.049999999999997,91.819999999999993],"residualRMS":0.218}
+{"raw":"H4","e":"candidateRejected","t":42.951000000000001,"reason":"low-conf"}
+{"raw":"H4","e":"candidateRejected","t":42.951999999999998,"reason":"low-conf"}
+{"e":"devicePose","pos":[-10.085000000000001,-0.104,-23.463000000000001],"heading":[-0.33700000000000002,-0.94199999999999995],"t":43.082999999999998}
+{"raw":"H3","e":"raycastFailed","consecutive":1,"t":43.299999999999997}
+{"e":"codeObserved","hit":9,"t":43.299999999999997,"raw":"H3","pos":null,"parsed":{"floor":null,"num":3,"zoneIdx":7,"zone":"H"},"conf":1}
+{"conf%":60,"zoneVec":[-10.303000000000001,-13.079000000000001],"origin":[64.049999999999997,91.819999999999993],"obs":5,"uncExp":1.079,"t":43.301000000000002,"e":"gridUpdated","span":33.091999999999999,"numVec":[-1.579,-9.6880000000000006],"uncU":0,"targetEst":[-34.994999999999997,-64.644000000000005],"residualRMS":0.218,"lever":2.3239999999999998,"confidence":1,"stage":"gridGuidance","uncFit":0.50600000000000001}
+{"e":"codeObserved","hit":10,"src":"depth","raw":"H3","pos":[-12.814,0.029999999999999999,-28.838000000000001],"parsed":{"floor":null,"num":3,"zoneIdx":7,"zone":"H"},"conf":1,"t":43.302}
+{"conf%":62,"zoneVec":[-10.302,-13.084],"origin":[64.043999999999997,91.840999999999994],"obs":5,"uncExp":1.0760000000000001,"t":43.302,"e":"gridUpdated","span":33.100000000000001,"numVec":[-1.5800000000000001,-9.6859999999999999],"uncU":0,"targetEst":[-34.991,-64.661000000000001],"residualRMS":0.218,"lever":2.3239999999999998,"confidence":1,"stage":"gridGuidance","uncFit":0.50600000000000001}
+{"reason":"low-conf","t":43.302999999999997,"e":"candidateRejected","raw":"H4"}
+{"consecutive":1,"e":"raycastFailed","t":43.302999999999997,"raw":"H4"}
+{"e":"codeObserved","hit":3,"t":43.302999999999997,"raw":"H4","pos":null,"parsed":{"num":4,"floor":null,"zone":"H","zoneIdx":7},"conf":1}
+{"conf%":64,"zoneVec":[-10.302,-13.084],"origin":[64.043999999999997,91.840999999999994],"obs":5,"uncExp":1.0760000000000001,"t":43.304000000000002,"e":"gridUpdated","span":33.100000000000001,"numVec":[-1.5800000000000001,-9.6859999999999999],"uncU":0,"targetEst":[-34.991,-64.661000000000001],"residualRMS":0.218,"lever":2.3239999999999998,"confidence":1,"stage":"gridGuidance","uncFit":0.50600000000000001}
+{"raw":",그심","reason":"low-conf","e":"candidateRejected","t":43.304000000000002}
+{"arrowDeg":null,"t":43.582999999999998,"distanceM":null,"conf%":64,"msg":"지금 H구역 — 목표는 J구역이에요 (약 2개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","state":"needMore","confidence":1,"e":"guidanceShown"}
+{"consecutive":2,"t":43.633000000000003,"e":"raycastFailed","raw":"H3"}
+{"t":43.634,"e":"codeObserved","parsed":{"num":3,"floor":null,"zone":"H","zoneIdx":7},"pos":null,"hit":11,"raw":"H3","conf":1}
+{"conf%":66,"zoneVec":[-10.302,-13.084],"origin":[64.043999999999997,91.840999999999994],"obs":5,"uncExp":1.093,"t":43.634,"e":"gridUpdated","span":33.100000000000001,"numVec":[-1.5800000000000001,-9.6859999999999999],"uncU":0,"targetEst":[-34.991,-64.661000000000001],"residualRMS":0.218,"lever":2.3239999999999998,"confidence":1,"stage":"gridGuidance","uncFit":0.50600000000000001}
+{"e":"candidateRejected","t":43.634999999999998,"reason":"low-conf","raw":"$0$"}
+{"t":43.634999999999998,"e":"codeObserved","src":"depth","parsed":{"num":3,"floor":null,"zone":"H","zoneIdx":7},"pos":[-12.824999999999999,0.040000000000000001,-28.834],"raw":"H3","hit":12,"conf":1}
+{"conf%":69,"zoneVec":[-10.302,-13.086],"origin":[64.046000000000006,91.849000000000004],"obs":5,"uncExp":1.089,"t":43.636000000000003,"e":"gridUpdated","span":33.104999999999997,"numVec":[-1.579,-9.6850000000000005],"uncU":0,"targetEst":[-34.991999999999997,-64.668999999999997],"residualRMS":0.218,"lever":2.3239999999999998,"confidence":1,"stage":"gridGuidance","uncFit":0.50600000000000001}
+{"e":"candidateRejected","t":43.636000000000003,"reason":"low-conf","raw":"W"}
+{"e":"raycastFailed","t":43.636000000000003,"consecutive":1,"raw":"H4"}
+{"t":43.636000000000003,"e":"codeObserved","hit":4,"parsed":{"floor":null,"zoneIdx":7,"num":4,"zone":"H"},"pos":null,"raw":"H4","conf":1}
+{"conf%":69,"zoneVec":[-10.302,-13.086],"origin":[64.046000000000006,91.849000000000004],"obs":5,"uncExp":1.089,"t":43.637,"e":"gridUpdated","span":33.104999999999997,"numVec":[-1.579,-9.6850000000000005],"uncU":0,"targetEst":[-34.991999999999997,-64.668999999999997],"residualRMS":0.218,"lever":2.3239999999999998,"confidence":1,"stage":"gridGuidance","uncFit":0.50600000000000001}
+{"t":43.637,"e":"candidateRejected","raw":"AR의 21시가 요금식","reason":"low-conf"}
+{"t":43.950000000000003,"raw":"H3","e":"candidateRejected","reason":"low-conf"}
+{"t":43.950000000000003,"raw":"Sos","e":"candidateRejected","reason":"low-conf"}
+{"conf":1,"raw":"H3","t":43.951000000000001,"pos":[-12.801,0.029000000000000001,-28.82],"e":"codeObserved","parsed":{"zoneIdx":7,"zone":"H","floor":null,"num":3},"hit":13,"src":"depth"}
+{"conf%":69,"zoneVec":[-10.301,-13.086],"origin":[64.039000000000001,91.849999999999994],"obs":5,"uncExp":1.1020000000000001,"t":43.951999999999998,"e":"gridUpdated","span":33.101999999999997,"numVec":[-1.5800000000000001,-9.6850000000000005],"uncU":0,"targetEst":[-34.987000000000002,-64.668999999999997],"residualRMS":0.218,"lever":2.3239999999999998,"confidence":1,"stage":"gridGuidance","uncFit":0.50600000000000001}
+{"t":44.183999999999997,"heading":[-0.35999999999999999,-0.93300000000000005],"e":"devicePose","pos":[-10.635999999999999,-0.085000000000000006,-24.106999999999999]}
+{"consecutive":1,"e":"raycastFailed","raw":"H3","t":44.283999999999999}
+{"raw":"H3","pos":null,"t":44.283999999999999,"conf":1,"hit":14,"parsed":{"floor":null,"zone":"H","num":3,"zoneIdx":7},"e":"codeObserved"}
+{"uncFit":0.50600000000000001,"stage":"gridGuidance","residualRMS":0.218,"zoneVec":[-10.301,-13.086],"targetEst":[-34.987000000000002,-64.668999999999997],"span":33.101999999999997,"numVec":[-1.5800000000000001,-9.6850000000000005],"t":44.284999999999997,"conf%":69,"e":"gridUpdated","obs":5,"origin":[64.039000000000001,91.849999999999994],"confidence":1,"lever":2.3239999999999998,"uncExp":1.119,"uncU":0}
+{"reason":"low-conf","raw":"SOS","t":44.286000000000001,"e":"candidateRejected"}
+{"raw":"H3","pos":[-12.797000000000001,-0.0089999999999999993,-28.831],"t":44.286999999999999,"conf":1,"hit":15,"parsed":{"floor":null,"zone":"H","num":3,"zoneIdx":7},"src":"depth","e":"codeObserved"}
+{"uncFit":0.50600000000000001,"stage":"gridGuidance","residualRMS":0.218,"zoneVec":[-10.298999999999999,-13.087],"targetEst":[-34.981999999999999,-64.671999999999997],"span":33.101999999999997,"numVec":[-1.5800000000000001,-9.6850000000000005],"t":44.287999999999997,"conf%":69,"e":"gridUpdated","obs":5,"origin":[64.034000000000006,91.852999999999994],"confidence":1,"lever":2.3239999999999998,"uncExp":1.115,"uncU":0}
+{"raw":"H4","t":44.289000000000001,"e":"raycastFailed","consecutive":1}
+{"raw":"H4","pos":null,"t":44.289000000000001,"conf":1,"hit":5,"parsed":{"num":4,"floor":null,"zoneIdx":7,"zone":"H"},"e":"codeObserved"}
+{"uncFit":0.50600000000000001,"stage":"gridGuidance","residualRMS":0.218,"zoneVec":[-10.298999999999999,-13.087],"targetEst":[-34.981999999999999,-64.671999999999997],"span":33.101999999999997,"numVec":[-1.5800000000000001,-9.6850000000000005],"t":44.289999999999999,"conf%":69,"e":"gridUpdated","obs":5,"origin":[64.034000000000006,91.852999999999994],"confidence":1,"lever":2.3239999999999998,"uncExp":1.1160000000000001,"uncU":0}
+{"confidence":1,"distanceM":null,"arrowDeg":null,"conf%":69,"msg":"지금 H구역 — 목표는 J구역이에요 (약 2개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","state":"needMore","t":44.582999999999998,"e":"guidanceShown"}
+{"t":44.616999999999997,"raw":"H3","consecutive":2,"e":"raycastFailed"}
+{"e":"codeObserved","hit":16,"raw":"H3","pos":null,"t":44.616999999999997,"conf":1,"parsed":{"zoneIdx":7,"floor":null,"zone":"H","num":3}}
+{"conf%":69,"zoneVec":[-10.298999999999999,-13.087],"origin":[64.034000000000006,91.852999999999994],"obs":5,"uncExp":1.1319999999999999,"t":44.618000000000002,"e":"gridUpdated","span":33.101999999999997,"numVec":[-1.5800000000000001,-9.6850000000000005],"uncU":0,"targetEst":[-34.981999999999999,-64.671999999999997],"residualRMS":0.218,"lever":2.3239999999999998,"confidence":1,"stage":"gridGuidance","uncFit":0.50600000000000001}
+{"reason":"low-conf","e":"candidateRejected","t":44.619,"raw":"SOS"}
+{"reason":"low-conf","e":"candidateRejected","t":44.619,"raw":"H3"}
+{"reason":"low-conf","e":"candidateRejected","t":44.619999999999997,"raw":"H4"}
+{"e":"raycastFailed","consecutive":3,"t":44.619999999999997,"raw":"H4"}
+{"e":"codeObserved","raw":"H4","t":44.619999999999997,"hit":6,"pos":null,"conf":1,"parsed":{"zoneIdx":7,"zone":"H","floor":null,"num":4}}
+{"conf%":69,"zoneVec":[-10.298999999999999,-13.087],"origin":[64.034000000000006,91.852999999999994],"obs":5,"uncExp":1.1319999999999999,"t":44.621000000000002,"e":"gridUpdated","span":33.101999999999997,"numVec":[-1.5800000000000001,-9.6850000000000005],"uncU":0,"targetEst":[-34.981999999999999,-64.671999999999997],"residualRMS":0.218,"lever":2.3239999999999998,"confidence":1,"stage":"gridGuidance","uncFit":0.50600000000000001}
+{"reason":"low-conf","t":44.966999999999999,"e":"candidateRejected","raw":"H3"}
+{"hit":17,"src":"raycast","pos":[-12.789999999999999,0.017999999999999999,-28.805],"raw":"H3","t":44.968000000000004,"e":"codeObserved","parsed":{"floor":null,"zoneIdx":7,"num":3,"zone":"H"},"conf":1}
+{"conf%":69,"zoneVec":[-10.298,-13.086],"origin":[64.028000000000006,91.849999999999994],"obs":5,"uncExp":1.143,"t":44.968000000000004,"e":"gridUpdated","span":33.097999999999999,"numVec":[-1.581,-9.6850000000000005],"uncU":0,"targetEst":[-34.976999999999997,-64.668999999999997],"residualRMS":0.218,"lever":2.3239999999999998,"confidence":1,"stage":"gridGuidance","uncFit":0.50600000000000001}
+{"reason":"low-conf","t":44.969000000000001,"e":"candidateRejected","raw":"9OS"}
+{"consecutive":1,"t":44.969000000000001,"e":"raycastFailed","raw":"H4"}
+{"hit":7,"pos":null,"t":44.969000000000001,"raw":"H4","e":"codeObserved","parsed":{"num":4,"zone":"H","floor":null,"zoneIdx":7},"conf":1}
+{"conf%":69,"zoneVec":[-10.298,-13.086],"origin":[64.028000000000006,91.849999999999994],"obs":5,"uncExp":1.143,"t":44.969999999999999,"e":"gridUpdated","span":33.097999999999999,"numVec":[-1.581,-9.6850000000000005],"uncU":0,"targetEst":[-34.976999999999997,-64.668999999999997],"residualRMS":0.218,"lever":2.3239999999999998,"confidence":1,"stage":"gridGuidance","uncFit":0.50600000000000001}
+{"t":44.969999999999999,"raw":"구실","reason":"low-conf","e":"candidateRejected"}
+{"heading":[-0.36499999999999999,-0.93100000000000005],"e":"devicePose","t":45.185000000000002,"pos":[-11.119,-0.105,-24.670000000000002]}
+{"e":"raycastFailed","t":45.317999999999998,"raw":"H3","consecutive":2}
+{"t":45.317999999999998,"e":"codeObserved","hit":18,"pos":null,"parsed":{"zone":"H","num":3,"floor":null,"zoneIdx":7},"raw":"H3","conf":1}
+{"conf%":69,"t":45.317999999999998,"uncFit":0.50600000000000001,"targetEst":[-34.976999999999997,-64.668999999999997],"uncU":0,"span":33.097999999999999,"lever":2.3239999999999998,"obs":5,"e":"gridUpdated","uncExp":1.1599999999999999,"confidence":1,"zoneVec":[-10.298,-13.086],"numVec":[-1.581,-9.6850000000000005],"stage":"gridGuidance","origin":[64.028000000000006,91.849999999999994],"residualRMS":0.218}
+{"e":"candidateRejected","t":45.319000000000003,"raw":"~그심","reason":"low-conf"}
+{"e":"candidateRejected","t":45.32,"raw":"SOS","reason":"low-conf"}
+{"t":45.32,"e":"codeObserved","src":"raycast","parsed":{"floor":null,"num":3,"zone":"H","zoneIdx":7},"hit":19,"raw":"H3","pos":[-12.804,0.017000000000000001,-28.786999999999999],"conf":1}
+{"conf%":69,"t":45.320999999999998,"uncFit":0.50600000000000001,"targetEst":[-34.975999999999999,-64.662999999999997],"uncU":0,"span":33.094000000000001,"lever":2.3239999999999998,"obs":5,"e":"gridUpdated","uncExp":1.157,"confidence":1,"zoneVec":[-10.298,-13.085000000000001],"numVec":[-1.581,-9.6859999999999999],"stage":"gridGuidance","origin":[64.025999999999996,91.843000000000004],"residualRMS":0.218}
+{"e":"candidateRejected","t":45.320999999999998,"raw":"11ㄱ","reason":"low-conf"}
+{"e":"candidateRejected","t":45.322000000000003,"raw":"1","reason":"low-conf"}
+{"e":"raycastFailed","t":45.322000000000003,"raw":"H4","consecutive":1}
+{"t":45.322000000000003,"e":"codeObserved","hit":8,"pos":null,"parsed":{"zone":"H","num":4,"floor":null,"zoneIdx":7},"raw":"H4","conf":1}
+{"conf%":69,"t":45.323,"uncFit":0.50600000000000001,"targetEst":[-34.975999999999999,-64.662999999999997],"uncU":0,"span":33.094000000000001,"lever":2.3239999999999998,"obs":5,"e":"gridUpdated","uncExp":1.157,"confidence":1,"zoneVec":[-10.298,-13.085000000000001],"numVec":[-1.581,-9.6859999999999999],"stage":"gridGuidance","origin":[64.025999999999996,91.843000000000004],"residualRMS":0.218}
+{"msg":"지금 H구역 — 목표는 J구역이에요 (약 2개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","state":"needMore","distanceM":null,"conf%":69,"t":45.582999999999998,"e":"guidanceShown","arrowDeg":null,"confidence":1}
+{"raw":"\"","reason":"low-conf","e":"candidateRejected","t":45.616999999999997}
+{"conf":1,"parsed":{"num":3,"floor":null,"zoneIdx":7,"zone":"H"},"src":"raycast","raw":"H3","t":45.618000000000002,"hit":20,"e":"codeObserved","pos":[-12.789999999999999,0.010999999999999999,-28.800000000000001]}
+{"conf%":69,"zoneVec":[-10.297000000000001,-13.084],"origin":[64.022000000000006,91.840000000000003],"obs":5,"uncExp":1.169,"t":45.618000000000002,"e":"gridUpdated","span":33.091999999999999,"numVec":[-1.581,-9.6859999999999999],"uncU":0,"targetEst":[-34.972000000000001,-64.661000000000001],"residualRMS":0.218,"lever":2.3239999999999998,"confidence":1,"stage":"gridGuidance","uncFit":0.50600000000000001}
+{"t":45.619,"e":"candidateRejected","raw":"5일 24시간 응급실","reason":"low-conf"}
+{"t":45.619,"e":"candidateRejected","raw":"24시간육고든","reason":"low-conf"}
+{"raw":"SOS","reason":"low-conf","e":"candidateRejected","t":45.966999999999999}
+{"raw":"H3","pos":[-12.768000000000001,0.025000000000000001,-28.795000000000002],"hit":21,"t":45.968000000000004,"parsed":{"floor":null,"zone":"H","zoneIdx":7,"num":3},"src":"raycast","conf":1,"e":"codeObserved"}
+{"stage":"gridGuidance","conf%":69,"uncExp":1.1830000000000001,"zoneVec":[-10.295,-13.083],"residualRMS":0.218,"targetEst":[-34.966999999999999,-64.659000000000006],"numVec":[-1.5820000000000001,-9.6859999999999999],"origin":[64.016000000000005,91.837000000000003],"lever":2.3239999999999998,"uncU":0,"uncFit":0.50600000000000001,"confidence":1,"t":45.969000000000001,"span":33.088000000000001,"e":"gridUpdated","obs":5}
+{"raw":"HA","reason":"low-conf","e":"candidateRejected","t":45.969000000000001}
+{"raw":"H4","e":"raycastFailed","consecutive":1,"t":45.969000000000001}
+{"pos":null,"raw":"H4","hit":9,"t":45.969000000000001,"parsed":{"zoneIdx":7,"floor":null,"num":4,"zone":"H"},"e":"codeObserved","conf":1}
+{"stage":"gridGuidance","conf%":69,"uncExp":1.1830000000000001,"zoneVec":[-10.295,-13.083],"residualRMS":0.218,"targetEst":[-34.966999999999999,-64.659000000000006],"numVec":[-1.5820000000000001,-9.6859999999999999],"origin":[64.016000000000005,91.837000000000003],"lever":2.3239999999999998,"uncU":0,"uncFit":0.50600000000000001,"confidence":1,"t":45.969999999999999,"span":33.088000000000001,"e":"gridUpdated","obs":5}
+{"t":45.969999999999999,"e":"raycastFailed","consecutive":2,"raw":"H3"}
+{"pos":null,"raw":"H3","hit":22,"t":45.969999999999999,"parsed":{"floor":null,"zone":"H","zoneIdx":7,"num":3},"e":"codeObserved","conf":1}
+{"stage":"gridGuidance","conf%":69,"uncExp":1.1830000000000001,"zoneVec":[-10.295,-13.083],"residualRMS":0.218,"targetEst":[-34.966999999999999,-64.659000000000006],"numVec":[-1.5820000000000001,-9.6859999999999999],"origin":[64.016000000000005,91.837000000000003],"lever":2.3239999999999998,"uncU":0,"uncFit":0.50600000000000001,"confidence":1,"t":45.970999999999997,"span":33.088000000000001,"e":"gridUpdated","obs":5}
+{"t":45.970999999999997,"raw":"그실","e":"candidateRejected","reason":"low-conf"}
+{"t":46.186,"heading":[-0.29299999999999998,-0.95599999999999996],"e":"devicePose","pos":[-11.571999999999999,-0.114,-25.164999999999999]}
+{"t":46.317999999999998,"e":"raycastFailed","raw":"H3","consecutive":3}
+{"raw":"H3","t":46.317999999999998,"pos":null,"conf":1,"e":"codeObserved","parsed":{"floor":null,"zoneIdx":7,"num":3,"zone":"H"},"hit":23}
+{"uncFit":0.50600000000000001,"stage":"gridGuidance","residualRMS":0.218,"zoneVec":[-10.295,-13.083],"targetEst":[-34.966999999999999,-64.659000000000006],"span":33.088000000000001,"numVec":[-1.5820000000000001,-9.6859999999999999],"t":46.319000000000003,"conf%":69,"e":"gridUpdated","obs":5,"origin":[64.016000000000005,91.837000000000003],"confidence":1,"lever":2.3239999999999998,"uncExp":1.2,"uncU":0}
+{"raw":"H3","conf":1,"pos":[-12.760999999999999,0.028000000000000001,-28.771000000000001],"t":46.32,"e":"codeObserved","parsed":{"zone":"H","zoneIdx":7,"num":3,"floor":null},"src":"raycast","hit":24}
+{"uncFit":0.50600000000000001,"stage":"gridGuidance","residualRMS":0.218,"zoneVec":[-10.292999999999999,-13.082000000000001],"targetEst":[-34.960999999999999,-64.653000000000006],"span":33.082999999999998,"numVec":[-1.5820000000000001,-9.6869999999999994],"t":46.32,"conf%":69,"e":"gridUpdated","obs":5,"origin":[64.009,91.831000000000003],"confidence":1,"lever":2.3239999999999998,"uncExp":1.1970000000000001,"uncU":0}
+{"t":46.320999999999998,"e":"raycastFailed","raw":"H4","consecutive":1}
+{"raw":"H4","t":46.320999999999998,"pos":null,"conf":1,"e":"codeObserved","parsed":{"floor":null,"zoneIdx":7,"num":4,"zone":"H"},"hit":10}
+{"uncFit":0.50600000000000001,"stage":"gridGuidance","residualRMS":0.218,"zoneVec":[-10.292999999999999,-13.082000000000001],"targetEst":[-34.960999999999999,-64.653000000000006],"span":33.082999999999998,"numVec":[-1.5820000000000001,-9.6869999999999994],"t":46.322000000000003,"conf%":69,"e":"gridUpdated","obs":5,"origin":[64.009,91.831000000000003],"confidence":1,"lever":2.3239999999999998,"uncExp":1.1970000000000001,"uncU":0}
+{"reason":"low-conf","e":"candidateRejected","t":46.322000000000003,"raw":"③"}
+{"reason":"low-conf","e":"candidateRejected","t":46.323,"raw":"가 응급실"}
+{"distanceM":null,"msg":"지금 H구역 — 목표는 J구역이에요 (약 2개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","conf%":69,"confidence":1,"arrowDeg":null,"state":"needMore","t":46.582999999999998,"e":"guidanceShown"}
+{"raw":"H3","reason":"low-conf","t":46.634,"e":"candidateRejected"}
+{"raw":"가 으그시","reason":"low-conf","t":46.634,"e":"candidateRejected"}
+{"raw":"SOS","e":"candidateRejected","t":46.634999999999998,"reason":"low-conf"}
+{"parsed":{"zoneIdx":7,"floor":null,"zone":"H","num":3},"pos":[-12.747999999999999,0.021000000000000001,-28.754000000000001],"hit":25,"t":46.636000000000003,"e":"codeObserved","src":"raycast","raw":"H3","conf":1}
+{"uncFit":0.50600000000000001,"stage":"gridGuidance","residualRMS":0.218,"zoneVec":[-10.292,-13.08],"targetEst":[-34.954999999999998,-64.647000000000006],"span":33.076000000000001,"numVec":[-1.583,-9.6869999999999994],"t":46.636000000000003,"conf%":69,"e":"gridUpdated","obs":5,"origin":[64.001999999999995,91.823999999999998],"confidence":1,"lever":2.3239999999999998,"uncExp":1.2090000000000001,"uncU":0}
+{"raw":"®","e":"candidateRejected","t":46.637,"reason":"low-conf"}
+{"raw":"H","e":"candidateRejected","t":46.637,"reason":"skeleton-mismatch"}
+{"e":"candidateRejected","t":46.984000000000002,"raw":"H3","reason":"low-conf"}
+{"e":"candidateRejected","t":46.984999999999999,"raw":"HS","reason":"low-conf"}
+{"e":"candidateRejected","t":46.984999999999999,"raw":"SOS","reason":"low-conf"}
+{"raw":"H3","parsed":{"zoneIdx":7,"num":3,"floor":null,"zone":"H"},"t":46.985999999999997,"src":"raycast","conf":1,"hit":26,"e":"codeObserved","pos":[-12.731,0.02,-28.757000000000001]}
+{"conf%":69,"t":46.985999999999997,"uncFit":0.50600000000000001,"targetEst":[-34.948999999999998,-64.641999999999996],"uncU":0,"span":33.070999999999998,"lever":2.3239999999999998,"obs":5,"e":"gridUpdated","uncExp":1.2230000000000001,"confidence":1,"zoneVec":[-10.289999999999999,-13.079000000000001],"numVec":[-1.5840000000000001,-9.6880000000000006],"stage":"gridGuidance","origin":[63.994,91.817999999999998],"residualRMS":0.218}
+{"e":"candidateRejected","t":46.987000000000002,"raw":"간 응급실","reason":"low-conf"}
+{"e":"candidateRejected","t":46.988,"raw":"레드)","reason":"low-conf"}
+{"e":"raycastFailed","t":46.988,"raw":"H4","consecutive":1}
+{"raw":"H4","parsed":{"floor":null,"zone":"H","num":4,"zoneIdx":7},"t":46.988,"conf":1,"hit":11,"e":"codeObserved","pos":null}
+{"conf%":69,"t":46.988,"uncFit":0.50600000000000001,"targetEst":[-34.948999999999998,-64.641999999999996],"uncU":0,"span":33.070999999999998,"lever":2.3239999999999998,"obs":5,"e":"gridUpdated","uncExp":1.2230000000000001,"confidence":1,"zoneVec":[-10.289999999999999,-13.079000000000001],"numVec":[-1.5840000000000001,-9.6880000000000006],"stage":"gridGuidance","origin":[63.994,91.817999999999998],"residualRMS":0.218}
+{"reason":"low-conf","e":"candidateRejected","raw":"H4","t":46.988999999999997}
+{"t":47.283999999999999,"reason":"low-conf","raw":"급심","e":"candidateRejected"}
+{"conf":1,"raw":"H3","pos":[-12.733000000000001,0.025000000000000001,-28.745000000000001],"src":"raycast","parsed":{"floor":null,"zoneIdx":7,"num":3,"zone":"H"},"e":"codeObserved","hit":27,"t":47.284999999999997}
+{"conf%":69,"zoneVec":[-10.288,-13.077],"origin":[63.987000000000002,91.811000000000007],"obs":5,"uncExp":1.2350000000000001,"t":47.286000000000001,"e":"gridUpdated","span":33.064999999999998,"numVec":[-1.5840000000000001,-9.6880000000000006],"uncU":0,"targetEst":[-34.942999999999998,-64.637],"residualRMS":0.218,"lever":2.3239999999999998,"confidence":1,"stage":"gridGuidance","uncFit":0.50600000000000001}
+{"t":47.287999999999997,"e":"devicePose","pos":[-12.081,-0.11700000000000001,-25.68],"heading":[-0.20300000000000001,-0.97899999999999998]}
+{"distanceM":null,"state":"needMore","msg":"지금 H구역 — 목표는 J구역이에요 (약 2개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","conf%":69,"e":"guidanceShown","confidence":1,"t":47.582999999999998,"arrowDeg":null}
+{"raw":"H3","reason":"low-conf","e":"candidateRejected","t":47.634999999999998}
+{"t":47.984000000000002,"consecutive":1,"e":"raycastFailed","raw":"H3"}
+{"raw":"H3","pos":null,"conf":1,"hit":28,"t":47.984000000000002,"parsed":{"zoneIdx":7,"num":3,"floor":null,"zone":"H"},"e":"codeObserved"}
+{"lever":2.3239999999999998,"uncExp":1.27,"e":"gridUpdated","conf%":69,"span":33.064999999999998,"uncU":0,"uncFit":0.50600000000000001,"zoneVec":[-10.288,-13.077],"targetEst":[-34.942999999999998,-64.637],"numVec":[-1.5840000000000001,-9.6880000000000006],"t":47.984999999999999,"obs":5,"stage":"gridGuidance","confidence":1,"residualRMS":0.218,"origin":[63.987000000000002,91.811000000000007]}
+{"raw":"2으 24시간 응급실","reason":"low-conf","t":47.985999999999997,"e":"candidateRejected"}
+{"raw":"SOS","reason":"low-conf","t":47.985999999999997,"e":"candidateRejected"}
+{"raw":"H3","reason":"low-conf","t":47.987000000000002,"e":"candidateRejected"}
+{"raw":"• 상별","reason":"low-conf","t":47.987000000000002,"e":"candidateRejected"}
+{"reason":"low-conf","e":"candidateRejected","raw":"265일 24시간 요금실","t":48.317999999999998}
+{"reason":"low-conf","e":"candidateRejected","raw":"비상별","t":48.319000000000003}
+{"reason":"low-conf","e":"candidateRejected","raw":"S0S","t":48.319000000000003}
+{"conf":1,"parsed":{"num":3,"floor":null,"zone":"H","zoneIdx":7},"raw":"H3","src":"raycast","t":48.319000000000003,"hit":29,"e":"codeObserved","pos":[-12.710000000000001,0.012999999999999999,-28.719999999999999]}
+{"lever":2.3239999999999998,"uncExp":1.2769999999999999,"e":"gridUpdated","conf%":69,"span":33.058,"uncU":0,"uncFit":0.505,"zoneVec":[-10.286,-13.074999999999999],"targetEst":[-34.936,-64.629999999999995],"numVec":[-1.585,-9.6890000000000001],"t":48.32,"obs":5,"stage":"gridGuidance","confidence":1,"residualRMS":0.218,"origin":[63.978999999999999,91.802999999999997]}
+{"consecutive":1,"e":"raycastFailed","raw":"H3","t":48.32}
+{"conf":1,"parsed":{"num":3,"floor":null,"zoneIdx":7,"zone":"H"},"raw":"H3","t":48.32,"hit":30,"e":"codeObserved","pos":null}
+{"lever":2.3239999999999998,"uncExp":1.2769999999999999,"e":"gridUpdated","conf%":69,"span":33.058,"uncU":0,"uncFit":0.505,"zoneVec":[-10.286,-13.074999999999999],"targetEst":[-34.936,-64.629999999999995],"numVec":[-1.585,-9.6890000000000001],"t":48.320999999999998,"obs":5,"stage":"gridGuidance","confidence":1,"residualRMS":0.218,"origin":[63.978999999999999,91.802999999999997]}
+{"heading":[-0.54300000000000004,-0.83999999999999997],"e":"devicePose","pos":[-12.606999999999999,-0.159,-26.186],"t":48.384}
+{"msg":"지금 H구역 — 목표는 J구역이에요 (약 2개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","distanceM":null,"t":48.584000000000003,"state":"needMore","e":"guidanceShown","arrowDeg":null,"conf%":69,"confidence":1}
+{"pos":[-18.088000000000001,-0.0070000000000000001,-35.406999999999996],"raw":"H3","hit":31,"t":48.984999999999999,"parsed":{"floor":null,"zone":"H","num":3,"zoneIdx":7},"src":"depth","conf":1,"e":"codeObserved"}
+{"conf%":51,"zoneVec":[-10.526,-13.129],"origin":[45.534999999999997,66.126999999999995],"obs":5,"uncExp":1.1100000000000001,"t":48.985999999999997,"e":"gridUpdated","span":33.738999999999997,"numVec":[3.3559999999999999,-3.1960000000000002],"uncU":0,"targetEst":[-35.776000000000003,-64.819000000000003],"residualRMS":0.13900000000000001,"lever":2.3239999999999998,"confidence":1,"stage":"gridGuidance","uncFit":0.5}
+{"t":48.987000000000002,"raw":"365월 24시간 응급실","e":"candidateRejected","reason":"low-conf"}
+{"t":48.988,"raw":"다치고든 서울고든","e":"candidateRejected","reason":"low-conf"}
+{"t":49.484000000000002,"heading":[-0.99399999999999999,-0.109],"pos":[-13.16,-0.19800000000000001,-26.622],"e":"devicePose"}
+{"msg":"지금 H구역 — 목표는 J구역이에요 (약 2개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","state":"needMore","distanceM":null,"conf%":51,"t":49.584000000000003,"e":"guidanceShown","arrowDeg":null,"confidence":1}
+{"t":49.984999999999999,"reason":"low-conf","raw":"365일 24시7","e":"candidateRejected"}
+{"t":49.985999999999997,"reason":"low-conf","raw":"친고들 사","e":"candidateRejected"}
+{"t":49.987000000000002,"reason":"low-conf","raw":"상 | 용금","e":"candidateRejected"}
+{"t":50.484000000000002,"pos":[-13.651,-0.114,-27.085000000000001],"heading":[-0.92300000000000004,0.38500000000000001],"e":"devicePose"}
+{"msg":"지금 H구역 — 목표는 J구역이에요 (약 2개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","distanceM":null,"e":"guidanceShown","conf%":51,"confidence":1,"t":50.585000000000001,"state":"needMore","arrowDeg":null}
+{"e":"codeObserved","hit":32,"raw":"H3","pos":[-19.263000000000002,0.048000000000000001,-24.048999999999999],"t":50.685000000000002,"conf":1,"src":"depth","parsed":{"num":3,"floor":null,"zone":"H","zoneIdx":7}}
+{"uncFit":0.5,"stage":"gridGuidance","residualRMS":0.13900000000000001,"zoneVec":[-10.526,-13.129],"targetEst":[-35.776000000000003,-64.819000000000003],"span":33.738999999999997,"numVec":[3.3559999999999999,-3.1960000000000002],"t":50.686999999999998,"conf%":53,"e":"gridUpdated","obs":5,"origin":[45.534999999999997,66.126999999999995],"confidence":1,"lever":2.3239999999999998,"uncExp":1.1950000000000001,"uncU":0}
+{"conf":1,"src":"depth","parsed":{"zone":"H","zoneIdx":7,"num":3,"floor":null},"hit":33,"raw":"H3","pos":[-19.260999999999999,0.056000000000000001,-24.015000000000001],"e":"codeObserved","t":50.951000000000001}
+{"conf%":55,"zoneVec":[-10.526,-13.129],"origin":[45.534999999999997,66.126999999999995],"obs":5,"uncExp":1.2090000000000001,"t":50.953000000000003,"e":"gridUpdated","span":33.738999999999997,"numVec":[3.3559999999999999,-3.1960000000000002],"uncU":0,"targetEst":[-35.776000000000003,-64.819000000000003],"residualRMS":0.13900000000000001,"lever":2.3239999999999998,"confidence":1,"stage":"gridGuidance","uncFit":0.5}
+{"src":"depth","e":"codeObserved","raw":"H3","hit":34,"t":51.317999999999998,"parsed":{"zoneIdx":7,"num":3,"zone":"H","floor":null},"pos":[-19.268999999999998,0.050000000000000003,-24.027999999999999],"conf":1}
+{"stage":"gridGuidance","conf%":57,"uncExp":1.2270000000000001,"zoneVec":[-10.526,-13.129],"residualRMS":0.13900000000000001,"targetEst":[-35.776000000000003,-64.819000000000003],"numVec":[3.3559999999999999,-3.1960000000000002],"origin":[45.534999999999997,66.126999999999995],"lever":2.3239999999999998,"uncU":0,"uncFit":0.5,"confidence":1,"t":51.32,"span":33.738999999999997,"e":"gridUpdated","obs":5}
+{"reason":"low-conf","e":"candidateRejected","raw":"지하 30","t":51.320999999999998}
+{"reason":"low-conf","e":"candidateRejected","raw":"39005695","t":51.322000000000003}
+{"e":"devicePose","t":51.584000000000003,"heading":[-0.75800000000000001,0.65200000000000002],"pos":[-14.242000000000001,-0.126,-27.465]}
+{"hit":35,"conf":1,"t":51.618000000000002,"e":"codeObserved","pos":[-19.213000000000001,0.048000000000000001,-23.992000000000001],"raw":"H3","src":"depth","parsed":{"floor":null,"num":3,"zoneIdx":7,"zone":"H"}}
+{"conf%":59,"zoneVec":[-10.526,-13.129],"origin":[45.534999999999997,66.126999999999995],"obs":5,"uncExp":1.242,"t":51.619999999999997,"e":"gridUpdated","span":33.738999999999997,"numVec":[3.3559999999999999,-3.1960000000000002],"uncU":0,"targetEst":[-35.776000000000003,-64.819000000000003],"residualRMS":0.13900000000000001,"lever":2.3239999999999998,"confidence":1,"stage":"gridGuidance","uncFit":0.5}
+{"distanceM":null,"t":51.621000000000002,"conf%":59,"e":"guidanceShown","confidence":1,"arrowDeg":null,"msg":"지금 H구역 — 목표는 J구역이에요 (약 2개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","state":"needMore"}
+{"reason":"low-conf","raw":"397배","e":"candidateRejected","t":52.002000000000002}
+{"conf":1,"src":"depth","t":52.003,"parsed":{"zoneIdx":7,"floor":null,"zone":"H","num":3},"e":"codeObserved","pos":[-19.210999999999999,0.055,-24.042999999999999],"raw":"H3","hit":36}
+{"conf%":62,"zoneVec":[-10.526,-13.129],"origin":[45.534999999999997,66.126999999999995],"obs":5,"uncExp":1.2609999999999999,"t":52.006,"e":"gridUpdated","span":33.738999999999997,"numVec":[3.3559999999999999,-3.1960000000000002],"uncU":0,"targetEst":[-35.776000000000003,-64.819000000000003],"residualRMS":0.13900000000000001,"lever":2.3239999999999998,"confidence":1,"stage":"gridGuidance","uncFit":0.5}
+{"conf":1,"raw":"H3","parsed":{"floor":null,"zoneIdx":7,"zone":"H","num":3},"pos":[-19.233000000000001,0.042000000000000003,-24.023],"t":52.284999999999997,"src":"depth","hit":37,"e":"codeObserved"}
+{"uncFit":0.5,"stage":"gridGuidance","residualRMS":0.13900000000000001,"zoneVec":[-10.526,-13.129],"targetEst":[-35.776000000000003,-64.819000000000003],"span":33.738999999999997,"numVec":[3.3559999999999999,-3.1960000000000002],"t":52.286999999999999,"conf%":64,"e":"gridUpdated","obs":5,"origin":[45.534999999999997,66.126999999999995],"confidence":1,"lever":2.3239999999999998,"uncExp":1.2749999999999999,"uncU":0}
+{"raw":"지하 3층","reason":"low-conf","e":"candidateRejected","t":52.287999999999997}
+{"raw":"25주 6660","reason":"low-conf","e":"candidateRejected","t":52.287999999999997}
+{"raw":"390머 5","reason":"low-conf","e":"candidateRejected","t":52.289000000000001}
+{"e":"devicePose","t":52.584000000000003,"heading":[-0.68500000000000005,0.72899999999999998],"pos":[-14.773,-0.14099999999999999,-27.792000000000002]}
+{"pos":[-19.248999999999999,0.043999999999999997,-24.052],"raw":"H3","hit":38,"t":52.618000000000002,"parsed":{"num":3,"zone":"H","floor":null,"zoneIdx":7},"src":"depth","conf":1,"e":"codeObserved"}
+{"conf%":66,"zoneVec":[-10.526,-13.129],"origin":[45.534999999999997,66.126999999999995],"obs":5,"uncExp":1.292,"t":52.619999999999997,"e":"gridUpdated","span":33.738999999999997,"numVec":[3.3559999999999999,-3.1960000000000002],"uncU":0,"targetEst":[-35.776000000000003,-64.819000000000003],"residualRMS":0.13900000000000001,"lever":2.3239999999999998,"confidence":1,"stage":"gridGuidance","uncFit":0.5}
+{"reason":"low-conf","e":"candidateRejected","t":52.621000000000002,"raw":"지차 3층"}
+{"arrowDeg":null,"t":52.683999999999997,"state":"needMore","distanceM":null,"msg":"지금 H구역 — 목표는 J구역이에요 (약 2개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","conf%":66,"confidence":1,"e":"guidanceShown"}
+{"e":"codeObserved","raw":"H3","hit":39,"pos":[-19.241,0.045999999999999999,-24.016999999999999],"t":52.968000000000004,"conf":1,"src":"depth","parsed":{"zoneIdx":7,"num":3,"zone":"H","floor":null}}
+{"uncFit":0.5,"stage":"gridGuidance","residualRMS":0.13900000000000001,"zoneVec":[-10.526,-13.129],"targetEst":[-35.776000000000003,-64.819000000000003],"span":33.738999999999997,"numVec":[3.3559999999999999,-3.1960000000000002],"t":52.969999999999999,"conf%":68,"e":"gridUpdated","obs":5,"origin":[45.534999999999997,66.126999999999995],"confidence":1,"lever":2.3239999999999998,"uncExp":1.3100000000000001,"uncU":0}
+{"raw":"지하 3층","t":52.970999999999997,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"590머 5695","t":52.970999999999997,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"H3","parsed":{"floor":null,"zoneIdx":7,"num":3,"zone":"H"},"t":53.286000000000001,"src":"depth","conf":1,"hit":40,"e":"codeObserved","pos":[-19.263000000000002,0.050000000000000003,-24.024999999999999]}
+{"conf%":69,"zoneVec":[-10.526,-13.129],"origin":[45.534999999999997,66.126999999999995],"obs":5,"uncExp":1.325,"t":53.287999999999997,"e":"gridUpdated","span":33.738999999999997,"numVec":[3.3559999999999999,-3.1960000000000002],"uncU":0,"targetEst":[-35.776000000000003,-64.819000000000003],"residualRMS":0.13900000000000001,"lever":2.3239999999999998,"confidence":1,"stage":"gridGuidance","uncFit":0.5}
+{"e":"candidateRejected","reason":"low-conf","raw":"지하3층","t":53.287999999999997}
+{"e":"candidateRejected","reason":"low-conf","raw":"390머 5695","t":53.289000000000001}
+{"t":53.634999999999998,"reason":"low-conf","e":"candidateRejected","raw":"6660"}
+{"t":53.636000000000003,"pos":[-19.265000000000001,0.045999999999999999,-24.027999999999999],"raw":"H3","e":"codeObserved","src":"depth","parsed":{"zoneIdx":7,"floor":null,"zone":"H","num":3},"hit":41,"conf":1}
+{"lever":2.3239999999999998,"uncExp":1.343,"e":"gridUpdated","conf%":69,"span":33.738999999999997,"uncU":0,"uncFit":0.5,"zoneVec":[-10.526,-13.129],"targetEst":[-35.776000000000003,-64.819000000000003],"numVec":[3.3559999999999999,-3.1960000000000002],"t":53.637999999999998,"obs":5,"stage":"gridGuidance","confidence":1,"residualRMS":0.13900000000000001,"origin":[45.534999999999997,66.126999999999995]}
+{"t":53.637999999999998,"reason":"low-conf","e":"candidateRejected","raw":"지하 3층"}
+{"t":53.639000000000003,"reason":"low-conf","e":"candidateRejected","raw":"390더 5695"}
+{"t":53.683999999999997,"pos":[-15.313000000000001,-0.14899999999999999,-28.218],"heading":[-0.78000000000000003,0.625],"e":"devicePose"}
+{"msg":"지금 H구역 — 목표는 J구역이에요 (약 2개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","state":"needMore","distanceM":null,"t":53.685000000000002,"confidence":1,"arrowDeg":null,"e":"guidanceShown","conf%":69}
+{"raw":"SH","e":"candidateRejected","reason":"low-conf","t":53.951000000000001}
+{"t":54.284999999999997,"raw":"H3","e":"candidateRejected","reason":"low-conf"}
+{"pos":[-15.667,-0.183,-28.719000000000001],"heading":[-0.94099999999999995,0.33700000000000002],"t":54.683999999999997,"e":"devicePose"}
+{"e":"guidanceShown","t":54.685000000000002,"conf%":69,"confidence":1,"state":"needMore","msg":"지금 H구역 — 목표는 J구역이에요 (약 2개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","arrowDeg":null,"distanceM":null}
+{"e":"raycastFailed","raw":"H3","t":55.335000000000001,"consecutive":1}
+{"conf":1,"pos":null,"hit":42,"raw":"H3","e":"codeObserved","parsed":{"zoneIdx":7,"floor":null,"zone":"H","num":3},"t":55.335000000000001}
+{"conf%":69,"obs":5,"e":"gridUpdated","targetEst":[-35.776000000000003,-64.819000000000003],"residualRMS":0.13900000000000001,"origin":[45.534999999999997,66.126999999999995],"stage":"gridGuidance","uncU":0,"numVec":[3.3559999999999999,-3.1960000000000002],"uncFit":0.5,"span":33.738999999999997,"lever":2.3239999999999998,"confidence":1,"uncExp":1.4279999999999999,"t":55.338000000000001,"zoneVec":[-10.526,-13.129]}
+{"reason":"low-conf","raw":"EI0E","t":55.618000000000002,"e":"candidateRejected"}
+{"raw":"H3","conf":1,"pos":[-24.573,0.044999999999999998,-30.68],"t":55.619,"e":"codeObserved","parsed":{"zoneIdx":7,"num":3,"floor":null,"zone":"H"},"src":"depth","hit":43}
+{"conf%":69,"obs":5,"e":"gridUpdated","targetEst":[-35.776000000000003,-64.819000000000003],"residualRMS":0.13900000000000001,"origin":[45.534999999999997,66.126999999999995],"stage":"gridGuidance","uncU":0,"numVec":[3.3559999999999999,-3.1960000000000002],"uncFit":0.5,"span":33.738999999999997,"lever":2.3239999999999998,"confidence":1,"uncExp":1.4419999999999999,"t":55.622,"zoneVec":[-10.526,-13.129]}
+{"t":55.685000000000002,"pos":[-16.077999999999999,-0.19600000000000001,-29.181000000000001],"e":"devicePose","heading":[-0.97699999999999998,0.21199999999999999]}
+{"e":"guidanceShown","t":55.685000000000002,"distanceM":null,"msg":"지금 H구역 — 목표는 J구역이에요 (약 2개 구역 차이)\n아직 근거가 부족해요 — 가는 길의 기둥을 더 비춰주세요","arrowDeg":null,"conf%":69,"confidence":1,"state":"needMore"}
+{"raw":"머 5695","t":55.951999999999998,"reason":"low-conf","e":"candidateRejected"}
+{"src":"depth","pos":[-24.734999999999999,0.068000000000000005,-30.696000000000002],"conf":1,"hit":44,"raw":"H3","t":55.953000000000003,"e":"codeObserved","parsed":{"zoneIdx":7,"num":3,"floor":null,"zone":"H"}}
+{"stage":"gridGuidance","conf%":69,"uncExp":1.4590000000000001,"zoneVec":[-10.526,-13.129],"residualRMS":0.13900000000000001,"targetEst":[-35.776000000000003,-64.819000000000003],"numVec":[3.3559999999999999,-3.1960000000000002],"origin":[45.534999999999997,66.126999999999995],"lever":2.3239999999999998,"uncU":0,"uncFit":0.5,"confidence":1,"t":55.956000000000003,"span":33.738999999999997,"e":"gridUpdated","obs":5}
+{"trigger":"obs=5","to":"격자 안내","e":"stateTransition","from":"needMore","t":56.085000000000001}
+{"src":"depth","conf":1,"t":56.284999999999997,"raw":"H3","pos":[-24.664999999999999,0.063,-30.692],"hit":45,"parsed":{"num":3,"floor":null,"zone":"H","zoneIdx":7},"e":"codeObserved"}
+{"stage":"gridGuidance","conf%":69,"uncExp":1.4750000000000001,"zoneVec":[-10.526,-13.129],"residualRMS":0.13900000000000001,"targetEst":[-35.776000000000003,-64.819000000000003],"numVec":[3.3559999999999999,-3.1960000000000002],"origin":[45.534999999999997,66.126999999999995],"lever":2.3239999999999998,"uncU":0,"uncFit":0.5,"confidence":1,"t":56.287999999999997,"span":33.738999999999997,"e":"gridUpdated","obs":5}
+{"t":56.685000000000002,"pos":[-16.344999999999999,-0.14799999999999999,-29.558],"e":"devicePose","heading":[-0.98599999999999999,0.16700000000000001]}
+{"arrowDeg":70.781999999999996,"t":56.685000000000002,"state":"격자 안내","distanceM":40.259999999999998,"msg":null,"confidence":1,"conf%":66,"e":"guidanceShown"}
+{"e":"candidateRejected","raw":"6라 5576","t":56.951999999999998,"reason":"low-conf"}
+{"raw":"^","reason":"low-conf","e":"candidateRejected","t":57.302}
+{"raw":"MBMRY","reason":"low-conf","e":"candidateRejected","t":57.302999999999997}
+{"raw":"206라 5575","reason":"low-conf","e":"candidateRejected","t":57.302999999999997}
+{"raw":"MamY","reason":"low-conf","t":57.619,"e":"candidateRejected"}
+{"src":"depth","e":"codeObserved","raw":"H3","hit":46,"t":57.619999999999997,"parsed":{"num":3,"floor":null,"zone":"H","zoneIdx":7},"pos":[-24.629999999999999,0.067000000000000004,-30.645],"conf":1}
+{"stage":"gridGuidance","conf%":69,"t":57.622,"uncU":0,"numVec":[3.3559999999999999,-3.1960000000000002],"uncExp":1.542,"origin":[45.534999999999997,66.126999999999995],"lever":2.3239999999999998,"uncFit":0.5,"residualRMS":0.13900000000000001,"zoneVec":[-10.526,-13.129],"targetEst":[-35.776000000000003,-64.819000000000003],"span":33.738999999999997,"obs":5,"confidence":1,"e":"gridUpdated"}
+{"raw":"지라 36","reason":"low-conf","t":57.622,"e":"candidateRejected"}
+{"raw":"8206라 5576","reason":"low-conf","t":57.622999999999998,"e":"candidateRejected"}
+{"pos":[-16.399999999999999,-0.158,-29.628],"t":57.685000000000002,"heading":[-0.99099999999999999,0.13200000000000001],"e":"devicePose"}
+{"arrowDeg":68.771000000000001,"msg":null,"conf%":66,"confidence":1,"t":57.685000000000002,"e":"guidanceShown","distanceM":40.171999999999997,"state":"격자 안내"}
+{"reason":"low-conf","raw":"H3","t":57.969000000000001,"e":"candidateRejected"}
+{"heading":[-0.93400000000000005,0.35799999999999998],"t":58.685000000000002,"e":"devicePose","pos":[-16.451000000000001,-0.251,-29.73]}
+{"distanceM":40.058,"conf%":66,"e":"guidanceShown","confidence":1,"state":"격자 안내","t":58.686,"msg":null,"arrowDeg":82.109999999999999}
+{"raw":"90대5695","t":58.985999999999997,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"206러 5576","t":58.987000000000002,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"H:","t":58.987000000000002,"e":"candidateRejected","reason":"low-conf"}
+{"t":59.685000000000002,"pos":[-16.526,-0.27200000000000002,-29.928000000000001],"e":"devicePose","heading":[-0.99299999999999999,-0.115]}
+{"state":"격자 안내","distanceM":39.826999999999998,"arrowDeg":51.009,"conf%":66,"e":"guidanceShown","t":59.802,"msg":null,"confidence":1}
+{"raw":"H3","pos":[-24.542000000000002,0.064000000000000001,-30.617999999999999],"hit":47,"t":60.319000000000003,"parsed":{"zoneIdx":7,"num":3,"floor":null,"zone":"H"},"src":"depth","conf":1,"e":"codeObserved"}
+{"lever":2.3239999999999998,"uncExp":1.677,"e":"gridUpdated","conf%":69,"span":33.738999999999997,"uncU":0,"uncFit":0.5,"zoneVec":[-10.526,-13.129],"targetEst":[-35.776000000000003,-64.819000000000003],"numVec":[3.3559999999999999,-3.1960000000000002],"t":60.322000000000003,"obs":5,"stage":"gridGuidance","confidence":1,"residualRMS":0.13900000000000001,"origin":[45.534999999999997,66.126999999999995]}
+{"t":60.685000000000002,"e":"devicePose","pos":[-16.632999999999999,-0.31,-30.257000000000001],"heading":[-0.79800000000000004,-0.60199999999999998]}
+{"arrowDeg":17.798999999999999,"t":60.884999999999998,"state":"격자 안내","distanceM":39.442999999999998,"msg":null,"conf%":65,"confidence":1,"e":"guidanceShown"}
+{"reason":"low-conf","e":"candidateRejected","raw":"365일 24시간 응급","t":60.985999999999997}
+{"reason":"low-conf","e":"candidateRejected","raw":"치치고든서울고","t":60.987000000000002}
+{"reason":"low-conf","e":"candidateRejected","raw":"완상1 금실","t":60.988999999999997}
+{"reason":"low-conf","e":"candidateRejected","raw":"[모","t":60.990000000000002}
+{"raw":"~","e":"candidateRejected","t":61.319000000000003,"reason":"low-conf"}
+{"raw":"외상 1 응급실","e":"candidateRejected","t":61.320999999999998,"reason":"low-conf"}
+{"raw":"9 종마역 2번 초구","e":"candidateRejected","t":61.322000000000003,"reason":"low-conf"}
+{"raw":"3 1670-0124","e":"candidateRejected","t":61.322000000000003,"reason":"low-conf"}
+{"raw":"[모","e":"candidateRejected","t":61.322000000000003,"reason":"low-conf"}
+{"reason":"low-conf","e":"candidateRejected","raw":"PV","t":61.323}
+{"t":61.686,"heading":[-0.22,-0.97499999999999998],"e":"devicePose","pos":[-16.757999999999999,-0.184,-30.75]}
+{"msg":null,"conf%":65,"confidence":1,"state":"격자 안내","t":61.886000000000003,"distanceM":38.895000000000003,"arrowDeg":-17.606999999999999,"e":"guidanceShown"}
+{"e":"candidateRejected","reason":"low-conf","raw":"13","t":62.003}
+{"t":62.003999999999998,"hit":48,"conf":1,"pos":[-17.943999999999999,0.001,-35.311],"parsed":{"floor":null,"zone":"H","num":3,"zoneIdx":7},"src":"raycast","e":"codeObserved","raw":"H3"}
+{"uncFit":0.5,"stage":"gridGuidance","residualRMS":0.13600000000000001,"zoneVec":[-10.497,-13.109999999999999],"targetEst":[-35.676000000000002,-64.751000000000005],"span":33.654000000000003,"numVec":[3.347,-3.202],"t":62.006,"conf%":69,"e":"gridUpdated","obs":5,"origin":[45.414999999999999,66.046999999999997],"confidence":1,"lever":2.3239999999999998,"uncExp":1.631,"uncU":0}
+{"e":"candidateRejected","reason":"low-conf","raw":"지하 3층","t":62.006}
+{"e":"candidateRejected","reason":"low-conf","raw":"365일 24시간 응급실","t":62.006999999999998}
+{"e":"candidateRejected","reason":"low-conf","raw":"까치고드서울코드","t":62.006999999999998}
+{"e":"candidateRejected","reason":"low-conf","raw":"g 중미역 3번 출구","t":62.006999999999998}
+{"e":"candidateRejected","reason":"low-conf","raw":"미번0124","t":62.006999999999998}
+{"t":62.286000000000001,"e":"candidateRejected","raw":"13","reason":"skeleton-mismatch"}
+{"src":"raycast","pos":[-17.960000000000001,0.0070000000000000001,-35.277999999999999],"hit":49,"conf":1,"raw":"H3","t":62.286999999999999,"e":"codeObserved","parsed":{"floor":null,"num":3,"zone":"H","zoneIdx":7}}
+{"conf%":69,"obs":5,"e":"gridUpdated","targetEst":[-35.649000000000001,-64.712999999999994],"residualRMS":0.13600000000000001,"origin":[45.384,66.001000000000005],"stage":"gridGuidance","uncU":0,"numVec":[3.3439999999999999,-3.206],"uncFit":0.5,"span":33.621000000000002,"lever":2.3239999999999998,"confidence":1,"uncExp":1.6419999999999999,"t":62.289000000000001,"zoneVec":[-10.49,-13.099]}
+{"raw":"지러 3층","e":"candidateRejected","reason":"low-conf","t":62.289000000000001}
+{"raw":"92너 7422","e":"candidateRejected","reason":"low-conf","t":62.289999999999999}
+{"raw":"3시","e":"candidateRejected","reason":"low-conf","t":62.289999999999999}
+{"pos":[-17.956,-0.0060000000000000001,-35.274000000000001],"e":"codeObserved","raw":"H3","parsed":{"zone":"H","zoneIdx":7,"num":3,"floor":null},"hit":50,"conf":1,"t":62.636000000000003,"src":"raycast"}
+{"uncFit":0.5,"stage":"gridGuidance","residualRMS":0.13600000000000001,"zoneVec":[-10.486000000000001,-13.093],"targetEst":[-35.634999999999998,-64.692999999999998],"span":33.603999999999999,"numVec":[3.343,-3.2080000000000002],"t":62.637999999999998,"conf%":69,"e":"gridUpdated","obs":5,"origin":[45.366,65.977000000000004],"confidence":1,"lever":2.3239999999999998,"uncExp":1.6559999999999999,"uncU":0}
+{"raw":"HYUPDAI","e":"candidateRejected","t":62.639000000000003,"reason":"low-conf"}
+{"raw":"미가 요구실","e":"candidateRejected","t":62.640000000000001,"reason":"low-conf"}
+{"t":62.686,"heading":[-0.53600000000000003,-0.84399999999999997],"e":"devicePose","pos":[-17.068999999999999,-0.153,-31.276]}
+{"t":62.969000000000001,"raw":"CRDI","reason":"low-conf","e":"candidateRejected"}
+{"t":62.969999999999999,"raw":"DORTEE","reason":"low-conf","e":"candidateRejected"}
+{"t":62.970999999999997,"raw":"HYUNDAI","reason":"low-conf","e":"candidateRejected"}
+{"reason":"skeleton-mismatch","e":"candidateRejected","t":62.972000000000001,"raw":"3"}
+{"reason":"low-conf","e":"candidateRejected","t":62.972000000000001,"raw":"지하 3층"}
+{"arrowDeg":11.199999999999999,"conf%":65,"distanceM":38.000999999999998,"confidence":1,"state":"격자 안내","t":62.985999999999997,"msg":null,"e":"guidanceShown"}
+{"t":63.302999999999997,"e":"candidateRejected","reason":"skeleton-mismatch","raw":"3"}
+{"t":63.304000000000002,"e":"candidateRejected","reason":"skeleton-mismatch","raw":"13"}
+{"t":63.304000000000002,"e":"candidateRejected","reason":"low-conf","raw":"13"}
+{"t":63.305,"e":"candidateRejected","reason":"low-conf","raw":"WYUNORI"}
+{"t":63.305,"e":"candidateRejected","reason":"low-conf","raw":"92년 7422"}
+{"t":63.305999999999997,"e":"candidateRejected","reason":"low-conf","raw":"다치고든 서울고든"}
+{"e":"candidateRejected","reason":"low-conf","raw":"다치고든 서울고든","t":63.637}
+{"pos":[-17.568999999999999,-0.26000000000000001,-31.835000000000001],"t":63.686,"e":"devicePose","heading":[-0.84299999999999997,-0.53800000000000003]}
+{"msg":null,"state":"격자 안내","distanceM":37.215000000000003,"conf%":65,"t":64.085999999999999,"e":"guidanceShown","arrowDeg":44.777999999999999,"confidence":1}
+{"raw":"3","t":64.319999999999993,"e":"candidateRejected","reason":"skeleton-mismatch"}
+{"reason":"low-conf","e":"candidateRejected","t":64.319999999999993,"raw":"HYuNDaI"}
+{"reason":"low-conf","e":"candidateRejected","t":64.320999999999998,"raw":"92녀 7422"}
+{"t":64.653000000000006,"reason":"low-conf","e":"candidateRejected","raw":"3"}
+{"t":64.703000000000003,"e":"devicePose","heading":[-0.97099999999999997,-0.23699999999999999],"pos":[-18.146999999999998,-0.28499999999999998,-32.372999999999998]}
+{"conf%":65,"distanceM":36.426000000000002,"confidence":1,"e":"guidanceShown","t":65.102999999999994,"msg":null,"state":"격자 안내","arrowDeg":49.908000000000001}
+{"raw":"55일","reason":"low-conf","t":65.704999999999998,"e":"candidateRejected"}
+{"e":"devicePose","heading":[-0.93600000000000005,-0.35199999999999998],"t":65.709000000000003,"pos":[-18.824999999999999,-0.28499999999999998,-32.990000000000002]}
+{"e":"candidateRejected","reason":"low-conf","raw":"92너 7422","t":66.003}
+{"arrowDeg":50.868000000000002,"t":66.102999999999994,"distanceM":35.503999999999998,"conf%":65,"msg":null,"state":"격자 안내","confidence":1,"e":"guidanceShown"}
+{"heading":[-0.98399999999999999,-0.17899999999999999],"pos":[-19.530000000000001,-0.432,-33.740000000000002],"e":"devicePose","t":66.802999999999997}
+{"reason":"low-conf","raw":"13","e":"candidateRejected","t":66.969999999999999}
+{"reason":"low-conf","raw":"7422","e":"candidateRejected","t":66.971000000000004}
+{"msg":null,"conf%":65,"confidence":1,"state":"격자 안내","t":67.102999999999994,"distanceM":34.622999999999998,"arrowDeg":51.576999999999998,"e":"guidanceShown"}
+{"t":67.686999999999998,"e":"candidateRejected","raw":"13","reason":"skeleton-mismatch"}
+{"t":67.688000000000002,"e":"candidateRejected","raw":"13","reason":"low-conf"}
+{"t":67.903000000000006,"pos":[-20.315000000000001,-0.41499999999999998,-34.491],"heading":[-0.98999999999999999,-0.14399999999999999],"e":"devicePose"}
+{"t":68.102999999999994,"arrowDeg":52.356999999999999,"confidence":1,"msg":null,"state":"격자 안내","conf%":65,"e":"guidanceShown","distanceM":33.649000000000001}
+{"t":68.337000000000003,"raw":"13","reason":"low-conf","e":"candidateRejected"}
+{"t":68.337000000000003,"raw":"NYUNDRI","reason":"low-conf","e":"candidateRejected"}
+{"reason":"low-conf","t":68.670000000000002,"raw":"17464$","e":"candidateRejected"}
+{"t":68.903000000000006,"heading":[-0.98399999999999999,-0.17899999999999999],"e":"devicePose","pos":[-20.983000000000001,-0.41599999999999998,-35.234000000000002]}
+{"e":"candidateRejected","raw":"되","reason":"low-conf","t":68.969999999999999}
+{"e":"guidanceShown","state":"격자 안내","distanceM":32.728999999999999,"confidence":1,"conf%":65,"arrowDeg":50.835999999999999,"t":69.102999999999994,"msg":null}
+{"e":"candidateRejected","raw":"비낭렬","reason":"low-conf","t":69.670000000000002}
+{"e":"candidateRejected","raw":"217년 6045","reason":"low-conf","t":69.671000000000006}
+{"e":"candidateRejected","raw":"Bar-","reason":"low-conf","t":69.671000000000006}
+{"e":"raycastFailed","raw":"J3","t":69.671999999999997,"consecutive":1}
+{"conf":1,"parsed":{"zoneIdx":9,"floor":null,"zone":"J","num":3},"raw":"J3","t":69.671999999999997,"hit":1,"e":"codeObserved","pos":null}
+{"lever":2.3239999999999998,"uncExp":2.008,"e":"gridUpdated","conf%":69,"span":33.603999999999999,"uncU":0,"uncFit":0.5,"zoneVec":[-10.486000000000001,-13.093],"targetEst":[-35.634999999999998,-64.692999999999998],"numVec":[3.343,-3.2080000000000002],"t":69.674000000000007,"obs":5,"stage":"gridGuidance","confidence":1,"residualRMS":0.13600000000000001,"origin":[45.366,65.977000000000004]}
+{"raw":"HyunaAi","t":69.674000000000007,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"•92니 74223","t":69.674000000000007,"e":"candidateRejected","reason":"low-conf"}
+{"heading":[-0.98399999999999999,-0.17999999999999999],"t":69.905000000000001,"pos":[-21.640999999999998,-0.42099999999999999,-35.932000000000002],"e":"devicePose"}
+{"confidence":1,"state":"격자 안내","distanceM":31.809999999999999,"conf%":64,"arrowDeg":51.637,"msg":null,"t":70.105000000000004,"e":"guidanceShown"}
+{"raw":"IHGUEAM","e":"candidateRejected","t":70.353999999999999,"reason":"low-conf"}
+{"raw":"319 H4","e":"candidateRejected","t":70.355000000000004,"reason":"low-conf"}
+{"raw":"13","e":"candidateRejected","t":70.355000000000004,"reason":"skeleton-mismatch"}
+{"e":"candidateRejected","raw":"3","reason":"skeleton-mismatch","t":71.004999999999995}
+{"t":71.007999999999996,"e":"devicePose","pos":[-22.335999999999999,-0.43099999999999999,-36.720999999999997],"heading":[-0.98199999999999998,-0.191]}
+{"conf%":64,"confidence":1,"distanceM":30.791,"e":"guidanceShown","t":71.219999999999999,"msg":null,"state":"격자 안내","arrowDeg":56.847999999999999}
+{"raw":"13","e":"candidateRejected","t":71.703999999999994,"reason":"skeleton-mismatch"}
+{"raw":"비상별","e":"candidateRejected","t":71.704999999999998,"reason":"low-conf"}
+{"raw":"•17서 6045-","e":"candidateRejected","t":71.706000000000003,"reason":"low-conf"}
+{"raw":"13","e":"candidateRejected","t":71.706000000000003,"reason":"skeleton-mismatch"}
+{"t":71.988,"raw":"3","reason":"skeleton-mismatch","e":"candidateRejected"}
+{"t":71.988,"raw":"•17시 60459","reason":"low-conf","e":"candidateRejected"}
+{"t":71.989000000000004,"raw":"13","reason":"skeleton-mismatch","e":"candidateRejected"}
+{"t":71.989000000000004,"raw":"S0S","reason":"low-conf","e":"candidateRejected"}
+{"t":71.989000000000004,"raw":"13","reason":"skeleton-mismatch","e":"candidateRejected"}
+{"t":72.103999999999999,"heading":[-0.997,-0.080000000000000002],"pos":[-23.033999999999999,-0.42699999999999999,-37.442],"e":"devicePose"}
+{"distanceM":29.850999999999999,"t":72.304000000000002,"conf%":63,"e":"guidanceShown","state":"격자 안내","msg":null,"arrowDeg":62,"confidence":1}
+{"e":"candidateRejected","t":72.320999999999998,"raw":"3","reason":"low-conf"}
+{"e":"candidateRejected","t":72.322000000000003,"raw":"•17시 6045","reason":"low-conf"}
+{"e":"candidateRejected","t":72.322000000000003,"raw":"13","reason":"skeleton-mismatch"}
+{"e":"candidateRejected","t":72.322000000000003,"raw":"308","reason":"low-conf"}
+{"e":"candidateRejected","t":72.322999999999993,"raw":"13","reason":"skeleton-mismatch"}
+{"e":"candidateRejected","t":72.322999999999993,"raw":"Bor+","reason":"low-conf"}
+{"e":"candidateRejected","t":72.322999999999993,"raw":"13","reason":"low-conf"}
+{"pos":[-23.629000000000001,-0.42399999999999999,-38.113999999999997],"e":"devicePose","heading":[-0.91600000000000004,-0.40200000000000002],"t":73.103999999999999}
+{"arrowDeg":40.209000000000003,"e":"guidanceShown","t":73.304000000000002,"state":"격자 안내","distanceM":28.986000000000001,"conf%":63,"confidence":1,"msg":null}
+{"e":"candidateRejected","raw":"다","t":73.320999999999998,"reason":"low-conf"}
+{"t":73.655000000000001,"e":"candidateRejected","reason":"low-conf","raw":"220"}
+{"raw":"치고든 서울고든","e":"candidateRejected","t":74.004999999999995,"reason":"low-conf"}
+{"raw":"2근성","e":"candidateRejected","t":74.006,"reason":"low-conf"}
+{"e":"devicePose","pos":[-24.09,-0.35399999999999998,-38.832999999999998],"t":74.103999999999999,"heading":[-0.48099999999999998,-0.877]}
+{"e":"guidanceShown","state":"격자 안내","distanceM":28.105,"confidence":1,"conf%":63,"arrowDeg":30.087,"t":74.304000000000002,"msg":null}
+{"t":74.671000000000006,"e":"candidateRejected","reason":"skeleton-mismatch","raw":"13"}
+{"t":74.671999999999997,"e":"candidateRejected","reason":"low-conf","raw":"13"}
+{"t":74.673000000000002,"e":"raycastFailed","consecutive":2,"raw":"J3"}
+{"raw":"J3","e":"codeObserved","t":74.673000000000002,"conf":1,"hit":2,"pos":null,"parsed":{"zone":"J","num":3,"zoneIdx":9,"floor":null}}
+{"conf%":69,"t":74.674999999999997,"uncFit":0.5,"targetEst":[-35.634999999999998,-64.692999999999998],"uncU":0,"span":33.603999999999999,"lever":2.3239999999999998,"obs":5,"e":"gridUpdated","uncExp":2.258,"confidence":1,"zoneVec":[-10.486000000000001,-13.093],"numVec":[3.343,-3.2080000000000002],"stage":"gridGuidance","origin":[45.366,65.977000000000004],"residualRMS":0.13600000000000001}
+{"e":"candidateRejected","reason":"low-conf","raw":"13","t":74.971000000000004}
+{"heading":[-0.82899999999999996,-0.56000000000000005],"pos":[-24.686,-0.439,-39.601999999999997],"t":75.103999999999999,"e":"devicePose"}
+{"arrowDeg":31.899000000000001,"t":75.304000000000002,"distanceM":27.234000000000002,"conf%":62,"msg":null,"state":"격자 안내","confidence":1,"e":"guidanceShown"}
+{"e":"devicePose","heading":[-0.86399999999999999,-0.503],"pos":[-25.16,-0.45000000000000001,-40.253],"t":76.103999999999999}
+{"distanceM":26.43,"conf%":62,"e":"guidanceShown","confidence":1,"state":"격자 안내","t":76.305000000000007,"msg":null,"arrowDeg":34.176000000000002}
+{"raw":"13","reason":"skeleton-mismatch","t":76.337999999999994,"e":"candidateRejected"}
+{"reason":"skeleton-mismatch","raw":"13","t":76.688999999999993,"e":"candidateRejected"}
+{"raw":"J3","t":76.688999999999993,"e":"raycastFailed","consecutive":3}
+{"pos":null,"conf":1,"t":76.689999999999998,"parsed":{"num":3,"zoneIdx":9,"floor":null,"zone":"J"},"raw":"J3","hit":3,"e":"codeObserved"}
+{"uncFit":0.5,"stage":"gridGuidance","residualRMS":0.13600000000000001,"zoneVec":[-10.486000000000001,-13.093],"targetEst":[-35.634999999999998,-64.692999999999998],"span":33.603999999999999,"numVec":[3.343,-3.2080000000000002],"t":76.691000000000003,"conf%":68,"e":"gridUpdated","obs":5,"origin":[45.366,65.977000000000004],"confidence":1,"lever":2.3239999999999998,"uncExp":2.359,"uncU":0}
+{"reason":"low-conf","e":"candidateRejected","raw":"MOUT-","t":76.691999999999993}
+{"reason":"low-conf","e":"candidateRejected","raw":"65","t":76.691999999999993}
+{"reason":"low-conf","e":"candidateRejected","raw":"치","t":76.692999999999998}
+{"t":77.105000000000004,"heading":[-0.47899999999999998,-0.878],"pos":[-25.556999999999999,-0.25600000000000001,-41.017000000000003],"e":"devicePose"}
+{"e":"guidanceShown","t":77.305000000000007,"conf%":61,"confidence":1,"arrowDeg":6.7130000000000001,"state":"격자 안내","msg":null,"distanceM":25.539000000000001}
+{"raw":"13","t":77.655000000000001,"e":"candidateRejected","reason":"skeleton-mismatch"}
+{"raw":"13","reason":"low-conf","t":77.971000000000004,"e":"candidateRejected"}
+{"raw":"지하 3층","reason":"low-conf","t":77.971999999999994,"e":"candidateRejected"}
+{"e":"devicePose","t":78.105000000000004,"heading":[-0.56000000000000005,-0.82799999999999996],"pos":[-25.957999999999998,-0.13500000000000001,-41.808]}
+{"arrowDeg":8.1010000000000009,"conf%":60,"distanceM":24.673999999999999,"confidence":1,"state":"격자 안내","msg":null,"e":"guidanceShown","t":78.305000000000007}
+{"t":78.322000000000003,"reason":"low-conf","e":"candidateRejected","raw":"OUT"}
+{"t":78.322999999999993,"reason":"skeleton-mismatch","e":"candidateRejected","raw":"13"}
+{"t":78.322999999999993,"reason":"low-conf","e":"candidateRejected","raw":"지하 38"}
+{"t":78.323999999999998,"reason":"low-conf","e":"candidateRejected","raw":"365일 2시가0m.."}
+{"t":78.656000000000006,"reason":"skeleton-mismatch","raw":"13","e":"candidateRejected"}
+{"t":78.656000000000006,"reason":"low-conf","raw":"지하 3층","e":"candidateRejected"}
+{"t":78.656999999999996,"reason":"low-conf","raw":".시가 Q금심","e":"candidateRejected"}
+{"t":79.221999999999994,"pos":[-26.524000000000001,-0.186,-42.706000000000003],"e":"devicePose","heading":[-0.67000000000000004,-0.74199999999999999]}
+{"arrowDeg":22.219000000000001,"t":79.305000000000007,"distanceM":23.715,"conf%":60,"msg":null,"state":"격자 안내","confidence":1,"e":"guidanceShown"}
+{"reason":"skeleton-mismatch","raw":"13","t":79.355000000000004,"e":"candidateRejected"}
+{"reason":"low-conf","raw":"다치고든 서울고든","t":79.356999999999999,"e":"candidateRejected"}
+{"raw":"OUIE","t":79.656000000000006,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"외산| 홍급실","t":79.658000000000001,"e":"candidateRejected","reason":"low-conf"}
+{"t":79.971999999999994,"raw":"코는","reason":"low-conf","e":"candidateRejected"}
+{"t":80.305999999999997,"pos":[-27.030999999999999,-0.122,-43.537999999999997],"e":"devicePose","heading":[-0.23899999999999999,-0.97099999999999997]}
+{"t":80.305999999999997,"arrowDeg":-8.3290000000000006,"state":"격자 안내","msg":null,"conf%":60,"distanceM":22.837,"e":"guidanceShown","confidence":1}
+{"t":80.305999999999997,"reason":"low-conf","e":"candidateRejected","raw":"["}
+{"t":80.307000000000002,"reason":"skeleton-mismatch","e":"candidateRejected","raw":"13"}
+{"reason":"low-conf","t":80.638999999999996,"raw":"3","e":"candidateRejected"}
+{"reason":"low-conf","t":80.638999999999996,"raw":"13","e":"candidateRejected"}
+{"reason":"low-conf","t":80.640000000000001,"raw":"지하 3층","e":"candidateRejected"}
+{"e":"candidateRejected","t":80.971999999999994,"raw":"13","reason":"low-conf"}
+{"e":"candidateRejected","t":80.972999999999999,"raw":"13","reason":"low-conf"}
+{"e":"candidateRejected","raw":"지해 3층","t":81.322000000000003,"reason":"low-conf"}
+{"e":"candidateRejected","raw":"13","t":81.322999999999993,"reason":"low-conf"}
+{"raw":"지하 3층","t":81.323999999999998,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"간 응급실","t":81.323999999999998,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"울고든","t":81.325000000000003,"e":"candidateRejected","reason":"low-conf"}
+{"heading":[-0.182,-0.98299999999999998],"t":81.405000000000001,"e":"devicePose","pos":[-27.626999999999999,-0.154,-44.344999999999999]}
+{"conf%":59,"distanceM":21.867000000000001,"confidence":1,"e":"guidanceShown","t":81.405000000000001,"msg":null,"state":"격자 안내","arrowDeg":-10.997999999999999}
+{"reason":"low-conf","e":"candidateRejected","t":81.671999999999997,"raw":"3"}
+{"reason":"skeleton-mismatch","e":"candidateRejected","t":81.673000000000002,"raw":"13"}
+{"t":81.674000000000007,"reason":"low-conf","e":"candidateRejected","raw":"지하 3층"}
+{"t":81.674000000000007,"reason":"low-conf","e":"candidateRejected","raw":"{간 응급실"}
+{"t":81.674999999999997,"reason":"low-conf","e":"candidateRejected","raw":"서울고든"}
+{"e":"candidateRejected","reason":"low-conf","t":82.006,"raw":"든서울고든"}
+{"e":"candidateRejected","reason":"low-conf","t":82.007000000000005,"raw":"3급실"}
+{"raw":"9 중아역 3번 출구","e":"candidateRejected","t":82.007999999999996,"reason":"low-conf"}
+{"raw":"지하 3층","e":"candidateRejected","t":82.009,"reason":"low-conf"}
+{"raw":"13","e":"candidateRejected","t":82.009,"reason":"low-conf"}
+{"t":82.322999999999993,"reason":"low-conf","e":"candidateRejected","raw":"355일 24시간 응급실"}
+{"t":82.323999999999998,"raw":"다치고든 서울고등","e":"candidateRejected","reason":"low-conf"}
+{"e":"devicePose","pos":[-28.259,-0.186,-45.069000000000003],"t":82.405000000000001,"heading":[-0.48899999999999999,-0.872]}
+{"msg":null,"conf%":59,"confidence":1,"state":"격자 안내","t":82.406000000000006,"distanceM":20.963999999999999,"arrowDeg":8.6869999999999994,"e":"guidanceShown"}
+{"raw":"OUT-","reason":"low-conf","t":82.688999999999993,"e":"candidateRejected"}
+{"raw":"다치고든 서울고든","reason":"low-conf","t":82.689999999999998,"e":"candidateRejected"}
+{"raw":"외상 | 응급실","reason":"low-conf","t":82.691000000000003,"e":"candidateRejected"}
+{"raw":"9 중미역 3번 출구","reason":"low-conf","t":82.691000000000003,"e":"candidateRejected"}
+{"raw":"서울고든병원","reason":"low-conf","t":82.691999999999993,"e":"candidateRejected"}
+{"raw":"지크","reason":"low-conf","t":82.692999999999998,"e":"candidateRejected"}
+{"reason":"low-conf","raw":"DUT","t":82.971999999999994,"e":"candidateRejected"}
+{"reason":"low-conf","raw":"305월 24시간 음급심","t":82.972999999999999,"e":"candidateRejected"}
+{"reason":"low-conf","raw":"다치고는 서울고는","t":82.974000000000004,"e":"candidateRejected"}
+{"e":"candidateRejected","reason":"low-conf","raw":"J3","t":83.372}
+{"e":"candidateRejected","reason":"low-conf","raw":"POUT+:","t":83.373000000000005}
+{"e":"candidateRejected","reason":"low-conf","raw":"다치고든 서울고든","t":83.373999999999995}
+{"e":"candidateRejected","reason":"low-conf","raw":"외상 | 응급실","t":83.375}
+{"e":"candidateRejected","reason":"low-conf","raw":"9 증미역 3번 출구","t":83.376000000000005}
+{"e":"candidateRejected","reason":"low-conf","raw":"* 1670-0124","t":83.376000000000005}
+{"e":"candidateRejected","reason":"low-conf","raw":"서울고든병원","t":83.376999999999995}
+{"e":"candidateRejected","reason":"low-conf","raw":"매집","t":83.376999999999995}
+{"t":83.421999999999997,"pos":[-28.969999999999999,-0.25900000000000001,-45.762],"e":"devicePose","heading":[-0.65900000000000003,-0.752]}
+{"arrowDeg":21.803000000000001,"msg":null,"conf%":59,"confidence":1,"t":83.421999999999997,"e":"guidanceShown","distanceM":20.07,"state":"격자 안내"}
+{"t":83.673000000000002,"e":"candidateRejected","reason":"low-conf","raw":"365일 24시간 응급실"}
+{"t":83.674000000000007,"raw":"외상 | 용금실 :553","reason":"low-conf","e":"candidateRejected"}
+{"t":83.674999999999997,"raw":"'진라면","reason":"low-conf","e":"candidateRejected"}
+{"t":83.674999999999997,"raw":"PRs w","reason":"low-conf","e":"candidateRejected"}
+{"t":83.989999999999995,"raw":"다치고는 서울교든","e":"candidateRejected","reason":"low-conf"}
+{"parsed":{"num":3,"floor":null,"zone":"J","zoneIdx":9},"hit":4,"t":84.355999999999995,"conf":1,"pos":[-39.512,0.053999999999999999,-48.831000000000003],"e":"codeObserved","src":"depth","raw":"J3"}
+{"uncFit":2.1709999999999998,"stage":"gridGuidance","residualRMS":1.607,"zoneVec":[-11.785,-11.589],"targetEst":[-40.180999999999997,-59.429000000000002],"span":65.888000000000005,"numVec":[-1.9179999999999999,-9.359],"t":84.358000000000004,"conf%":38,"e":"gridUpdated","obs":6,"origin":[73.554000000000002,82.308999999999997],"confidence":0,"lever":1.351,"uncExp":2.5649999999999999,"uncU":0}
+{"t":84.358999999999995,"e":"candidateRejected","raw":"J3","reason":"low-conf"}
+{"t":84.358999999999995,"e":"candidateRejected","raw":"OUIE","reason":"low-conf"}
+{"t":84.361000000000004,"e":"candidateRejected","raw":"외상 | 응급실","reason":"low-conf"}
+{"t":84.361999999999995,"e":"candidateRejected","raw":"9 중미역 3번 출구","reason":"low-conf"}
+{"t":84.361999999999995,"e":"candidateRejected","raw":"G 1670-0124","reason":"low-conf"}
+{"t":84.363,"e":"candidateRejected","raw":"물고운영원","reason":"low-conf"}
+{"pos":[-29.553000000000001,-0.22900000000000001,-46.475999999999999],"heading":[-0.77500000000000002,-0.63200000000000001],"t":84.506,"e":"devicePose"}
+{"distanceM":null,"t":84.506,"conf%":28,"e":"guidanceShown","confidence":0,"arrowDeg":11.467000000000001,"msg":null,"state":"격자 안내"}
+{"reason":"low-conf","t":84.638999999999996,"e":"candidateRejected","raw":"365일 24시간 음급실"}
+{"reason":"low-conf","t":84.640000000000001,"e":"candidateRejected","raw":"고는\/서울고"}
+{"t":84.989999999999995,"raw":"365일 24시간 용급","reason":"low-conf","e":"candidateRejected"}
+{"t":84.991,"raw":"가치고는 \/서울고","reason":"low-conf","e":"candidateRejected"}
+{"t":85.355999999999995,"e":"raycastFailed","raw":"J3","consecutive":1}
+{"raw":"J3","t":85.355999999999995,"pos":null,"e":"codeObserved","parsed":{"zone":"J","num":3,"floor":null,"zoneIdx":9},"hit":5,"conf":1}
+{"stage":"gridGuidance","conf%":40,"uncExp":2.6150000000000002,"zoneVec":[-11.785,-11.589],"residualRMS":1.607,"targetEst":[-40.180999999999997,-59.429000000000002],"numVec":[-1.9179999999999999,-9.359],"origin":[73.554000000000002,82.308999999999997],"lever":1.351,"uncU":0,"uncFit":2.1709999999999998,"confidence":0,"t":85.358000000000004,"span":65.888000000000005,"e":"gridUpdated","obs":6}
+{"raw":"J3","t":85.358999999999995,"consecutive":2,"e":"raycastFailed"}
+{"t":85.358999999999995,"raw":"J3","pos":null,"e":"codeObserved","parsed":{"floor":null,"zone":"J","num":3,"zoneIdx":9},"hit":6,"conf":1}
+{"stage":"gridGuidance","conf%":41,"uncExp":2.6160000000000001,"zoneVec":[-11.785,-11.589],"residualRMS":1.607,"targetEst":[-40.180999999999997,-59.429000000000002],"numVec":[-1.9179999999999999,-9.359],"origin":[73.554000000000002,82.308999999999997],"lever":1.351,"uncU":0,"uncFit":2.1709999999999998,"confidence":0,"t":85.361000000000004,"span":65.888000000000005,"e":"gridUpdated","obs":6}
+{"t":85.361000000000004,"e":"candidateRejected","reason":"low-conf","raw":"3"}
+{"t":85.361000000000004,"e":"candidateRejected","reason":"low-conf","raw":"OUT-"}
+{"t":85.361999999999995,"e":"candidateRejected","reason":"low-conf","raw":"365일 24시간 응ㅌ"}
+{"t":85.361999999999995,"e":"candidateRejected","reason":"low-conf","raw":"다치고든서울」"}
+{"t":85.363,"e":"candidateRejected","reason":"low-conf","raw":"외상 | 응급실"}
+{"t":85.363,"e":"candidateRejected","reason":"low-conf","raw":"9 중미역 3번"}
+{"t":85.363,"e":"candidateRejected","reason":"low-conf","raw":"☆ 1670-01"}
+{"t":85.364000000000004,"e":"candidateRejected","reason":"low-conf","raw":"서울고든행원"}
+{"t":85.364999999999995,"e":"candidateRejected","reason":"low-conf","raw":"209"}
+{"pos":[-30.039999999999999,-0.189,-47.154000000000003],"e":"devicePose","heading":[-0.76400000000000001,-0.64600000000000002],"t":85.506}
+{"arrowDeg":10.223000000000001,"e":"guidanceShown","t":85.506,"state":"격자 안내","distanceM":null,"conf%":29,"confidence":0,"msg":null}
+{"e":"candidateRejected","reason":"low-conf","t":86.024000000000001,"raw":"OUT-"}
+{"e":"candidateRejected","reason":"low-conf","t":86.024000000000001,"raw":"건3보 4486-"}
+{"e":"candidateRejected","reason":"low-conf","t":86.025000000000006,"raw":"간치고든\/서울고든"}
+{"e":"candidateRejected","reason":"low-conf","t":86.025999999999996,"raw":"외상 | 음급실"}
+{"e":"candidateRejected","reason":"low-conf","t":86.027000000000001,"raw":"9 중미역 3번 출구"}
+{"e":"candidateRejected","reason":"low-conf","t":86.027000000000001,"raw":"ㅎ 1670-0122"}
+{"e":"candidateRejected","reason":"low-conf","t":86.028000000000006,"raw":"석울고든병원"}
+{"e":"candidateRejected","raw":"365일 24시간 용급살","t":86.305999999999997,"reason":"low-conf"}
+{"e":"candidateRejected","raw":"고든 서울교든","t":86.307000000000002,"reason":"low-conf"}
+{"e":"devicePose","heading":[-0.745,-0.66700000000000004],"pos":[-30.524999999999999,-0.18099999999999999,-47.884],"t":86.506}
+{"msg":null,"confidence":0,"arrowDeg":8.2439999999999998,"t":86.506,"e":"guidanceShown","distanceM":null,"conf%":28,"state":"격자 안내"}
+{"t":86.674000000000007,"reason":"low-conf","e":"candidateRejected","raw":"외상 | 운급실"}
+{"t":86.674999999999997,"reason":"low-conf","e":"candidateRejected","raw":"용 종이에 3번 출구"}
+{"t":86.972999999999999,"reason":"low-conf","raw":"455일 24시가 용국실","e":"candidateRejected"}
+{"t":86.974000000000004,"reason":"low-conf","raw":"치교든 서울고는","e":"candidateRejected"}
+{"t":87.340000000000003,"raw":"305일 24시간 응급실","reason":"low-conf","e":"candidateRejected"}
+{"t":87.340999999999994,"raw":"치고든 서울고든","reason":"low-conf","e":"candidateRejected"}
+{"t":87.340999999999994,"raw":"외상 | 홍금출","reason":"low-conf","e":"candidateRejected"}
+{"pos":[-31.073,-0.193,-48.582000000000001],"heading":[-0.78300000000000003,-0.622],"t":87.506,"e":"devicePose"}
+{"state":"격자 안내","distanceM":null,"confidence":0,"msg":null,"e":"guidanceShown","conf%":28,"arrowDeg":11.488,"t":87.506}
+{"t":87.689999999999998,"raw":"K3","e":"candidateRejected","reason":"low-conf"}
+{"t":87.689999999999998,"raw":"E OUT\"","e":"candidateRejected","reason":"low-conf"}
+{"consecutive":3,"t":87.691000000000003,"raw":"J3","e":"raycastFailed"}
+{"hit":7,"pos":null,"t":87.691000000000003,"raw":"J3","e":"codeObserved","parsed":{"zone":"J","zoneIdx":9,"num":3,"floor":null},"conf":1}
+{"lever":1.351,"uncExp":2.7320000000000002,"e":"gridUpdated","conf%":43,"span":65.888000000000005,"uncU":0,"uncFit":2.1709999999999998,"zoneVec":[-11.785,-11.589],"targetEst":[-40.180999999999997,-59.429000000000002],"numVec":[-1.9179999999999999,-9.359],"t":87.692999999999998,"obs":6,"stage":"gridGuidance","confidence":0,"residualRMS":1.607,"origin":[73.554000000000002,82.308999999999997]}
+{"t":87.694000000000003,"e":"candidateRejected","reason":"low-conf","raw":"다치고든서서울고든"}
+{"t":87.694000000000003,"e":"candidateRejected","reason":"low-conf","raw":"외상 | 응급실"}
+{"t":87.694000000000003,"e":"candidateRejected","reason":"low-conf","raw":"9 중미역 3번 출구"}
+{"t":87.694999999999993,"e":"candidateRejected","reason":"low-conf","raw":"• 1670-0124"}
+{"t":87.694999999999993,"e":"candidateRejected","reason":"low-conf","raw":"서울고드m이"}
+{"reason":"low-conf","t":87.972999999999999,"e":"candidateRejected","raw":"K3"}
+{"reason":"low-conf","t":87.974000000000004,"e":"candidateRejected","raw":"Ol"}
+{"reason":"low-conf","t":87.974999999999994,"e":"candidateRejected","raw":"치고든)"}
+{"reason":"low-conf","t":87.975999999999999,"e":"candidateRejected","raw":"리상 1"}
+{"reason":"low-conf","e":"candidateRejected","raw":"KS","t":88.340000000000003}
+{"consecutive":4,"e":"raycastFailed","raw":"J3","t":88.340999999999994}
+{"parsed":{"floor":null,"zoneIdx":9,"zone":"J","num":3},"hit":8,"conf":1,"pos":null,"t":88.340999999999994,"e":"codeObserved","raw":"J3"}
+{"lever":1.351,"uncExp":2.7650000000000001,"e":"gridUpdated","conf%":44,"span":65.888000000000005,"uncU":0,"uncFit":2.1709999999999998,"zoneVec":[-11.785,-11.589],"targetEst":[-40.180999999999997,-59.429000000000002],"numVec":[-1.9179999999999999,-9.359],"t":88.343000000000004,"obs":6,"stage":"gridGuidance","confidence":0,"residualRMS":1.607,"origin":[73.554000000000002,82.308999999999997]}
+{"e":"candidateRejected","raw":"치고든서","t":88.343999999999994,"reason":"low-conf"}
+{"e":"candidateRejected","raw":"식상 | 홍국시","t":88.344999999999999,"reason":"low-conf"}
+{"t":88.506,"pos":[-31.689,-0.188,-49.332999999999998],"heading":[-0.85199999999999998,-0.52400000000000002],"e":"devicePose"}
+{"distanceM":null,"e":"guidanceShown","t":88.506,"conf%":28,"msg":null,"confidence":0,"state":"격자 안내","arrowDeg":18.343}
+{"reason":"low-conf","e":"candidateRejected","raw":"K3","t":88.673000000000002}
+{"e":"raycastFailed","consecutive":5,"raw":"K3","t":88.674999999999997}
+{"pos":null,"parsed":{"floor":null,"zoneIdx":10,"zone":"K","num":3},"hit":1,"e":"codeObserved","t":88.674999999999997,"conf":1,"raw":"K3"}
+{"lever":1.351,"uncExp":2.7810000000000001,"e":"gridUpdated","conf%":46,"span":65.888000000000005,"uncU":0,"uncFit":2.1709999999999998,"zoneVec":[-11.785,-11.589],"targetEst":[-40.180999999999997,-59.429000000000002],"numVec":[-1.9179999999999999,-9.359],"t":88.677000000000007,"obs":6,"stage":"gridGuidance","confidence":1,"residualRMS":1.607,"origin":[73.554000000000002,82.308999999999997]}
+{"t":88.677000000000007,"raw":"262065","reason":"low-conf","e":"candidateRejected"}
+{"t":88.677999999999997,"raw":"다치고든!","reason":"low-conf","e":"candidateRejected"}
+{"t":88.679000000000002,"raw":"외상 | 홍국","reason":"low-conf","e":"candidateRejected"}
+{"raw":"J3","e":"raycastFailed","t":89.007000000000005,"consecutive":6}
+{"hit":9,"pos":null,"parsed":{"floor":null,"zone":"J","zoneIdx":9,"num":3},"e":"codeObserved","conf":1,"raw":"J3","t":89.007000000000005}
+{"conf%":47,"obs":6,"e":"gridUpdated","targetEst":[-40.180999999999997,-59.429000000000002],"residualRMS":1.607,"origin":[73.554000000000002,82.308999999999997],"stage":"gridGuidance","uncU":0,"numVec":[-1.9179999999999999,-9.359],"uncFit":2.1709999999999998,"span":65.888000000000005,"lever":1.351,"confidence":1,"uncExp":2.798,"t":89.009,"zoneVec":[-11.785,-11.589]}
+{"t":89.010000000000005,"raw":"365일 24시간 응급실","e":"candidateRejected","reason":"low-conf"}
+{"raw":"다치고든 서울고","e":"candidateRejected","t":89.010999999999996,"reason":"low-conf"}
+{"raw":"외상 | 응급실","e":"candidateRejected","t":89.010999999999996,"reason":"low-conf"}
+{"raw":"종미의 그번을","e":"candidateRejected","t":89.012,"reason":"low-conf"}
+{"raw":"8 M00","e":"candidateRejected","t":89.012,"reason":"low-conf"}
+{"e":"candidateRejected","reason":"low-conf","raw":"365일 24시간 물급실","t":89.323999999999998}
+{"e":"candidateRejected","reason":"low-conf","raw":"와상 |등","t":89.325000000000003}
+{"t":89.506,"e":"devicePose","pos":[-32.252000000000002,-0.17799999999999999,-50.100000000000001],"heading":[-0.51400000000000001,-0.85799999999999998]}
+{"e":"guidanceShown","t":89.507000000000005,"conf%":28,"state":"격자 안내","arrowDeg":-9.4600000000000009,"confidence":1,"msg":null,"distanceM":null}
+{"t":89.656999999999996,"reason":"low-conf","e":"candidateRejected","raw":"365일 24시간 용급실"}
+{"t":89.658000000000001,"reason":"low-conf","e":"candidateRejected","raw":"다치고든!"}
+{"t":89.658000000000001,"reason":"low-conf","e":"candidateRejected","raw":"고든"}
+{"t":89.659000000000006,"reason":"low-conf","e":"candidateRejected","raw":"의신"}
+{"reason":"low-conf","t":90.007000000000005,"e":"candidateRejected","raw":"KO"}
+{"t":90.007999999999996,"e":"raycastFailed","raw":"K3","consecutive":7}
+{"e":"codeObserved","hit":2,"raw":"K3","t":90.007999999999996,"parsed":{"zone":"K","zoneIdx":10,"floor":null,"num":3},"pos":null,"conf":1}
+{"residualRMS":1.607,"t":90.010000000000005,"uncExp":2.8479999999999999,"zoneVec":[-11.785,-11.589],"uncU":0,"span":65.888000000000005,"numVec":[-1.9179999999999999,-9.359],"lever":1.351,"targetEst":[-40.180999999999997,-59.429000000000002],"obs":6,"stage":"gridGuidance","confidence":1,"e":"gridUpdated","uncFit":2.1709999999999998,"conf%":49,"origin":[73.554000000000002,82.308999999999997]}
+{"e":"candidateRejected","raw":"OUT-","reason":"low-conf","t":90.010000000000005}
+{"e":"raycastFailed","raw":"J3","consecutive":8,"t":90.010000000000005}
+{"e":"codeObserved","hit":10,"t":90.010000000000005,"raw":"J3","parsed":{"zoneIdx":9,"floor":null,"num":3,"zone":"J"},"pos":null,"conf":1}
+{"conf%":50,"t":90.012,"uncFit":2.1709999999999998,"targetEst":[-40.180999999999997,-59.429000000000002],"uncU":0,"span":65.888000000000005,"lever":1.351,"obs":6,"e":"gridUpdated","uncExp":2.8479999999999999,"confidence":1,"zoneVec":[-11.785,-11.589],"numVec":[-1.9179999999999999,-9.359],"stage":"gridGuidance","origin":[73.554000000000002,82.308999999999997],"residualRMS":1.607}
+{"reason":"low-conf","t":90.012,"e":"candidateRejected","raw":"EUTAE"}
+{"reason":"low-conf","t":90.013000000000005,"e":"candidateRejected","raw":"다치고든 서울고든"}
+{"reason":"low-conf","t":90.013000000000005,"e":"candidateRejected","raw":"외상 | 응급실"}
+{"reason":"low-conf","t":90.013999999999996,"e":"candidateRejected","raw":"• 출미역 3번 출구"}
+{"reason":"low-conf","t":90.013999999999996,"e":"candidateRejected","raw":"• 1070-0124"}
+{"reason":"low-conf","e":"candidateRejected","t":90.325000000000003,"raw":"365일 24시간 응급실"}
+{"reason":"low-conf","e":"candidateRejected","t":90.325999999999993,"raw":"병흥구"}
+{"pos":[-32.844999999999999,-0.17699999999999999,-50.871000000000002],"heading":[-0.56299999999999994,-0.82599999999999996],"t":90.506,"e":"devicePose"}
+{"distanceM":null,"msg":null,"t":90.507000000000005,"state":"격자 안내","e":"guidanceShown","arrowDeg":-6.327,"conf%":28,"confidence":1}
+{"t":90.656999999999996,"reason":"skeleton-mismatch","raw":"K","e":"candidateRejected"}
+{"t":90.658000000000001,"reason":"low-conf","raw":"•U","e":"candidateRejected"}
+{"t":90.658000000000001,"reason":"low-conf","raw":"K3","e":"candidateRejected"}
+{"t":90.658000000000001,"raw":"J3","e":"raycastFailed","consecutive":9}
+{"t":90.658000000000001,"parsed":{"num":3,"floor":null,"zoneIdx":9,"zone":"J"},"pos":null,"conf":1,"hit":11,"e":"codeObserved","raw":"J3"}
+{"lever":1.351,"uncExp":2.8809999999999998,"e":"gridUpdated","conf%":52,"span":65.888000000000005,"uncU":0,"uncFit":2.1709999999999998,"zoneVec":[-11.785,-11.589],"targetEst":[-40.180999999999997,-59.429000000000002],"numVec":[-1.9179999999999999,-9.359],"t":90.659999999999997,"obs":6,"stage":"gridGuidance","confidence":1,"residualRMS":1.607,"origin":[73.554000000000002,82.308999999999997]}
+{"raw":"비실벌","t":90.661000000000001,"e":"candidateRejected","reason":"low-conf"}
+{"raw":"AOE이 기A시가 요금실","t":90.661000000000001,"e":"candidateRejected","reason":"low-conf"}
+{"reason":"low-conf","t":90.974000000000004,"e":"candidateRejected","raw":"K"}
+{"consecutive":10,"t":90.974999999999994,"e":"raycastFailed","raw":"J3"}
+{"parsed":{"floor":null,"zone":"J","zoneIdx":9,"num":3},"pos":null,"t":90.974999999999994,"conf":1,"hit":12,"e":"codeObserved","raw":"J3"}
+{"conf%":54,"t":90.977999999999994,"uncFit":2.1709999999999998,"targetEst":[-40.180999999999997,-59.429000000000002],"uncU":0,"span":65.888000000000005,"lever":1.351,"obs":6,"e":"gridUpdated","uncExp":2.8959999999999999,"confidence":1,"zoneVec":[-11.785,-11.589],"numVec":[-1.9179999999999999,-9.359],"stage":"gridGuidance","origin":[73.554000000000002,82.308999999999997],"residualRMS":1.607}
+{"e":"candidateRejected","t":91.340000000000003,"raw":"NOBT.","reason":"low-conf"}
+{"e":"candidateRejected","t":91.340999999999994,"raw":"OUT-","reason":"low-conf"}
+{"e":"raycastFailed","t":91.341999999999999,"consecutive":11,"raw":"K3"}
+{"hit":3,"pos":null,"t":91.341999999999999,"raw":"K3","e":"codeObserved","parsed":{"floor":null,"zone":"K","num":3,"zoneIdx":10},"conf":1}
+{"stage":"gridGuidance","conf%":54,"uncExp":2.915,"zoneVec":[-11.785,-11.589],"residualRMS":1.607,"targetEst":[-40.180999999999997,-59.429000000000002],"numVec":[-1.9179999999999999,-9.359],"origin":[73.554000000000002,82.308999999999997],"lever":1.351,"uncU":0,"uncFit":2.1709999999999998,"confidence":1,"t":91.343999999999994,"span":65.888000000000005,"e":"gridUpdated","obs":6}
+{"consecutive":12,"t":91.343999999999994,"raw":"J3","e":"raycastFailed"}
+{"hit":13,"pos":null,"t":91.343999999999994,"raw":"J3","e":"codeObserved","parsed":{"zone":"J","zoneIdx":9,"num":3,"floor":null},"conf":1}
+{"stage":"gridGuidance","conf%":54,"uncExp":2.915,"zoneVec":[-11.785,-11.589],"residualRMS":1.607,"targetEst":[-40.180999999999997,-59.429000000000002],"numVec":[-1.9179999999999999,-9.359],"origin":[73.554000000000002,82.308999999999997],"lever":1.351,"uncU":0,"uncFit":2.1709999999999998,"confidence":1,"t":91.346000000000004,"span":65.888000000000005,"e":"gridUpdated","obs":6}
+{"e":"candidateRejected","t":91.346000000000004,"raw":"지사 3¢","reason":"low-conf"}
+{"pos":[-33.414000000000001,-0.187,-51.640000000000001],"heading":[-0.61199999999999999,-0.79100000000000004],"t":91.507000000000005,"e":"devicePose"}
+{"distanceM":null,"state":"격자 안내","confidence":1,"msg":null,"conf%":27,"e":"guidanceShown","t":91.507000000000005,"arrowDeg":-3.2349999999999999}
+{"raw":"J3","reason":"low-conf","e":"candidateRejected","t":91.640000000000001}
+{"trigger":"obs=6","t":91.706999999999994,"from":"격자 안내","to":"needMore","e":"stateTransition"}
+{"raw":"OU","e":"candidateRejected","reason":"low-conf","t":92.024000000000001}
+{"raw":"K3","e":"raycastFailed","consecutive":13,"t":92.025000000000006}
+{"e":"codeObserved","conf":1,"parsed":{"zone":"K","num":3,"zoneIdx":10,"floor":null},"t":92.025000000000006,"pos":null,"hit":4,"raw":"K3"}
+{"residualRMS":1.607,"t":92.027000000000001,"uncExp":2.9489999999999998,"zoneVec":[-11.785,-11.589],"uncU":0,"span":65.888000000000005,"numVec":[-1.9179999999999999,-9.359],"lever":1.351,"targetEst":[-40.180999999999997,-59.429000000000002],"obs":6,"stage":"gridGuidance","confidence":1,"e":"gridUpdated","uncFit":2.1709999999999998,"conf%":53,"origin":[73.554000000000002,82.308999999999997]}
+{"raw":"J3","e":"candidateRejected","t":92.027000000000001,"reason":"low-conf"}
+{"raw":"다치고든 서울고든","e":"candidateRejected","t":92.028000000000006,"reason":"low-conf"}
+{"raw":"이사 | 으근심","e":"candidateRejected","t":92.028000000000006,"reason":"low-conf"}
+{"raw":"9 종미역 3번 출구","e":"candidateRejected","t":92.028999999999996,"reason":"low-conf"}
+{"reason":"low-conf","e":"candidateRejected","t":92.323999999999998,"raw":"OUI-"}
+{"conf":1,"parsed":{"zoneIdx":9,"floor":null,"zone":"J","num":3},"src":"depth","raw":"J3","t":92.325000000000003,"hit":14,"e":"codeObserved","pos":[-38.459000000000003,-0.001,-60.698999999999998]}
+{"residualRMS":0.21299999999999999,"t":92.328999999999994,"uncExp":2.617,"zoneVec":[-10.359999999999999,-12.901999999999999],"uncU":0,"span":66.063000000000002,"numVec":[3.371,-3.165],"lever":1.351,"targetEst":[-35.192999999999998,-64.024000000000001],"obs":6,"stage":"gridGuidance","confidence":1,"e":"gridUpdated","uncFit":0.5,"conf%":47,"origin":[44.560000000000002,64.756]}
+{"from":"needMore","e":"stateTransition","to":"격자 안내","trigger":"obs=6","t":92.328999999999994}
+{"reason":"low-conf","t":92.329999999999998,"e":"candidateRejected","raw":"외상 | 용급실"}
+{"raw":"9 중아역 3번 출구","reason":"low-conf","e":"candidateRejected","t":92.331000000000003}
+{"raw":"n 1670-0124","reason":"low-conf","e":"candidateRejected","t":92.331000000000003}
+{"e":"devicePose","heading":[-0.442,-0.89700000000000002],"t":92.507000000000005,"pos":[-33.920999999999999,-0.182,-52.329000000000001]}
+{"confidence":1,"msg":null,"conf%":35,"arrowDeg":20.018999999999998,"state":"격자 안내","distanceM":null,"t":92.507000000000005,"e":"guidanceShown"}
+{"e":"codeObserved","t":92.656999999999996,"pos":[-38.415999999999997,-0.0060000000000000001,-60.609000000000002],"hit":15,"parsed":{"zoneIdx":9,"floor":null,"zone":"J","num":3},"raw":"J3","src":"depth","conf":1}
+{"lever":1.351,"uncExp":2.6309999999999998,"e":"gridUpdated","conf%":49,"span":66.015000000000001,"uncU":0,"uncFit":0.5,"zoneVec":[-10.353999999999999,-12.891],"targetEst":[-35.174999999999997,-63.984999999999999],"numVec":[3.3719999999999999,-3.1629999999999998],"t":92.662000000000006,"obs":6,"stage":"gridGuidance","confidence":1,"residualRMS":0.22,"origin":[44.527000000000001,64.686000000000007]}
+{"raw":"다치고든 서울고든","reason":"low-conf","e":"candidateRejected","t":92.662999999999997}
+{"raw":"K3","consecutive":1,"e":"raycastFailed","t":93.007999999999996}
+{"hit":5,"pos":null,"parsed":{"zoneIdx":10,"floor":null,"num":3,"zone":"K"},"e":"codeObserved","conf":1,"raw":"K3","t":93.007999999999996}
+{"e":"gridUpdated","origin":[44.527000000000001,64.686000000000007],"uncU":0,"span":66.015000000000001,"targetEst":[-35.174999999999997,-63.984999999999999],"lever":1.351,"zoneVec":[-10.353999999999999,-12.891],"conf%":51,"confidence":1,"uncFit":0.5,"residualRMS":0.22,"numVec":[3.3719999999999999,-3.1629999999999998],"stage":"gridGuidance","uncExp":2.649,"t":93.012,"obs":6}
+{"hit":16,"src":"depth","pos":[-38.384999999999998,-0.017999999999999999,-60.594000000000001],"parsed":{"zoneIdx":9,"floor":null,"num":3,"zone":"J"},"e":"codeObserved","conf":1,"raw":"J3","t":93.012}
+{"e":"gridUpdated","origin":[44.499000000000002,64.655000000000001],"uncU":0,"span":65.988,"targetEst":[-35.159999999999997,-63.968000000000004],"lever":1.351,"zoneVec":[-10.35,-12.885999999999999],"conf%":53,"confidence":1,"uncFit":0.5,"residualRMS":0.224,"numVec":[3.3730000000000002,-3.1619999999999999],"stage":"gridGuidance","uncExp":2.6459999999999999,"t":93.016000000000005,"obs":6}
+{"reason":"low-conf","e":"candidateRejected","raw":"외상 | 등급실","t":93.016999999999996}
+{"reason":"low-conf","e":"candidateRejected","raw":"• 캔미역 3번 즐구","t":93.018000000000001}
+{"reason":"low-conf","e":"candidateRejected","raw":"m 1670-0124","t":93.018000000000001}
+{"reason":"low-conf","e":"candidateRejected","raw":"사픔형!","t":93.018000000000001}
+{"reason":"low-conf","e":"candidateRejected","raw":"J4","t":93.019000000000005}
+{"t":93.340000000000003,"e":"candidateRejected","raw":"OUTJ","reason":"low-conf"}
+{"t":93.340999999999994,"e":"raycastFailed","raw":"K3","consecutive":1}
+{"parsed":{"zoneIdx":10,"num":3,"floor":null,"zone":"K"},"t":93.341999999999999,"pos":null,"conf":1,"hit":6,"e":"codeObserved","raw":"K3"}
+{"stage":"gridGuidance","conf%":55,"uncExp":2.6629999999999998,"zoneVec":[-10.35,-12.885999999999999],"residualRMS":0.224,"targetEst":[-35.159999999999997,-63.968000000000004],"numVec":[3.3730000000000002,-3.1619999999999999],"origin":[44.499000000000002,64.655000000000001],"lever":1.351,"uncU":0,"uncFit":0.5,"confidence":1,"t":93.344999999999999,"span":65.988,"e":"gridUpdated","obs":6}
+{"src":"depth","parsed":{"zoneIdx":9,"num":3,"floor":null,"zone":"J"},"pos":[-38.409999999999997,-0.014,-60.606000000000002],"t":93.346000000000004,"conf":1,"hit":17,"e":"codeObserved","raw":"J3"}
+{"stage":"gridGuidance","conf%":57,"uncExp":2.6600000000000001,"zoneVec":[-10.35,-12.885],"residualRMS":0.22500000000000001,"targetEst":[-35.158000000000001,-63.962000000000003],"numVec":[3.3730000000000002,-3.161],"origin":[44.494999999999997,64.644000000000005],"lever":1.351,"uncU":0,"uncFit":0.5,"confidence":1,"t":93.349000000000004,"span":65.981999999999999,"e":"gridUpdated","obs":6}
+{"reason":"low-conf","t":93.349999999999994,"raw":"다치고든 서서울고든","e":"candidateRejected"}
+{"reason":"low-conf","t":93.350999999999999,"raw":"외상 | 응급실","e":"candidateRejected"}
+{"reason":"low-conf","t":93.350999999999999,"raw":"9 중미역 3번 출구","e":"candidateRejected"}
+{"reason":"low-conf","t":93.350999999999999,"raw":"*1670-0124","e":"candidateRejected"}
+{"pos":[-34.436,-0.19,-52.993000000000002],"t":93.507000000000005,"e":"devicePose","heading":[-0.35699999999999998,-0.93400000000000005]}
+{"arrowDeg":17.146000000000001,"t":93.507000000000005,"distanceM":null,"conf%":41,"msg":null,"state":"격자 안내","confidence":1,"e":"guidanceShown"}
+{"reason":"low-conf","raw":"습일 아니간 등급숲","e":"candidateRejected","t":93.641000000000005}
+{"src":"depth","conf":1,"parsed":{"zone":"J","zoneIdx":9,"num":3,"floor":null},"hit":18,"raw":"J3","pos":[-38.393000000000001,-0.016,-60.587000000000003],"e":"codeObserved","t":94.007999999999996}
+{"conf%":59,"t":94.012,"uncFit":0.5,"targetEst":[-35.154000000000003,-63.956000000000003],"uncU":0,"span":65.971999999999994,"lever":1.351,"obs":6,"e":"gridUpdated","uncExp":2.6880000000000002,"confidence":1,"zoneVec":[-10.348000000000001,-12.882999999999999],"numVec":[3.3730000000000002,-3.161],"stage":"gridGuidance","origin":[44.488,64.631],"residualRMS":0.22700000000000001}
+{"t":94.012,"e":"candidateRejected","reason":"low-conf","raw":"지하 3운"}
+{"reason":"low-conf","raw":"다치고든 서울고든","t":94.013000000000005,"e":"candidateRejected"}
+{"reason":"low-conf","raw":"외상 | 유금심","t":94.013999999999996,"e":"candidateRejected"}
+{"pos":[-34.857999999999997,-0.14199999999999999,-53.817],"heading":[0.085000000000000006,-0.996],"t":94.507000000000005,"e":"devicePose"}
+{"state":"격자 안내","distanceM":null,"arrowDeg":-6.5250000000000004,"conf%":41,"e":"guidanceShown","t":94.507000000000005,"msg":null,"confidence":1}
+{"t":94.674000000000007,"e":"candidateRejected","raw":"5일 24시간 응급을","reason":"low-conf"}
+{"t":94.992000000000004,"reason":"low-conf","e":"candidateRejected","raw":"365일 24서서울고든"}
+{"t":95.340999999999994,"reason":"low-conf","e":"candidateRejected","raw":"J4"}
+{"t":95.341999999999999,"reason":"low-conf","e":"candidateRejected","raw":"≥"}
+{"t":95.341999999999999,"reason":"low-conf","e":"candidateRejected","raw":"245입 24시가 요근식"}
+{"t":95.343000000000004,"reason":"low-conf","e":"candidateRejected","raw":"YOHE"}
+{"pos":[-35.128,-0.14699999999999999,-54.665999999999997],"heading":[0.254,-0.96699999999999997],"e":"devicePose","t":95.507999999999996}
+{"t":95.507999999999996,"arrowDeg":-14.840999999999999,"msg":null,"state":"격자 안내","confidence":1,"e":"guidanceShown","distanceM":null,"conf%":39}
+{"reason":"low-conf","raw":"금고통시크16g","e":"candidateRejected","t":95.658000000000001}
+{"reason":"low-conf","raw":"365일 24시간 응급실","e":"candidateRejected","t":95.659000000000006}
+{"e":"devicePose","t":96.606999999999999,"pos":[-35.024999999999999,-0.121,-55.478000000000002],"heading":[0.11799999999999999,-0.99299999999999999]}
+{"t":96.608000000000004,"msg":null,"conf%":37,"distanceM":null,"state":"격자 안내","arrowDeg":-7.6559999999999997,"e":"guidanceShown","confidence":1}
+{"heading":[-0.060999999999999999,-0.998],"e":"devicePose","pos":[-34.706000000000003,-0.13200000000000001,-56.243000000000002],"t":97.608000000000004}
+{"state":"격자 안내","distanceM":null,"arrowDeg":0.16400000000000001,"conf%":35,"e":"guidanceShown","t":97.608000000000004,"msg":null,"confidence":1}
+{"raw":"J4","reason":"low-conf","e":"candidateRejected","t":97.974999999999994}
+{"e":"candidateRejected","reason":"low-conf","t":98.325000000000003,"raw":"J4"}
+{"pos":[-34.249000000000002,-0.128,-56.896999999999998],"heading":[-0.125,-0.99199999999999999],"t":98.625,"e":"devicePose"}
+{"state":"격자 안내","conf%":33,"msg":null,"t":98.625,"e":"guidanceShown","confidence":1,"arrowDeg":-0.14099999999999999,"distanceM":null}
+{"e":"candidateRejected","raw":"J4","t":98.674999999999997,"reason":"low-conf"}
+{"t":99.308000000000007,"reason":"low-conf","e":"candidateRejected","raw":".4"}
+{"pos":[-33.866999999999997,-0.106,-57.585999999999999],"heading":[-0.314,-0.94899999999999995],"t":99.707999999999998,"e":"devicePose"}
+{"e":"guidanceShown","distanceM":null,"msg":null,"confidence":1,"arrowDeg":6.8890000000000002,"t":99.707999999999998,"state":"격자 안내","conf%":30}
+{"to":"needMore","trigger":"obs=6","t":100.02500000000001,"from":"격자 안내","e":"stateTransition"}
+{"t":100.02500000000001,"reason":"low-conf","raw":"<3","e":"candidateRejected"}
+{"reason":"low-conf","t":100.026,"e":"candidateRejected","raw":"210개 2480"}
+{"heading":[0.27500000000000002,-0.96099999999999997],"t":100.708,"e":"devicePose","pos":[-33.347999999999999,-0.069000000000000006,-58.118000000000002]}
+{"e":"guidanceShown","confidence":1,"distanceM":null,"state":"needMore","conf%":59,"arrowDeg":null,"t":100.80800000000001,"msg":"거의 다 왔어요 — 주변에서 4번을 확인하세요\n방향을 좁히는 중이에요 — 다른 기둥을 비춰주세요"}
+{"t":100.992,"e":"candidateRejected","raw":"J4","reason":"low-conf"}
+{"t":101.35899999999999,"raw":"4","e":"candidateRejected","reason":"low-conf"}
+{"t":101.35899999999999,"raw":"14","e":"candidateRejected","reason":"low-conf"}
+{"e":"devicePose","heading":[0.35399999999999998,-0.93500000000000005],"t":101.708,"pos":[-32.917000000000002,-0.047,-58.664000000000001]}
+{"e":"guidanceShown","state":"needMore","confidence":1,"distanceM":null,"conf%":59,"arrowDeg":null,"t":101.80800000000001,"msg":"거의 다 왔어요 — 주변에서 4번을 확인하세요\n방향을 좁히는 중이에요 — 다른 기둥을 비춰주세요"}
+{"t":101.992,"reason":"low-conf","raw":"210거 280","e":"candidateRejected"}
+{"pos":[-32.384999999999998,-0.037999999999999999,-58.969000000000001],"e":"devicePose","t":102.708,"heading":[0.38300000000000001,-0.92400000000000004]}
+{"conf%":59,"msg":"거의 다 왔어요 — 주변에서 4번을 확인하세요\n방향을 좁히는 중이에요 — 다른 기둥을 비춰주세요","state":"needMore","t":102.80800000000001,"e":"guidanceShown","confidence":1,"arrowDeg":null,"distanceM":null}
+{"t":103.708,"e":"devicePose","pos":[-31.882000000000001,-0.060999999999999999,-59.405000000000001],"heading":[0.32100000000000001,-0.94699999999999995]}
+{"conf%":59,"confidence":1,"distanceM":null,"e":"guidanceShown","t":103.825,"msg":"거의 다 왔어요 — 주변에서 4번을 확인하세요\n방향을 좁히는 중이에요 — 다른 기둥을 비춰주세요","state":"needMore","arrowDeg":null}
+{"pos":[-31.350000000000001,-0.070000000000000007,-59.835999999999999],"e":"devicePose","t":104.709,"heading":[0.25,-0.96799999999999997]}
+{"arrowDeg":null,"distanceM":null,"conf%":59,"confidence":1,"state":"needMore","msg":"거의 다 왔어요 — 주변에서 4번을 확인하세요\n방향을 좁히는 중이에요 — 다른 기둥을 비춰주세요","e":"guidanceShown","t":104.825}
+{"t":105.72499999999999,"pos":[-30.664999999999999,-0.053999999999999999,-60.119],"e":"devicePose","heading":[0.86399999999999999,-0.503]}
+{"msg":"거의 다 왔어요 — 주변에서 4번을 확인하세요\n방향을 좁히는 중이에요 — 다른 기둥을 비춰주세요","state":"needMore","distanceM":null,"conf%":59,"t":105.82599999999999,"e":"guidanceShown","arrowDeg":null,"confidence":1}
+{"raw":"J4","reason":"low-conf","e":"candidateRejected","t":106.376}
+{"to":"arrived","from":"needMore","e":"stateTransition","trigger":"target 2 consecutive","t":106.378}
+{"by":"target-recognition","e":"sessionEnd","t":106.378,"elapsed":106.378}
