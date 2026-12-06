@@ -47,6 +47,14 @@ def summarize(path: Path) -> None:
         located = sum(1 for e in sightings if e.get("pos"))
         print(f"  목표 인식 {len(sightings)}건 (위치 확보 {located}) — 첫 {sightings[0]['t']:.1f}s, 마지막 {sightings[-1]['t']:.1f}s")
 
+    # #66 외관·단서 — 층 표지 구분 데이터 수집 현황
+    looked = [e for e in obs + sightings if e.get("look")]
+    if looked:
+        cue_hits = [e for e in obs + sightings if e.get("cues")]
+        print(f"  외관 기록 {len(looked)}건 / 층 단서 동반 {len(cue_hits)}건"
+              + (f" — 기준값(등록) fg={start['target']['look']['fg']} bg={start['target']['look']['bg']}"
+                 if (start.get("target") or {}).get("look") else ""))
+
     rejected = collections.Counter(e["reason"] for e in events if e["e"] == "candidateRejected")
     if rejected:
         print(f"  기각: {dict(rejected)}")

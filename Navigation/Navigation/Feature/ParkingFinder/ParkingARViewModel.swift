@@ -29,6 +29,14 @@ final class ParkingARViewModel {
         var position: SIMD2<Double>? { signs.mostRecentPosition }
         /// 다중 표지판 코드인가 (디버그 표시·로그용)
         var isMultiSign: Bool { signs.isMultiSign }
+        /// 마지막으로 잰 글자 외관 — 스캔 저장 시 목표 기준값이 된다 (#66)
+        var lastAppearance: TextAppearance?
+    }
+
+    /// 인식 한 건에 딸린 기록 전용 단서 (#66) — 판정에는 쓰지 않는다
+    struct RecognitionContext {
+        let appearance: TextAppearance?
+        let cues: [FloorCue.Cue]
     }
 
     /// 저장 직전 층 확인이 필요한 보류 상태 (FR-005)
@@ -233,7 +241,9 @@ final class ParkingARViewModel {
     /// VC가 OCR 인식 + raycast 결과를 주입. 반환 verdict는 디버그 인식 박스용 (DR-001).
     /// - position: raycast 성공 시 세션 월드 좌표, 실패 시 nil
     @discardableResult
-    func addRecognition(text: String, confidence: Float, position: simd_float3?, positionSource: String? = nil) -> RecognitionVerdict {
+    func addRecognition(text: String, confidence: Float, position: simd_float3?, positionSource: String? = nil,
+                        appearance: TextAppearance? = nil, cues: [FloorCue.Cue] = []) -> RecognitionVerdict {
+        let context = RecognitionContext(appearance: appearance, cues: cues)
         guard confidence >= ParkingTuning.ocrMinConfidence else {
             recorder?.candidateRejected(raw: text, reason: "low-conf")
             return .rejected(reason: "low-conf")
@@ -241,20 +251,26 @@ final class ParkingARViewModel {
 
         switch mode {
         case .scan:
-            return handleScanRecognition(text: text, confidence: confidence, position: position, source: positionSource)
+            return handleScanRecognition(text: text, confidence: confidence, position: position, source: positionSource,
+                                         context: context)
         case .find(let record):
-            return handleFindRecognition(text: text, confidence: confidence, position: position, source: positionSource, record: record)
+            return handleFindRecognition(text: text, confidence: confidence, position: position, source: positionSource,
+                                         context: context, record: record)
         }
     }
 
-    private func handleScanRecognition(text: String, confidence: Float, position: simd_float3?, source: String?) -> RecognitionVerdict {
+    private func handleScanRecognition(text: String, confidence: Float, position: simd_float3?, source: String?,
+                                       context: RecognitionContext) -> RecognitionVerdict {
         guard !saved else { return .ignored }
         guard let parsed = PillarCodeParser.parse(text) else { return .ignored }
 
         let confirmed = upsertObservation(parsed, position: position)
+        if let appearance = context.appearance {
+            observations[parsed.raw]?.lastAppearance = appearance
+        }
         recorder?.codeObserved(
             raw: parsed.raw, parsed: parsed, position: position,
-            confidence: confidence, hit: observations[parsed.raw]?.hits ?? 0, source: source
+            confidence: confidence, hit: observations[parsed.raw]?.hits ?? 0, source: source, context: context
         )
         if confirmed {
             codeConfirmed(parsed.raw)
@@ -392,6 +408,7 @@ final class ParkingARViewModel {
             photoPaths: photoPaths,
             neighbors: neighbors
         )
+        record.targetAppearance = target.lastAppearance
         DataService.shared.saveParkingSession(record)
 
         let neighborDesc = neighbors.map { n in
@@ -426,7 +443,8 @@ final class ParkingARViewModel {
     // MARK: - Find: 되찾기 파이프라인 (T024/T027, FR-008~016)
 
     private func handleFindRecognition(
-        text: String, confidence: Float, position: simd_float3?, source: String?, record: ParkingSessionRecord
+        text: String, confidence: Float, position: simd_float3?, source: String?,
+        context: RecognitionContext, record: ParkingSessionRecord
     ) -> RecognitionVerdict {
         guard guidanceState.value != .arrived else { return .ignored }
 
@@ -444,7 +462,8 @@ final class ParkingARViewModel {
                 && floorCompatible
         }()
         if isTargetMatch {
-            recorder?.targetSighted(raw: text, position: position, confidence: confidence, source: source)
+            recorder?.targetSighted(raw: text, position: position, confidence: confidence, source: source,
+                                    context: context)
             let sightingPosition = position.map { SIMD2(Double($0.x), Double($0.z)) }
             if arrivalTracker.registerTargetSighting(position: sightingPosition) {
                 logState(to: "arrived", trigger: "target \(ParkingTuning.arrivalConsecutive) consecutive")
@@ -501,7 +520,7 @@ final class ParkingARViewModel {
         }
         recorder?.codeObserved(
             raw: parsed.raw, parsed: parsed, position: position,
-            confidence: confidence, hit: observations[parsed.raw]?.hits ?? 0, source: source
+            confidence: confidence, hit: observations[parsed.raw]?.hits ?? 0, source: source, context: context
         )
 
         // 그라디언트 힌트 갱신 (FR-012) — 위치 무관: 격자가 못 서는 동안에도 구역·번호로 안내 (260911)

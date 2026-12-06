@@ -11,6 +11,8 @@ final class CodeScannerService {
         let confidence: Float
         /// Vision 정규 좌표 (orientation 적용된 이미지 기준, 원점 좌하단)
         let boundingBox: CGRect
+        /// 글자·배경색과 상자 크기 (#66 기록 전용) — 같은 백그라운드 처리에서 원본 프레임으로 계산
+        let appearance: TextAppearance?
     }
 
     /// 인식 결과와 함께 **OCR이 처리한 원본 ARFrame**을 되돌려준다 —
@@ -65,7 +67,9 @@ final class CodeScannerService {
             return Recognition(
                 text: candidate.string,
                 confidence: candidate.confidence,
-                boundingBox: observation.boundingBox
+                boundingBox: observation.boundingBox,
+                appearance: TextAppearance.sample(pixelBuffer: box.frame.capturedImage,
+                                                  visionBox: observation.boundingBox)
             )
         }
     }

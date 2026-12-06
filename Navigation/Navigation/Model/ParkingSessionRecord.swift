@@ -29,6 +29,8 @@ final class ParkingSessionRecord {
     var statusRaw: String
     var completedAt: Date?
     var neighborsData: Data
+    /// 등록 시 목표 기둥 글자 외관(JSON) — 층 표지 구분 기준값 (#66). 수동 등록·구버전 기록은 nil
+    var targetAppearanceData: Data?
 
     init(
         targetCodeRaw: String,
@@ -66,6 +68,11 @@ final class ParkingSessionRecord {
     var neighbors: [NeighborCode] {
         get { (try? JSONDecoder().decode([NeighborCode].self, from: neighborsData)) ?? [] }
         set { neighborsData = (try? JSONEncoder().encode(newValue)) ?? Data() }
+    }
+
+    var targetAppearance: TextAppearance? {
+        get { targetAppearanceData.flatMap { try? JSONDecoder().decode(TextAppearance.self, from: $0) } }
+        set { targetAppearanceData = newValue.flatMap { try? JSONEncoder().encode($0) } }
     }
 
     var photoURLs: [URL] {

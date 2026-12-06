@@ -43,6 +43,7 @@ final class ParkingEventRecorder {
                 "raw": target.targetCodeRaw,
                 "floor": target.floorToken as Any,
                 "skeleton": target.templateSkeleton,
+                "look": target.targetAppearance.map(Self.lookPayload) as Any,
             ]
             payload["neighbors"] = target.neighbors.map(\.codeRaw)
         }
@@ -56,8 +57,10 @@ final class ParkingEventRecorder {
 
     // MARK: - Events (스키마: contracts/parking-observation-log.md)
 
-    func codeObserved(raw: String, parsed: ParsedCode?, position: simd_float3?, confidence: Float, hit: Int, source: String? = nil) {
+    func codeObserved(raw: String, parsed: ParsedCode?, position: simd_float3?, confidence: Float, hit: Int,
+                      source: String? = nil, context: ParkingARViewModel.RecognitionContext? = nil) {
         var payload: [String: Any] = ["raw": raw, "conf": round3(Double(confidence)), "hit": hit]
+        addContext(context, to: &payload)
         if let source { payload["src"] = source }   // raycast/depth — 폴백 효과 측정용
         if let parsed {
             payload["parsed"] = [
@@ -73,8 +76,10 @@ final class ParkingEventRecorder {
 
     /// 목표 코드 인식 — 도착 판정에만 쓰이고 격자에 안 들어가 codeObserved로 남지 않는다.
     /// 261205 분석: 세 세션 모두 로그에 목표 코드 인식이 없어 도착 근거를 로그로 확인할 수 없었다
-    func targetSighted(raw: String, position: simd_float3?, confidence: Float, source: String?) {
+    func targetSighted(raw: String, position: simd_float3?, confidence: Float, source: String?,
+                       context: ParkingARViewModel.RecognitionContext? = nil) {
         var payload: [String: Any] = ["raw": raw, "conf": round3(Double(confidence))]
+        addContext(context, to: &payload)
         if let source { payload["src"] = source }
         payload["pos"] = position.map { [round3(Double($0.x)), round3(Double($0.y)), round3(Double($0.z))] } ?? NSNull()
         write(event: "targetSighted", payload)
@@ -162,6 +167,22 @@ final class ParkingEventRecorder {
     }
 
     // MARK: - Private
+
+    /// #66 외관·단서 — 키가 없으면 측정 실패(대비 부족 등)
+    private func addContext(_ context: ParkingARViewModel.RecognitionContext?, to payload: inout [String: Any]) {
+        guard let context else { return }
+        if let appearance = context.appearance {
+            payload["look"] = Self.lookPayload(appearance)
+        }
+        if !context.cues.isEmpty {
+            payload["cues"] = context.cues.map { ["t": $0.text, "near": $0.isNear] }
+        }
+    }
+
+    private static func lookPayload(_ appearance: TextAppearance) -> [String: Any] {
+        ["fg": appearance.foreground, "bg": appearance.background,
+         "w": appearance.boxWidth, "h": appearance.boxHeight]
+    }
 
     private func write(event: String, _ payload: [String: Any]) {
         guard let handle else { return }

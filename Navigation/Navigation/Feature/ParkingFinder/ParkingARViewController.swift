@@ -705,7 +705,9 @@ final class ParkingARViewController: UIViewController {
 
     /// frame = OCR이 실제로 처리한 원본 프레임 — 역투영·depth 샘플링을 같은 프레임 기준으로 수행 (PR#49 리뷰 M3/A-1)
     private func handleRecognitions(_ recognitions: [CodeScannerService.Recognition], frame: ARFrame) {
-        for recognition in recognitions {
+        let texts = recognitions.map(\.text)
+        let boxes = recognitions.map(\.boundingBox)
+        for (index, recognition) in recognitions.enumerated() {
             var source: String? = nil
             var position = raycastPosition(for: recognition.boundingBox, frame: frame)
             if position != nil {
@@ -718,7 +720,9 @@ final class ParkingARViewController: UIViewController {
                 text: recognition.text,
                 confidence: recognition.confidence,
                 position: position,
-                positionSource: source
+                positionSource: source,
+                appearance: recognition.appearance,
+                cues: FloorCue.cues(for: index, texts: texts, boxes: boxes)
             )
             if let debugOverlay {
                 let rect = viewRect(for: recognition.boundingBox, frame: frame)
